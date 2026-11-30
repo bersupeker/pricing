@@ -62,4 +62,4 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 **Checked** at 1280px (all 5 pages) and 390px (overview, predict, actions): nav collapses to a menu, tables scroll inside their box.
 
 ## 2026-11-30 — Brand name
-- Top-left brand in the nav bar changed from "Pricing Intervention" to "BP Pricing" (user request). Browser tab title unchanged.
+- Top-left brand in the nav bar changed from "Pricing Intervention" to "BP Pricing" (user request). Browser tab title also changed to "BP Pricing".
