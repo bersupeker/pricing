@@ -5,8 +5,8 @@ Monthly decision support for an online gift retailer: which products to discount
 ## Live site
 **http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com**
 
-> Temporary link (S3 static website, HTTP only). The AWS account is waiting for AWS Support verification before CloudFront can be used. Once approved, the site moves to a private bucket behind CloudFront (HTTPS) and this link will be replaced.
->
+Hosted on S3 static website hosting without CloudFront (account not verified for CloudFront; approved by the lecturer).
+
 > The site currently shows **placeholder data** (yellow banner on every page).
 
 ## Pages
@@ -17,7 +17,7 @@ Overview · Segments · Predict & what-if · Action list · Model card
 |---|---|
 | `src/` | Numbered Python scripts, run in order (`python src/01_load.py`, ...) |
 | `site/` | Static dashboard (HTML/CSS/JS, Chart.js vendored), data in `site/data/*.json` |
-| `scripts/deploy.sh` | Upload `site/` to S3 (+ CloudFront invalidation once it exists) |
+| `scripts/deploy.sh` | Upload `site/` to the S3 website bucket |
 | `artifacts/`, `reports/figures/` | Model outputs and charts |
 | `DATA_CARD.md`, `BUILD_LOG.md` | Data documentation and build history |
 
@@ -33,7 +33,6 @@ Create `scripts/deploy.env` (gitignored):
 ```
 AWS_PROFILE=pricing-dashboard
 BUCKET=pricing-dashboard-102364304304
-DISTRIBUTION_ID=
 ```
 then run `./scripts/deploy.sh` (sign in first with `aws login --profile pricing-dashboard` if the session expired).
 

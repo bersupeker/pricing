@@ -42,6 +42,20 @@ Give me the CloudFront URL at the end, put it in README.md, and commit.
 
 ---
 
+## Prompt 2b: Make S3 website hosting the final setup (no CloudFront)
+```
+Change of plan: my AWS account is not verified for CloudFront, and my lecturer approved hosting without it. The S3 static website we already set up becomes the FINAL hosting. SPEC.md is already updated.
+1. Show me, then (after I approve) delete the unused Origin Access Control E27IARNYOOBSGB. Do not create anything new.
+2. Keep the bucket as a public-read S3 website. Confirm the bucket policy only allows s3:GetObject on this bucket, and that it contains only the site files (no data/, artifacts/ or Customer IDs).
+3. Simplify scripts/deploy.sh: S3 sync only, remove the CloudFront invalidation and DISTRIBUTION_ID.
+4. README.md: remove the "temporary" note, keep the S3 website link as the live link, and add one line: "Hosted on S3 static website hosting without CloudFront (account not verified for CloudFront; approved by the lecturer)."
+5. BUILD_LOG.md: replace the "Still to do (resume here)" CloudFront list with a dated entry recording this decision and why.
+6. Run scripts/deploy.sh, check the live link still loads, and commit.
+```
+**You check:** open the link on your phone (it's http, not https, which is expected). Remember to tell your lecturer the hosting change in the memo or README.
+
+---
+
 ## Prompt 3: Clean, panel, features, target, split
 ```
 Write src/02_panel.py, following SPEC.md exactly.
@@ -149,7 +163,7 @@ Remove the placeholder banners. Keep it fast and readable, and check it on a nar
 Final pass before submission:
 1. Re-run src/01..04 from scratch in a clean venv to prove the pipeline reproduces (do NOT re-run 05 on test; just verify its outputs exist).
 2. Check the site for console errors, broken links and that every page works on mobile width.
-3. Check the AWS cost: list what we created (S3 bucket, CloudFront distribution) and confirm nothing else is running. Show the current month's spend with `aws ce get-cost-and-usage` if allowed.
+3. Check the AWS cost: list what we created (S3 bucket, zero-spend budget) and confirm nothing else is running (no CloudFront distribution, no leftover Origin Access Control). Show the current month's spend with `aws ce get-cost-and-usage` if allowed.
 4. Tidy README.md: the live link, how to reproduce, the repo map, and links to SPEC/DATA_CARD/MODEL_CARD/BUILD_LOG.
 5. Review BUILD_LOG.md and list anything still missing compared with the hand-in list in SPEC.md.
 Commit and push to my private GitHub repo (create it with `gh repo create --private` if it doesn't exist; ask me first).

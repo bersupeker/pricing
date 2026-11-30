@@ -35,11 +35,13 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - User chose a temporary fallback to get a link for 1 Dec: S3 static website hosting + public-read bucket policy (ACL blocks kept on). Live: http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com — checked all files return 200 with correct content types.
 - `scripts/deploy.sh` now skips the CloudFront invalidation when `DISTRIBUTION_ID` is empty, and defaults `AWS_PROFILE` to pricing-dashboard. `scripts/deploy.env` (gitignored) holds the bucket name.
 
-**Deviation from the brief (temporary)**
-- The brief asked for a private bucket + CloudFront + OAC. The bucket is currently PUBLIC-READ and HTTP only. This must be reverted once CloudFront works.
-
-**Still to do (resume here)**
-1. User opens an AWS Support case (Account and billing → account verification for CloudFront) and waits for approval.
-2. Then: create the distribution (origin `pricing-dashboard-102364304304.s3.eu-north-1.amazonaws.com`, OAC `E27IARNYOOBSGB`, DefaultRootObject index.html, redirect-to-https, CachingOptimized, PriceClass_100).
-3. Replace the bucket policy with CloudFront-only read (`AWS:SourceArn` = the distribution ARN), turn all four public-access-block settings back on, delete the bucket website config.
-4. Put `DISTRIBUTION_ID` in `scripts/deploy.env`, run `scripts/deploy.sh`, replace the link in README.md with the CloudFront https URL, commit.
+## 2026-11-30 — Decision: S3 static website is the final hosting (no CloudFront)
+**Decision:** the public S3 static website set up above is now the final hosting. CloudFront is dropped.
+**Why:** the AWS account is not verified for CloudFront (`CreateDistribution` → AccessDenied, needs AWS Support verification), and the lecturer approved hosting without it. SPEC.md (Dashboard and Cost sections) was updated by the user to match.
+**Done**
+- Deleted the unused Origin Access Control `E27IARNYOOBSGB` (no distribution ever used it). Nothing new created in AWS.
+- Bucket policy statement renamed from `TemporaryPublicReadUntilCloudFront` to `PublicReadForStaticWebsite`; permissions unchanged: only `s3:GetObject` on `arn:aws:s3:::pricing-dashboard-102364304304/*`. Public ACLs stay blocked.
+- Checked bucket contents: only the 10 site files (index.html, app.js, model.js, style.css, vendor/chart.umd.min.js, data/*.json placeholder files from `site/data/`). No raw/processed data, no artifacts/, no Customer IDs ("customer" appears nowhere in the site's JSON/JS/HTML).
+- `scripts/deploy.sh` simplified to S3 sync only (CloudFront invalidation and DISTRIBUTION_ID removed).
+- README.md: "temporary" note removed; S3 website link is the live link.
+**Trade-offs accepted:** HTTP only (no HTTPS), and the bucket is public-read, so anything put in `site/` becomes public. Rule from now on: never put Customer IDs or raw data in `site/`.
