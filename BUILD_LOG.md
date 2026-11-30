@@ -72,3 +72,4 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - SPEC.md hosting lines, README.md live links and deploy notes updated.
 **Needs the user:** in the repo, Settings → Pages → Source = "GitHub Actions" (can't be set from the CLI without the `gh` tool).
 - First run failed: Pages was not enabled yet (user enabled it). Re-run then failed at deploy-pages ("No artifacts named github-pages"), a known issue with re-running old runs; the actions were also outdated (Node 20 deprecation warning). Fix: bumped to checkout@v7, configure-pages@v6, upload-pages-artifact@v5, deploy-pages@v5 and pushed, which starts a fresh run.
+- Fresh run succeeded. Verified https://bersupeker.github.io/pricing/ : all 11 files 200 over HTTPS, http:// redirects to https://, live app.js identical to local.
