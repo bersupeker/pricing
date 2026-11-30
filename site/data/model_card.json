@@ -1,0 +1,23 @@
+{
+  "placeholder": true,
+  "test_months": "2011-08 to 2011-10",
+  "metrics": [
+    {"model": "LightGBM (calibrated)", "pr_auc": null, "roc_auc": null, "brier": null},
+    {"model": "Logistic regression", "pr_auc": null, "roc_auc": null, "brier": null},
+    {"model": "Rule baseline", "pr_auc": null, "roc_auc": null, "brier": null}
+  ],
+  "calibration": {"predicted": [0.1,0.3,0.5,0.7,0.9], "observed": [0.1,0.3,0.5,0.7,0.9]},
+  "ev_by_policy": [
+    {"policy": "Model", "ev_gbp": null},
+    {"policy": "Rule baseline", "ev_gbp": null},
+    {"policy": "Logistic regression", "ev_gbp": null},
+    {"policy": "Discount nothing", "ev_gbp": 0},
+    {"policy": "Discount everything", "ev_gbp": null}
+  ],
+  "failures": [
+    {"slice": "By segment", "note": "To be filled after evaluation."},
+    {"slice": "New products", "note": "To be filled after evaluation."},
+    {"slice": "Christmas items", "note": "To be filled after evaluation."},
+    {"slice": "Price band", "note": "To be filled after evaluation."}
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Intervention Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Pricing Intervention</div>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#/overview">Overview</a>
+      <a href="#/segments">Segments</a>
+      <a href="#/predict">Predict &amp; what-if</a>
+      <a href="#/actions">Action list</a>
+      <a href="#/model">Model card</a>
+    </nav>
+  </header>
+
+  <div id="banner" class="banner" hidden>
+    PLACEHOLDER DATA: these numbers are not real results yet. The model and data pipeline are still being built.
+  </div>
+
+  <main id="app" aria-live="polite"><p class="muted">Loading…</p></main>
+
+  <footer class="footer">
+    Data: UCI Online Retail II (CC BY 4.0). Static site; the model runs in your browser.
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="model.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

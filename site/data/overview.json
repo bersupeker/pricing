@@ -1,0 +1,13 @@
+{
+  "placeholder": true,
+  "decision": "At the start of each month, the pricing/merchandising manager of an online gift retailer decides which products to put on a temporary discount, which to leave alone, and which to review for bundling or clearance.",
+  "scoring_month": "2011-11",
+  "target_month": "2011-12",
+  "kpis": {
+    "products_scored": 0,
+    "pct_at_risk": 0.0,
+    "revenue_at_risk_gbp": 0,
+    "total_ev_gbp": 0
+  },
+  "segments": ["Segment A (placeholder)", "Segment B (placeholder)", "Segment C (placeholder)"]
+}
