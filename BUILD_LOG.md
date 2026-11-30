@@ -22,12 +22,24 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - Negative money showed as "£-15"; fixed to "−£15".
 - A first phone screenshot looked cut off. That was headless Chrome's minimum window width on macOS, not the site; re-tested inside a 390px iframe.
 
-**Still to do (resume here)**
-1. Ask the user's AWS help level (low/medium/high), required by the AWS rules in CLAUDE.md.
-2. `aws sts get-caller-identity --profile pricing-dashboard` and `aws budgets describe-budgets --account-id 102364304304 --profile pricing-dashboard`; confirm the zero-spend budget alert exists.
-3. Show every create command BEFORE running it: private S3 bucket in eu-north-1 + block public access, CloudFront Origin Access Control, distribution (default root object index.html), bucket policy allowing only that distribution.
-4. Write `scripts/deploy.env`, run `scripts/deploy.sh`, put the CloudFront URL in README.md, commit.
-
 **Unsure**
 - Whether the new-experience project allows `aws budgets` from the CLI or only from AWS Settings — check in step 2.
 - The toolkit wizard also added a SessionStart hook to `~/.claude/settings.json` (auto-updates AWS skills); the user was told and can ask for it to be removed.
+
+## 2026-11-30 — Prompt 2 (continued): AWS deploy
+**Done**
+- AWS help level set to MEDIUM (saved in the CLAUDE.md AWS rules block).
+- Checks: identity OK (account 102364304304). `describe-budgets` returned **no budgets**, so the zero-spend alert did NOT exist on this account (Project 1 was on a different account). Account is on the AWS Free plan ($100 credits until 2027-05-30), so no card charges are possible.
+- With approval, created: `zero-spend` budget (alert when actual monthly spend > $0.01, emails the user), private bucket `pricing-dashboard-102364304304` in eu-north-1 with all public access blocked, Origin Access Control `E27IARNYOOBSGB`.
+- `CreateDistribution` failed: *AccessDenied: Your account must be verified before you can add new CloudFront resources.* New accounts need AWS Support to verify before using CloudFront.
+- User chose a temporary fallback to get a link for 1 Dec: S3 static website hosting + public-read bucket policy (ACL blocks kept on). Live: http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com — checked all files return 200 with correct content types.
+- `scripts/deploy.sh` now skips the CloudFront invalidation when `DISTRIBUTION_ID` is empty, and defaults `AWS_PROFILE` to pricing-dashboard. `scripts/deploy.env` (gitignored) holds the bucket name.
+
+**Deviation from the brief (temporary)**
+- The brief asked for a private bucket + CloudFront + OAC. The bucket is currently PUBLIC-READ and HTTP only. This must be reverted once CloudFront works.
+
+**Still to do (resume here)**
+1. User opens an AWS Support case (Account and billing → account verification for CloudFront) and waits for approval.
+2. Then: create the distribution (origin `pricing-dashboard-102364304304.s3.eu-north-1.amazonaws.com`, OAC `E27IARNYOOBSGB`, DefaultRootObject index.html, redirect-to-https, CachingOptimized, PriceClass_100).
+3. Replace the bucket policy with CloudFront-only read (`AWS:SourceArn` = the distribution ARN), turn all four public-access-block settings back on, delete the bucket website config.
+4. Put `DISTRIBUTION_ID` in `scripts/deploy.env`, run `scripts/deploy.sh`, replace the link in README.md with the CloudFront https URL, commit.
