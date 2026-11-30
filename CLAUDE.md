@@ -21,6 +21,7 @@ site/                # static dashboard (index.html, app.js, style.css, model.js
 - **No personal data:** never write Customer ID to any file in `artifacts/` or `site/`.
 - **No paid services:** no SageMaker, EC2, RDS, NAT gateways, QuickSight or paid AI APIs. Ask me before creating or deleting any AWS resource.
 - Never commit `data/raw`, `data/processed`, `.venv`, or AWS credentials.
+- **Styling:** the dashboard must follow the "Look and feel" section of SPEC.md (very pink and very white, readable deep-plum text). Keep all colours as CSS variables in site/style.css.
 - Keep the site static: plain HTML/CSS/JS. Vendor Chart.js into `site/vendor/` (no build step).
 - After each task:
   1. Print a short summary of the key numbers.

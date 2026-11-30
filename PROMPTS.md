@@ -56,6 +56,14 @@ Change of plan: my AWS account is not verified for CloudFront, and my lecturer a
 
 ---
 
+## Prompt 2c: Pink-and-white restyle (optional, run now so the 1 Dec link already looks right)
+```
+Restyle the current dashboard skeleton to follow the new "Look and feel" section of SPEC.md: VERY pink and VERY white. White page background, soft-pink cards and table stripes, strong-pink nav bar, buttons and KPI accents, pink chart colours, and text in deep plum / dark rose so it stays readable (white text only on strong-pink backgrounds). Put every colour in CSS variables at the top of site/style.css. Check text contrast meets WCAG AA, check laptop and phone widths, then run scripts/deploy.sh and commit.
+```
+**You check:** open the live link. If any text is hard to read, tell Claude Code which one and note it in BUILD_LOG.md.
+
+---
+
 ## Prompt 3: Clean, panel, features, target, split
 ```
 Write src/02_panel.py, following SPEC.md exactly.
@@ -149,6 +157,7 @@ Replace the placeholder pages with the real ones using the JSON in site/data/ an
 3. Predict & what-if: search/select a product -> show probability, EV, action and the top drivers. Add sliders for price change %, discount d, margin m, recovery r, and last-month units -> probability, threshold and EV update live using model.js.
 4. Action list: sortable table ranked by EV with segment/action filters, and a "Download CSV" button that exports exactly the filtered rows.
 5. Model card: model vs baselines on test, calibration plot, EV by policy, where it fails, and the EV assumptions.
+Style: follow the "Look and feel" section of SPEC.md exactly. The dashboard must be VERY pink and VERY white: white background, soft-pink cards, strong-pink nav/buttons/accents, pink chart colours, and text in deep plum/dark rose so everything stays readable (white text only on strong pink). Put all colours in CSS variables at the top of style.css, and check text contrast meets WCAG AA.
 Remove the placeholder banners. Keep it fast and readable, and check it on a narrow (phone) width. Then run scripts/deploy.sh and commit.
 ```
 **You check:**

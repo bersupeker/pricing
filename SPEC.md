@@ -78,6 +78,18 @@ For product *i*:
 4. **Action list:** products ranked by EV, with filters, downloadable as CSV.
 5. **Model card:** model vs. baselines on the test set, a calibration plot, the EV-by-policy table, and where the model fails (by segment, new products, Christmas items, price band).
 
+## Look and feel (required)
+- **Very pink and very white.** Page background pure white (#FFFFFF). Cards, panels and table stripes in soft pink (#FFF0F6 / #FFE3EF). Nav bar, buttons, KPI accents and highlights in strong pink (#E6007E, hover #C2006A). Borders in light pink (#F8BBD9).
+- **Text matches the theme and stays readable:**
+  - body text in deep plum (#4A0E2E)
+  - headings in dark rose (#8C0F4F)
+  - muted labels in #7A4A63
+  - white text only on strong-pink backgrounds (nav, buttons)
+  - Never light-pink text on white. All text must meet WCAG AA contrast (4.5:1).
+- **Charts:** pink shades (#E6007E, #FF5CA8, #FF9CC9, #FFD1E6), with deep plum (#4A0E2E) for contrast series and axes. Light pink gridlines.
+- **Status colours:** "discount" = strong pink, "review" = amber #B45309, "hold" = grey-plum #7A4A63, so actions stay distinguishable.
+- **Font:** a rounded, friendly sans (e.g. "Nunito" or system-ui fallback), with generous white space.
+
 ## Cost
 - Training runs locally in Python. Outputs are JSON files.
 - Hosting is S3 static website hosting only (public-read bucket, HTTP). CloudFront was dropped because the AWS account is not verified for CloudFront; the lecturer approved this change. The bucket holds only the public dashboard files, no raw data.

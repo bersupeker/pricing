@@ -45,3 +45,18 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - `scripts/deploy.sh` simplified to S3 sync only (CloudFront invalidation and DISTRIBUTION_ID removed).
 - README.md: "temporary" note removed; S3 website link is the live link.
 **Trade-offs accepted:** HTTP only (no HTTPS), and the bucket is public-read, so anything put in `site/` becomes public. Rule from now on: never put Customer IDs or raw data in `site/`.
+
+## 2026-11-30 — Restyle: "Look and feel" (very pink, very white)
+**Done**
+- `site/style.css` rewritten: every colour is a CSS variable in `:root` (no hex values anywhere else in CSS, JS or HTML). White page, soft-pink cards/stripes (#FFF0F6 / #FFE3EF), strong-pink nav, buttons and KPI accents (#E6007E, hover #C2006A), plum text (#4A0E2E), rose headings (#8C0F4F), muted #7A4A63.
+- Charts read their colours from the CSS variables (pink series, plum axes and "perfect" line, light-pink gridlines).
+- Action labels are now status pills: discount = strong pink, review = amber #B45309, hold/leave alone = grey-plum #7A4A63 (white bold text on each).
+- Nunito variable font vendored in `site/vendor/fonts/` (SIL OFL licence file alongside); falls back to ui-rounded / system-ui.
+**Contrast check (WCAG AA 4.5:1 for text)** — computed for every text/background pair: plum 12.6–15.1, rose 7.6–9.2, muted 5.9–7.0, white on amber 5.0, white on grey-plum 7.0, pink-dark text 5.0–6.0. Placeholder text set to muted (7.0 on white).
+**Problems found and how they were handled**
+- White on strong pink #E6007E is only 4.50:1, right at the limit, so nav and button text is bold.
+- Strong pink as normal text on pink cards fails (4.1 / 3.75), so pink text on light backgrounds uses #C2006A instead (KPI values, probability, pills).
+- Amber text on #FFE3EF fails (4.18), so amber is only used as a pill background with white text.
+- The light-pink border #F8BBD9 is 1.6:1, too faint for form controls (3:1 needed), so inputs/selects use a medium pink outline #D6589A (3.3:1 on pink cards, 3.7 on white).
+- First screenshot showed the calibration legend's dashed swatch as a smudge; switched the legend to line markers.
+**Checked** at 1280px (all 5 pages) and 390px (overview, predict, actions): nav collapses to a menu, tables scroll inside their box.

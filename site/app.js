@@ -27,10 +27,30 @@
 
   function clearCharts() { charts.forEach((c) => c.destroy()); charts = []; }
 
+  // Colours come from the CSS variables in style.css, so the palette lives in one place.
+  const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const C = {
+    pink: cssVar("--chart-1"), pink2: cssVar("--chart-2"), pink3: cssVar("--chart-3"), pink4: cssVar("--chart-4"),
+    contrast: cssVar("--chart-contrast"), grid: cssVar("--chart-grid"),
+  };
+  Chart.defaults.color = C.contrast;
+  Chart.defaults.borderColor = C.grid;
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.font.weight = 600;
+
+  // Map an action label to its status pill class (SPEC: discount / review / hold).
+  const statusClass = (action) => {
+    const a = String(action || "").toLowerCase();
+    if (a.startsWith("discount")) return "status-discount";
+    if (a.startsWith("review")) return "status-review";
+    return "status-hold";
+  };
+  const statusPill = (action) => `<span class="pill status ${statusClass(action)}">${esc(action)}</span>`;
+
   function lineChart(canvas, labels, data, label, yTitle) {
     charts.push(new Chart(canvas, {
       type: "line",
-      data: { labels, datasets: [{ label, data, borderColor: "#2c5fa8", backgroundColor: "#2c5fa8", tension: 0.2 }] },
+      data: { labels, datasets: [{ label, data, borderColor: C.pink, backgroundColor: C.pink, pointBackgroundColor: C.pink, borderWidth: 3, pointRadius: 4, tension: 0.2 }] },
       options: {
         responsive: true, maintainAspectRatio: false,
         plugins: { legend: { display: false } },
@@ -138,7 +158,7 @@
           <div class="big-prob">${fmtPct(p)}</div>
           <p>Expected value of discounting: <strong class="${ev > 0 ? "pos" : "neg"}">${fmtGBP(ev)}</strong></p>
           <p class="muted">Act if p &gt; ${thr == null ? "– (discount never pays)" : fmtPct(thr)} for this product.</p>
-          <p><span class="pill">${esc(verdict)}</span></p>
+          <p>${statusPill(verdict)}</p>
           <h3 style="margin-top:1rem">Top drivers</h3>
           <div class="table-wrap"><table>
             <tr><th>Feature</th><th class="num">Contribution (log-odds)</th></tr>
@@ -182,7 +202,7 @@
         const rows = filtered();
         document.getElementById("a-table").innerHTML =
           `<tr>${cols.map(([, h, c]) => `<th class="${c || ""}">${h}</th>`).join("")}</tr>` +
-          (rows.length ? rows.map((r) => `<tr>${cols.map(([k, , c, f]) => `<td class="${c || ""}">${esc(f ? f(r[k]) : r[k])}</td>`).join("")}</tr>`).join("")
+          (rows.length ? rows.map((r) => `<tr>${cols.map(([k, , c, f]) => `<td class="${c || ""}">${k === "action" ? statusPill(r[k]) : esc(f ? f(r[k]) : r[k])}</td>`).join("")}</tr>`).join("")
             : `<tr><td colspan="${cols.length}" class="muted">No products match these filters.</td></tr>`);
       };
       const csv = () => {
@@ -230,11 +250,12 @@
       charts.push(new Chart(document.getElementById("c-cal"), {
         type: "scatter",
         data: { datasets: [
-          { label: "Model", data: cal.predicted.map((x, i) => ({ x, y: cal.observed[i] })), showLine: true, borderColor: "#2c5fa8", backgroundColor: "#2c5fa8" },
-          { label: "Perfect", data: [{ x: 0, y: 0 }, { x: 1, y: 1 }], showLine: true, borderDash: [5, 5], borderColor: "#999", pointRadius: 0 },
+          { label: "Model", data: cal.predicted.map((x, i) => ({ x, y: cal.observed[i] })), showLine: true, borderColor: C.pink, backgroundColor: C.pink, borderWidth: 3, pointRadius: 4 },
+          { label: "Perfect", data: [{ x: 0, y: 0 }, { x: 1, y: 1 }], showLine: true, borderDash: [6, 5], borderColor: C.contrast, backgroundColor: C.contrast, borderWidth: 2, pointRadius: 0 },
         ] },
         options: {
           responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { labels: { usePointStyle: true, pointStyle: "line" } } },
           scales: { x: { min: 0, max: 1, title: { display: true, text: "Predicted" } }, y: { min: 0, max: 1, title: { display: true, text: "Observed" } } },
         },
       }));
