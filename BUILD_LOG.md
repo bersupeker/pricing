@@ -60,3 +60,6 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - The light-pink border #F8BBD9 is 1.6:1, too faint for form controls (3:1 needed), so inputs/selects use a medium pink outline #D6589A (3.3:1 on pink cards, 3.7 on white).
 - First screenshot showed the calibration legend's dashed swatch as a smudge; switched the legend to line markers.
 **Checked** at 1280px (all 5 pages) and 390px (overview, predict, actions): nav collapses to a menu, tables scroll inside their box.
+
+## 2026-11-30 — Brand name
+- Top-left brand in the nav bar changed from "Pricing Intervention" to "BP Pricing" (user request). Browser tab title unchanged.
