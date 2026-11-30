@@ -1,11 +1,13 @@
-# Product Pricing Intervention Dashboard
+# BP Pricing — Product Pricing Intervention Dashboard
 
 Monthly decision support for an online gift retailer: which products to discount, leave alone, or review for bundling/clearance, based on a predicted "stall" next month. See [SPEC.md](SPEC.md).
 
 ## Live site
-**http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com**
+**https://bersupeker.github.io/pricing/** (GitHub Pages, HTTPS — share this one)
 
-Hosted on S3 static website hosting without CloudFront (account not verified for CloudFront; approved by the lecturer).
+AWS mirror: http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com
+
+Hosted on S3 static website hosting without CloudFront (account not verified for CloudFront; approved by the lecturer). Because S3 website hosting has no HTTPS and browsers now try HTTPS first, the main link is GitHub Pages.
 
 > The site currently shows **placeholder data** (yellow banner on every page).
 
@@ -18,6 +20,7 @@ Overview · Segments · Predict & what-if · Action list · Model card
 | `src/` | Numbered Python scripts, run in order (`python src/01_load.py`, ...) |
 | `site/` | Static dashboard (HTML/CSS/JS, Chart.js vendored), data in `site/data/*.json` |
 | `scripts/deploy.sh` | Upload `site/` to the S3 website bucket |
+| `.github/workflows/pages.yml` | Publishes `site/` to GitHub Pages on every push to `main` |
 | `artifacts/`, `reports/figures/` | Model outputs and charts |
 | `DATA_CARD.md`, `BUILD_LOG.md` | Data documentation and build history |
 
@@ -34,7 +37,7 @@ Create `scripts/deploy.env` (gitignored):
 AWS_PROFILE=pricing-dashboard
 BUCKET=pricing-dashboard-102364304304
 ```
-then run `./scripts/deploy.sh` (sign in first with `aws login --profile pricing-dashboard` if the session expired).
+GitHub Pages updates itself when you `git push` changes to `site/`. For the S3 mirror, run `./scripts/deploy.sh` (sign in first with `aws login --profile pricing-dashboard` if the session expired).
 
 ## Data
 UCI Online Retail II, CC BY 4.0. Customer IDs are never published. See [DATA_CARD.md](DATA_CARD.md).

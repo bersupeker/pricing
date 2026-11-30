@@ -63,3 +63,11 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 
 ## 2026-11-30 — Brand name
 - Top-left brand in the nav bar changed from "Pricing Intervention" to "BP Pricing" (user request). Browser tab title also changed to "BP Pricing".
+
+## 2026-11-30 — Hosting: GitHub Pages added as the main link
+**Problem:** people could not open the S3 link. Checked: the site answers over `http://` (200), but `https://` on the S3 website endpoint times out. S3 website hosting has no HTTPS, and browsers now try HTTPS first, so visitors hit a hang or warning. Only CloudFront could add HTTPS on AWS, and the account is not verified for it.
+**Decision (user):** GitHub Pages becomes the main public link (HTTPS, free for a public repo); the S3 website stays as the AWS mirror.
+**Done**
+- `.github/workflows/pages.yml`: on push to `main` touching `site/`, uploads `site/` and deploys it to Pages (official actions: checkout, configure-pages, upload-pages-artifact, deploy-pages).
+- SPEC.md hosting lines, README.md live links and deploy notes updated.
+**Needs the user:** in the repo, Settings → Pages → Source = "GitHub Actions" (can't be set from the CLI without the `gh` tool).

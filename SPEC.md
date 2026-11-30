@@ -71,7 +71,7 @@ For product *i*:
 - Standardise, then run K-means for k = 2..10. Show elbow (inertia) and silhouette charts. Pick k (expected 4–6) from both charts plus business sense.
 - Each segment gets a name, size, revenue share and one recommended action.
 
-## Dashboard (static site on S3 static website hosting, no server or database)
+## Dashboard (static site on GitHub Pages, mirrored on S3 static website hosting; no server or database)
 1. **Overview:** the decision in one sentence; key numbers (products scored, % at risk, revenue at risk, total EV of the plan); filters for segment and Christmas items.
 2. **Segments:** a card for each cluster (name, size, value, action), plus the elbow and silhouette charts.
 3. **Predict and what-if:** pick a product or enter values to get the stall probability and its top drivers. Change price, discount or units to see the probability and EV change. The model runs in the browser from JSON.
@@ -92,7 +92,7 @@ For product *i*:
 
 ## Cost
 - Training runs locally in Python. Outputs are JSON files.
-- Hosting is S3 static website hosting only (public-read bucket, HTTP). CloudFront was dropped because the AWS account is not verified for CloudFront; the lecturer approved this change. The bucket holds only the public dashboard files, no raw data.
+- Hosting: **GitHub Pages** (free, HTTPS) is the main public link, deployed automatically from `site/` by a GitHub Actions workflow on every push. The S3 static website (public-read bucket, HTTP only) is kept as the AWS deployment. CloudFront was dropped because the AWS account is not verified for CloudFront (lecturer approved). GitHub Pages was added because S3 website hosting has no HTTPS and most browsers now try HTTPS first, so viewers could not open the S3 link. Both hold only the public dashboard files, no raw data.
 - No SageMaker, EC2, RDS, NAT gateway, QuickSight or paid AI API.
 - The zero-spend budget alert stays on. Target: under $1.
 
