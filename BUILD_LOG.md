@@ -250,3 +250,7 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - The KPI tiles go to 2 columns.
 - **Checks:** automated headless-Chrome UI test, 18/18 pass. It covers: KPIs = overview.json; filters; action + segment filter = 285 rows; the CSV holds exactly those 285 rows in the current sort; sorting; sliders; the threshold reacting to d and r; and search, p and action matching the export for 51 products. Also checked: no page errors, screenshots of all pages at desktop and phone width.
 - Not done: re-running the parity test after removing `predict()` from model.js. The tool permission check blocked the re-run, and the evaluator code itself didn't change.
+
+## 2026-12-08 — Pages workflow fix
+- The Pages deploy failed on its first attempt 3 times ("No artifacts named github-pages were found"); each time a re-run worked. Cause: upload-pages-artifact and deploy-pages ran in the same job, so deploy sometimes looked for the artifact before GitHub had finalised it. I split it into `build` and `deploy` jobs (`needs: build`), as in GitHub's Pages template.
+- The S3 mirror was not updated for Prompt 8 (the AWS session had expired, and the user said AWS isn't needed). It still serves an older version of the site; GitHub Pages is the main link.
