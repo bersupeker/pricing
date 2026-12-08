@@ -351,3 +351,4 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - Everything else matched against MODEL_CARD.md and BUILD_LOG.md.
 - **Mistake caught before commit:** the first draft's "From" line used a name guessed from the GitHub username. That name isn't in any project file, so it was replaced with a `[Your name]` placeholder for the user to fill in.
 - **Layout fixes after reading the rendered PDF:** wrapped headers and number cells in the two test tables.
+- Later the same day: the user gave the author name ("Bersu"); the memo's From line was updated and the PDF re-rendered.
