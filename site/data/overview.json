@@ -1,13 +1,1 @@
-{
-  "placeholder": true,
-  "decision": "At the start of each month, the pricing/merchandising manager of an online gift retailer decides which products to put on a temporary discount, which to leave alone, and which to review for bundling or clearance.",
-  "scoring_month": "2011-11",
-  "target_month": "2011-12",
-  "kpis": {
-    "products_scored": 0,
-    "pct_at_risk": 0.0,
-    "revenue_at_risk_gbp": 0,
-    "total_ev_gbp": 0
-  },
-  "segments": ["Segment A (placeholder)", "Segment B (placeholder)", "Segment C (placeholder)"]
-}
+{"placeholder":false,"decision":"At the start of each month, the pricing/merchandising manager of an online gift retailer decides which products to put on a temporary discount, which to leave alone, and which to review for bundling or clearance.","scoring_month":"2011-11","target_month":"2011-12","kpis":{"products_scored":2701,"pct_at_risk":0.6616068122917438,"revenue_at_risk_gbp":468133.0,"total_ev_gbp":15188.0,"ev_vs_discount_nothing_gbp":15188.0,"products_to_discount":1047,"products_to_review":740,"products_to_hold":914},"definitions":{"at_risk":"calibrated stall probability ≥ 0.4","revenue_at_risk":"expected lost revenue next month = Σ p × s × R (R = mean monthly revenue t-2..t)","total_ev":"Σ EV of the products the plan discounts (discount nothing = £0)"},"segments":["Year-round bestsellers","Christmas & winter seasonals","Higher-price steady sellers","Budget bulk-order lines","Slow-moving niche items","New / unsegmented"],"by_segment":[{"segment":"Budget bulk-order lines","products_scored":253,"at_risk":215,"discount":149,"revenue_at_risk_gbp":4661.52,"total_ev_gbp":258.587},{"segment":"Christmas & winter seasonals","products_scored":278,"at_risk":196,"discount":102,"revenue_at_risk_gbp":55952.2,"total_ev_gbp":1266.05},{"segment":"Higher-price steady sellers","products_scored":561,"at_risk":271,"discount":131,"revenue_at_risk_gbp":28741.6,"total_ev_gbp":1081.57},{"segment":"New / unsegmented","products_scored":715,"at_risk":510,"discount":349,"revenue_at_risk_gbp":186155.0,"total_ev_gbp":7737.22},{"segment":"Slow-moving niche items","products_scored":175,"at_risk":90,"discount":31,"revenue_at_risk_gbp":1756.66,"total_ev_gbp":31.4246},{"segment":"Year-round bestsellers","products_scored":719,"at_risk":505,"discount":285,"revenue_at_risk_gbp":190866.0,"total_ev_gbp":4813.12}],"assumptions":{"margin":0.4,"discount":0.15,"recovery":0.5,"shortfall_s":0.805792,"threshold":0.531864}}

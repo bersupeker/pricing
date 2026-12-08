@@ -23,7 +23,7 @@ Overview · Segments · Predict & what-if · Action list · Model card
 | `scripts/deploy.sh` | Upload `site/` to the S3 website bucket |
 | `.github/workflows/pages.yml` | Publishes `site/` to GitHub Pages on every push to `main` |
 | `artifacts/`, `reports/figures/` | Model outputs and charts |
-| `DATA_CARD.md`, `BUILD_LOG.md` | Data documentation and build history |
+| `DATA_CARD.md`, `MODEL_CARD.md`, `BUILD_LOG.md` | Data and model documentation, build history |
 
 ## Run locally
 ```bash

@@ -170,3 +170,44 @@ Compared each segment's medians with the all-product median (velocity 37.8/month
 - Steady mid-range → **Higher-price steady sellers**: **what went wrong** — "mid-range" was inaccurate: median price £2.95 is *above* average (£1.95), with small orders (bulk 12%) and steady demand (CV 0.84). Top items look like homeware (cabinets, storage cubes, bread bin), but only 2% of the segment's names contain such words, so the name is based on the profile, not "homeware".
 - Long tail → **Slow-moving niche items**: ~2.4 units/month (16× below average), one country, price never varies (price CV 0.01). "Long tail" was generic.
 - `name_segments()` now asserts each name still fits its profile (e.g. seasonal Q4 share > 1.5× the median; budget bulk = lowest price and bulk > 60%; higher-price = price ≥ median and CV < 1; year-round = Q4 share within 10 points of the median). Segments and actions are unchanged; only names changed.
+
+## 2026-12-08 — Prompt 6: one-time test evaluation, live scoring, site exports
+**How the test set was protected**
+- `src/05_evaluate_export.py` is the only script that reads test rows. It refuses to run if `artifacts/TEST_USED.txt` exists unless `--force` is passed (checked: second run exits with code 1 before reading any data).
+- Added `--dry-run --out <folder>`: runs the whole pipeline with validation rows standing in for test and writes to a scratch folder, without reading test or writing TEST_USED.txt. Used it to debug before the real run; it reproduced the validation metrics exactly (PR-AUC 0.6275), confirming the saved model + calibrator load correctly.
+- The real run read the test set once: 2026-12-08 14:20, commit 5d82773, 7,718 eligible rows.
+
+**Bugs caught in the dry run (before touching test)**
+- The Customer ID grep flagged MODEL_CARD.md because it *mentions* "Customer ID" in the data-handling sentence. Narrowed the check to what is published or stored: all of `site/` and `artifacts/` (with -I to skip binary files). Passes.
+- products.json was 2.7 MB because every product repeated the 24 feature names; switched to a list in `feature_order` → 1.73 MB.
+- Negative money printed as "£-166,897" in MODEL_CARD.md; fixed to "−£166,897".
+
+**Test results (decision months 2011-08..10, stall rate 24.2% vs 32.9% on validation)**
+
+| | PR-AUC | ROC-AUC | Brier | EV (act if p > 0.532) |
+|---|---:|---:|---:|---:|
+| LightGBM calibrated | **0.565** | **0.779** | **0.146** | **£3,741** (852 discounts) |
+| Logistic regression | 0.480 | 0.687 | 0.177 | £616 |
+| Rule | 0.364 | 0.652 | 0.170 | −£2,623 |
+| Discount nothing | | | | £0 |
+| Discount everything | | | | −£255,379 |
+
+- **Overfitting?** No sign of it. PR-AUC fell 0.627 → 0.565, but the base rate fell too (0.329 → 0.242) and PR-AUC depends on it: lift over random rose from 1.91× to 2.33×. ROC-AUC, which doesn't depend on the base rate, rose 0.751 → 0.779; Brier improved 0.178 → 0.146. Calibration on test stays close to the diagonal.
+- **EV is much smaller than on validation** (£3.7k vs £10.0k): the test months are the pre-Christmas peak, fewer products stall, so fewer discounts pay. The model is still the only policy clearly above "discount nothing"; the rule loses money.
+
+**Where it fails (test)**
+- New products (< 6 months): PR-AUC 0.31 vs 0.59 for established ones. 6 of the 10 most confident misses are launches in their first 1–2 months (e.g. the WALL ART range, Oct 2011): the launch month looks like strong growth (high trend), the model says "safe" (p ≈ 0.02–0.04), then sales halve after the first wholesale orders.
+- Christmas & winter seasonals: over-predicted by 8 points (predicted 23%, actual 15%) and weaker ranking (PR-AUC 0.49); Christmas-named items: predicted 17%, actual 10%. Pre-Christmas months are exactly when these keep selling.
+- Year-round bestsellers and new/unsegmented products rank worse (PR-AUC 0.47 / 0.43): low stall rates make stalls hard to find.
+- Price bands barely matter (PR-AUC 0.42–0.46 in all quartiles); "no sales in month t" is easy (PR-AUC 0.87).
+
+**Live month (2011-11 → Dec 2011), 2,701 products scored**
+- Plan: 1,047 discount · 740 review (bundle or clear) · 914 hold; plan EV £15,188; 66% "at risk"; expected revenue at risk £468k. Mean p is 0.50 because December follows the wholesale Christmas peak (Nov→Dec 2010 stall rate was 55%).
+- Top-3 drivers per product from LightGBM pred_contrib; checked that bias + contributions = raw score (max error 8e-15).
+
+**Exports:** `site/data/overview.json`, `segments.json` (incl. elbow/silhouette), `products.json` (1.73 MB: features in model order, segment medians, B/C/EV, action, drivers, description), `model.json` (1.48 MB: LightGBM dump_model + Platt a/b + feature order + EV params), `model_card.json`. overview/segments/model_card keep the fields the current skeleton reads, so those pages already show real data; `predict.json` and `actions.json` placeholders stay until Prompt 8 rebuilds those pages. `MODEL_CARD.md` written. Customer ID grep over site/ and artifacts/: no matches.
+
+**Decisions / unsure**
+- "At risk" (for the review label and KPI) = calibrated p ≥ 0.40. SPEC doesn't define it. Because the EV threshold is 0.532 for every product, "review" = 0.40 ≤ p ≤ 0.532.
+- 715 live products have no segment (first sold after Sep 2010) → "New / unsegmented". They are scored but get no segment action.
+- Segment action vs model action can disagree (e.g. 31 slow-moving niche items get "discount" from the EV rule though the segment advice is "don't discount"). Prompt 8 should show both.

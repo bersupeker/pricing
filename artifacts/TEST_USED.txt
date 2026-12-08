@@ -1,0 +1,1 @@
+Test set read on 2026-12-08T14:20:54 by src/05_evaluate_export.py at commit 5d82773; 7,718 eligible test rows.
