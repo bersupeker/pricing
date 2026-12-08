@@ -5,9 +5,22 @@
   const toggle = document.querySelector(".nav-toggle");
   const cache = {};
   let charts = [];
+  let refreshMoney = null;   // set by a page that can re-render its numbers in place (keeps filters/sliders)
+
+  // ---------- Money units ----------
+  // Display-only rescaling to today's pounds (UK CPI, data/money.json). The model, its inputs, the threshold and
+  // the plan always stay in 2011 £: only the formatters below and the what-if price box use the factor.
+  const MONEY = { today: false, factor: 1, label: "", info: null };
+  const toDisplay = (v) => (MONEY.today ? v * MONEY.factor : v);   // 2011 £ → shown £
+  const toModel = (v) => (MONEY.today ? v / MONEY.factor : v);     // shown £ → 2011 £ (model input)
+  const unitTag = () => (MONEY.today ? ` (${MONEY.label})` : "");
+  const gbpRaw = (v) => (v < 0 ? "−£" : "£") + Math.abs(Math.round(v)).toLocaleString("en-GB");
 
   // ---------- Formatting ----------
-  const fmtGBP = (v) => (v == null || Number.isNaN(v) ? "–" : (v < 0 ? "−£" : "£") + Math.abs(Math.round(v)).toLocaleString("en-GB"));
+  const fmtGBP = (v) => (v == null || Number.isNaN(v) ? "–" : gbpRaw(toDisplay(v)) + unitTag());
+  const fmtPrice = (v) => (v == null || Number.isNaN(v) ? "–" : "£" + toDisplay(v).toFixed(2) + unitTag());
+  // Money written inside text from the data (e.g. price-band names "Q1 (≤ £0.85)")
+  const convText = (t) => (MONEY.today && /£\d/.test(t) ? t.replace(/£(\d+(?:\.\d+)?)/g, (_, n) => "£" + toDisplay(+n).toFixed(2)) + unitTag() : t);
   const fmtSigned = (v) => (v == null ? "–" : (v > 0 ? "+" : "") + fmtGBP(v));
   const fmtPct = (v, dp = 1) => (v == null || Number.isNaN(v) ? "–" : (v * 100).toFixed(dp) + "%");
   const fmtPts = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v * 100).toFixed(1) + " pts";
@@ -52,7 +65,7 @@
     seasonal_ratio_ly: "Same month last year vs its 3-month avg", log_revenue_3m: "Revenue, last 3 months",
     invoices_t: "Orders this month", customers_3m: "Customers (3 months)", countries_3m: "Countries (3 months)",
     uk_share_3m: "UK share of units", bulk_share_3m: "Bulk-order share of units", cancel_rate_3m: "Cancellation rate",
-    price_median_t: "Median price this month (£)", price_change_vs_prev3: "Price change vs previous 3 months",
+    price_median_t: "Median price this month", price_change_vs_prev3: "Price change vs previous 3 months",
     price_cv_3m: "Price variation (3 months)", price_vs_12m_median: "Price vs 12-month median",
     next_month_of_year: "Month being predicted", next_is_q4: "Predicting Oct–Dec", christmas_item: "Christmas item",
   };
@@ -62,7 +75,7 @@
     if (f === "log_revenue_3m") return fmtGBP(Math.expm1(v));
     if (f === "next_month_of_year") return MONTHS[v] || v;
     if (f === "next_is_q4" || f === "christmas_item") return v ? "yes" : "no";
-    if (f === "price_median_t") return "£" + v.toFixed(2);
+    if (f === "price_median_t") return fmtPrice(v);
     if (/share|rate|price_change|price_vs/.test(f)) return (f.startsWith("price_") && v > 0 ? "+" : "") + (v * 100).toFixed(0) + "%";
     if (/^units|^mean|invoices|customers|countries|months_with|age/.test(f)) return Number.isInteger(v) ? fmtInt(v) : v.toFixed(1);
     return v.toFixed(2);
@@ -126,7 +139,9 @@
         const seg = $("f-seg").value, xmas = $("f-xmas").checked;
         const rows = P.products.filter((p) => (!seg || p.segment === seg) && (!xmas || p.christmas));
         const k = summarise(rows);
-        const tile = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
+        // In the big KPI numbers the "(2026 £)" tag goes on its own small line
+        const big = (v) => v.replace(/ \((\d{4} £)\)$/, '<span class="unit">in $1</span>');
+        const tile = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${big(value)}</div><div class="sub">${sub}</div></div>`;
         $("kpis").innerHTML = !k.n ? `<p class="muted">No products match these filters.</p>` : [
           tile("Products scored", fmtInt(k.n), "≥ 10 units in the last 3 months"),
           tile("At risk of stalling", fmtPct(k.atRisk / k.n), `${fmtInt(k.atRisk)} products`),
@@ -145,6 +160,7 @@
           bySeg.map((r) => `<tr><td>${esc(r.x)}</td><td class="num">${fmtInt(r.n)}</td><td class="num">${fmtPct(r.atRisk / r.n, 0)}</td><td class="num">${fmtInt(r.disc)}</td><td class="num">${fmtInt(r.review)}</td><td class="num">${fmtInt(r.hold)}</td><td class="num">${fmtGBP(r.ev)}</td></tr>`).join("") + "</tbody>";
       };
       ["f-seg", "f-xmas"].forEach((id) => $(id).addEventListener("input", render));
+      refreshMoney = render;
       render();
     },
 
@@ -159,7 +175,7 @@
             <div><span class="value">${fmtInt(s.size)}</span><span class="sub">products</span></div>
             <div><span class="value">${fmtPct(s.revenue_share, 0)}</span><span class="sub">of revenue</span></div>
           </div>
-          <p class="small muted">Typical product: ${fmtInt(m(s).velocity)} units/month · £${m(s).median_price.toFixed(2)} · ${fmtPct(m(s).bulk_share, 0)} bulk orders · ${fmtPct(m(s).q4_share, 0)} sold Oct–Dec</p>
+          <p class="small muted">Typical product: ${fmtInt(m(s).velocity)} units/month · ${fmtPrice(m(s).median_price)} · ${fmtPct(m(s).bulk_share, 0)} bulk orders · ${fmtPct(m(s).q4_share, 0)} sold Oct–Dec</p>
           <p class="action"><strong>Recommended action:</strong> ${esc(s.action)}</p>
         </div>`).join("");
       app.innerHTML = `
@@ -210,6 +226,7 @@
             <h3>What if…</h3>
             <div class="sliders">
               <label>Price change this month <output id="o-price"></output><input type="range" id="s-price" min="-30" max="30" step="1"></label>
+              <label class="price-box"><span id="o-price-unit"></span><input type="number" id="p-price" min="0.01" step="0.01" inputmode="decimal"></label>
               <label>Units sold this month <output id="o-units"></output><input type="range" id="s-units" min="0" step="1"></label>
               <label>Discount d <output id="o-d"></output><input type="range" id="s-d" min="0" max="50" step="1"></label>
               <label>Margin m <output id="o-m"></output><input type="range" id="s-m" min="5" max="80" step="1"></label>
@@ -229,12 +246,22 @@
         </div>`;
 
       const sl = (id) => $(id);
+      // priceX = price change in month t as a fraction; always defined in 2011 £ (the model's unit)
+      let priceX = 0;
+      const price0 = () => prod.features[idx.price_median_t];
+      const syncPriceBox = () => {
+        $("o-price-unit").textContent = `…or type the price this month (in ${MONEY.today ? MONEY.label : "2011 £"})`;
+        $("p-price").disabled = price0() == null;
+        $("p-price").value = price0() == null ? "" : toDisplay(price0() * (1 + priceX)).toFixed(2);
+      };
       const setDefaults = () => {
         const u = prod.features[idx.units_t];
-        sl("s-price").value = 0; sl("s-price").disabled = prod.features[idx.price_median_t] == null;
+        priceX = 0;
+        sl("s-price").value = 0; sl("s-price").disabled = price0() == null;
         sl("s-units").max = Math.max(10, Math.ceil(3 * Math.max(u, prod.baseline_units)));
         sl("s-units").value = u;
         sl("s-d").value = Math.round(A0.discount * 100); sl("s-m").value = Math.round(A0.margin * 100); sl("s-r").value = Math.round(A0.recovery * 100);
+        syncPriceBox();
       };
 
       // Rebuild the model inputs for a price change x and units u in month t (definitions from src/02_panel.py).
@@ -264,9 +291,9 @@
       };
 
       const update = () => {
-        const x = +sl("s-price").value / 100, u = +sl("s-units").value;
+        const x = priceX, u = +sl("s-units").value;
         const A = { ...A0, discount: +sl("s-d").value / 100, margin: +sl("s-m").value / 100, recovery: +sl("s-r").value / 100 };
-        $("o-price").textContent = (x > 0 ? "+" : "") + Math.round(x * 100) + "%" + (sl("s-price").disabled ? " (no sales this month)" : "");
+        $("o-price").textContent = (x > 0 ? "+" : "") + (Math.abs(x) < 0.1 ? (x * 100).toFixed(1).replace(/\.0$/, "") : Math.round(x * 100)) + "%" + (sl("s-price").disabled ? " (no sales this month)" : "");
         $("o-units").textContent = fmtInt(u) + (u === prod.features[idx.units_t] ? " (actual)" : "");
         $("o-d").textContent = fmtPct(A.discount, 0); $("o-m").textContent = fmtPct(A.margin, 0); $("o-r").textContent = fmtPct(A.recovery, 0);
 
@@ -301,16 +328,15 @@
         $("p-moves-note").textContent = `How much each input changes p compared with a typical product in "${prod.segment}" (that input reset to the segment median, everything else kept). Updates with the sliders.`;
       };
 
-      const show = () => {
+      const renderHead = () => {
         $("p-head").innerHTML = `<div class="prod-head"><h2 class="tight">${esc(prod.description)}</h2>
           <span class="pill">${esc(prod.stock_code)}</span> <span class="pill">${esc(prod.segment)}</span>${prod.christmas ? ' <span class="pill">Christmas item</span>' : ""}
-          <span class="muted small">· ${fmtGBP(prod.revenue_mean_3m_gbp)}/month revenue · ${fmtInt(prod.baseline_units)} units/month (3-month avg)</span></div>`;
+          <span class="muted small">· ${fmtGBP(prod.revenue_mean_3m_gbp)}/month revenue · price ${fmtPrice(price0())} · ${fmtInt(prod.baseline_units)} units/month (3-month avg)</span></div>`;
         $("p-drivers").innerHTML = `<thead><tr><th>Input</th><th class="num">Value</th><th class="num">Push</th></tr></thead><tbody>` +
           prod.drivers.map((dr) => `<tr><td>${esc(FEAT[dr.feature] || dr.feature)}</td><td class="num">${esc(fmtFeat(dr.feature, dr.value))}</td>
             <td class="num ${dr.contribution > 0 ? "pos" : "neg"}">${dr.contribution > 0 ? "↑ stall" : "↓ stall"} (${dr.contribution > 0 ? "+" : "−"}${Math.abs(dr.contribution).toFixed(2)})</td></tr>`).join("") + "</tbody>";
-        setDefaults();
-        update();
       };
+      const show = () => { renderHead(); setDefaults(); update(); };
 
       $("p-search").addEventListener("change", (e) => {
         const v = e.target.value.trim().toLowerCase();
@@ -318,6 +344,16 @@
         if (hit) { prod = hit; e.target.value = label(prod); history.replaceState(null, "", `#/predict?code=${encodeURIComponent(prod.stock_code)}`); show(); }
       });
       app.querySelectorAll("input[type=range]").forEach((el) => el.addEventListener("input", update));
+      sl("s-price").addEventListener("input", () => { priceX = +sl("s-price").value / 100; syncPriceBox(); update(); });
+      $("p-price").addEventListener("input", () => {
+        const v = +$("p-price").value;
+        if (!(v > 0) || price0() == null) return;
+        const x = toModel(v) / price0() - 1;              // typed price (shown units) → 2011 £ → change vs actual
+        priceX = Math.abs(x) < 1e-9 ? 0 : x;
+        sl("s-price").value = Math.max(-30, Math.min(30, Math.round(priceX * 100)));
+        update();
+      });
+      refreshMoney = () => { renderHead(); syncPriceBox(); update(); };
       $("p-reset").addEventListener("click", () => { setDefaults(); update(); });
       $("p-search").value = label(prod);
       show();
@@ -391,7 +427,13 @@
         const q = (v) => (typeof v === "number" ? String(v).replace(".", dec)
           : typeof v === "boolean" ? (v ? "yes" : "no")
           : `"${String(v ?? "").replace(/"/g, '""')}"`);
-        const text = [keys.join(sep), ...filtered().map((r) => keys.map((k) => q(r[k])).join(sep))].join("\r\n");
+        // Money columns stay in 2011 £; with the "£ today" view on, converted copies are added as *_<year>gbp.
+        const moneyKeys = ["revenue_mean_3m_gbp", "B_gbp", "C_gbp", "ev_gbp"];
+        const year = MONEY.info ? MONEY.info.target.slice(-4) : "";
+        const extra = MONEY.today ? moneyKeys.map((k) => [k.replace(/_gbp$/, `_${year}gbp`), (r) => +(r[k] * MONEY.factor).toPrecision(12)]) : [];
+        const header = [...keys, ...extra.map(([h]) => h)];
+        const line = (r) => [...keys.map((k) => q(r[k])), ...extra.map(([, f]) => q(f(r)))].join(sep);
+        const text = [header.join(sep), ...filtered().map(line)].join("\r\n");
         const a = document.createElement("a");
         a.href = URL.createObjectURL(new Blob(["﻿" + text], { type: "text/csv;charset=utf-8" }));
         a.download = `bp_pricing_action_list_${P.target_month}.csv`;
@@ -406,6 +448,7 @@
         render();
       });
       ["a-seg", "a-act", "a-xmas", "a-q"].forEach((id) => $(id).addEventListener("input", render));
+      refreshMoney = render;
       $("a-csv").addEventListener("click", csv);
       render();
     },
@@ -464,7 +507,7 @@
         <div class="table-wrap"><table>
           <thead><tr><th>Group</th><th>Slice</th><th class="num">Rows</th><th class="num">Stalled</th><th class="num">Predicted</th><th class="num">ROC-AUC</th><th class="num">PR-AUC</th><th>Flag</th></tr></thead><tbody>
           ${dims.map((dim) => d.slices.filter((s) => s.dimension === dim).map((s, i) => `<tr>
-            <td>${i === 0 ? esc(dim) : ""}</td><td>${esc(s.slice)}</td><td class="num">${fmtInt(s.n)}</td><td class="num">${fmtPct(s.stall_rate, 0)}</td>
+            <td>${i === 0 ? esc(dim) : ""}</td><td>${esc(convText(s.slice))}</td><td class="num">${fmtInt(s.n)}</td><td class="num">${fmtPct(s.stall_rate, 0)}</td>
             <td class="num">${fmtPct(s.mean_pred, 0)}</td><td class="num">${fmtNum(s.roc_auc, 2)}</td><td class="num">${fmtNum(s.pr_auc, 2)}</td><td>${flags(s)}</td></tr>`).join("")).join("")}
         </tbody></table></div>
         <p class="small muted" style="margin-top:.6rem">"Ranks worse" = ROC-AUC more than 0.05 below the overall ${fmtNum(lgbm.roc_auc, 2)}. "Over/under-predicts" = average predicted and actual stall rate more than 5 points apart.
@@ -488,6 +531,7 @@
             <li>Review (bundle or clear) when p ≥ 40% but a discount doesn't pay; hold otherwise.</li>
           </ul>
           <p class="small muted">These are assumptions, not estimates: the data has no record of deliberate discounts, so r can't be measured. Change them on Predict &amp; what-if.</p>
+          <p class="small">${moneyNote()}</p>
         </div>
 
         <h2>Limits</h2>
@@ -529,6 +573,7 @@
     nav.classList.remove("open");
     toggle.setAttribute("aria-expanded", "false");
     clearCharts();
+    refreshMoney = null;
     app.innerHTML = `<p class="muted">Loading…</p>`;
     try {
       await pages[page]();
@@ -544,5 +589,34 @@
     toggle.setAttribute("aria-expanded", String(open));
   });
   window.addEventListener("hashchange", route);
-  route();
+
+  // Money toggle in the nav bar. Choice is remembered in this browser.
+  function moneyNote() {
+    const f = MONEY.info ? MONEY.info.factor.toFixed(2) : "1.53";
+    return `Money can be shown in ${MONEY.info ? esc(MONEY.info.target) : "Oct 2026"} pounds using UK CPI (factor ${f}). This rescales amounts only; predictions, threshold and the plan do not change, and demand is still 2009–2011.`
+      + (MONEY.info ? ` Source: <a href="${esc(MONEY.info.source.split(", ")[1])}">${esc(MONEY.info.source.split(",")[0])}</a>, ${esc(MONEY.info.base)} = ${MONEY.info.cpi_base}, ${esc(MONEY.info.target)} = ${MONEY.info.cpi_target}.` : "");
+  }
+  const moneyBox = document.querySelector(".money-toggle");
+  function setMoney(today) {
+    MONEY.today = today && MONEY.info != null;
+    MONEY.factor = MONEY.today ? MONEY.info.factor : 1;
+    moneyBox.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.m === "today") === MONEY.today)));
+    try { localStorage.setItem("bp-money", MONEY.today ? "today" : "2011"); } catch (e) { /* private mode */ }
+  }
+  moneyBox.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-m]");
+    if (!b || (b.dataset.m === "today") === MONEY.today) return;
+    setMoney(b.dataset.m === "today");
+    if (refreshMoney) refreshMoney(); else route();
+  });
+  load("money").then((m) => {
+    MONEY.info = m;
+    MONEY.label = `${m.target.slice(-4)} £`;
+    moneyBox.querySelector('[data-m="today"] .long').textContent = `£ today (×${m.factor.toFixed(2)}, CPI)`;
+    moneyBox.querySelector('[data-m="today"] .short').textContent = `£ ${m.target.slice(-4)}`;
+    moneyBox.title = `Show money in ${m.target} pounds (UK CPI ×${m.factor.toFixed(2)}). Predictions and the plan don't change.`;
+    moneyBox.hidden = false;
+    let saved = "2011"; try { saved = localStorage.getItem("bp-money") || "2011"; } catch (e) { /* ignore */ }
+    setMoney(saved === "today");
+  }).catch(() => { /* money.json missing: toggle stays hidden, everything shows 2011 £ */ }).finally(route);
 })();

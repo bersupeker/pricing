@@ -224,3 +224,23 @@ table.wrap-first th { white-space: normal; }
 .plan-line { margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--pink-border); }
 .csv-group { display: flex; gap: .7rem; align-items: end; flex-wrap: wrap; }
 .small-label { font-size: .8rem; }
+
+/* Money units toggle (nav bar): white on strong pink, selected = white pill */
+.money-toggle { display: inline-flex; border: 2px solid var(--on-pink); border-radius: 999px; padding: 2px; gap: 2px; flex: 0 0 auto; order: 3; margin-left: auto; }
+.money-toggle[hidden] { display: none; }
+.money-toggle button {
+  font: inherit; font-weight: 800; font-size: .85rem; border: none; border-radius: 999px; padding: .25rem .7rem;
+  background: transparent; color: var(--on-pink); cursor: pointer; white-space: nowrap;
+}
+.money-toggle button:hover { background: var(--pink-dark); }
+.money-toggle button[aria-pressed="true"] { background: var(--white); color: var(--pink-dark); }
+.money-toggle .short { display: none; }
+.price-box input { width: 9rem; margin-top: .25rem; grid-column: 1 / -1; }
+.price-box { font-weight: 600 !important; color: var(--muted) !important; }
+@media (max-width: 720px) {
+  .money-toggle .long { display: none; }
+  .money-toggle .short { display: inline; }
+  .money-toggle button { padding: .2rem .55rem; font-size: .8rem; }
+  .nav-toggle { margin-left: .5rem; order: 4; }
+}
+.kpi .value .unit { display: block; font-size: .78rem; font-weight: 800; color: var(--muted); line-height: 1.2; }

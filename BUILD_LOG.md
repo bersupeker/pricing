@@ -312,3 +312,20 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - (d) `node tests/parity.test.js` has never been run with Node (not installed); the same file passes in Chrome.
   - (e) Any memo/slides for the hand-in are not in SPEC's list and not in the repo (figures for them are in `reports/figures/`).
 - **User decisions on the open items (2026-12-08):** keep the repo **public** (needed for GitHub Pages on a free account). **No further AWS work:** the S3 mirror stays on the old placeholder version (the README says so and points to GitHub Pages), and the live AWS inventory and the `aws ce get-cost-and-usage` check are skipped. The last confirmed AWS state is from this log: one budget, one S3 bucket, no CloudFront; Free plan with a zero-spend alert.
+
+## 2026-12-08 — Optional "today's money" view (CPI)
+- **CPI values checked at the source before use:** the ONS D7BT CSV (CPI INDEX 00: ALL ITEMS, 2015=100) gives Nov 2011 = 94.6 and Oct 2026 = 144.9. Oct 2026 is the latest published month (released 18 Nov 2026). Factor = 144.9 / 94.6 = 1.5317, stored in full in `site/data/money.json` (JSON can't hold the expression `144.9/94.6`).
+- **Nav toggle** "£ 2011" (default) / "£ today (×1.53, CPI)" (short "£ 2011 / £ 2026" on phones). The choice is remembered in the browser; switching keeps the current filters and slider positions.
+- **Only display formatters convert.** `fmtGBP`/`fmtPrice`, plus price-band names in the model card. Every converted number carries "(2026 £)" ("in 2026 £" under the big KPI numbers). Converted: KPIs, revenue at risk, EV, B/C/R, plan EV, table money, typical segment prices, price features in the driver tables, test-set EV by policy. The B and C "per £1" ratios are unit-free and unchanged.
+- **Model inputs stay in 2011 £.** Predict & what-if has a new "…or type the price this month" box next to the % slider. A price typed while the toggle is on is divided by the factor before it becomes a price change for model.js. Changes below 1e-9 snap to 0, so float noise can't nudge a value across a tree split (see Prompt 7).
+- **CSV:** the 2011 £ columns are unchanged; with the toggle on, `revenue_mean_3m_2026gbp`, `B_2026gbp`, `C_2026gbp` and `ev_2026gbp` are added.
+- **Model card page and MODEL_CARD.md:** added "Money can be shown in Oct 2026 pounds using UK CPI (factor 1.53). This rescales amounts only; predictions, threshold and the plan do not change, and demand is still 2009–2011."
+- **Test `tests/money_toggle.html`** (browser test; serve the repo root): 17/17 pass.
+  - Overview counts and plan identical on/off; money = 2011 × factor and labelled.
+  - P(stall) and action identical for all 2,701 Action-list rows.
+  - The CSV keeps its 11 columns and adds 4 converted ones (2011 values unchanged, converted = × factor).
+  - p, threshold and action identical when toggling for 31 products, and a +20% price typed in 2026 £ gives exactly the same p and plan as the same price in 2011 £.
+  - CPI note present; segment prices and price bands labelled only when on.
+- **Mistake caught by the test:** its first tolerance ignored that displayed 2011 figures are already rounded to £1 (error up to £0.50 × 1.53 + £0.50). One check failed on rounding, not on the site, and the tolerance was fixed with that reasoning written in the test.
+- **Layout fixes from screenshots:** the "(2026 £)" tag wrapped onto its own line in the big KPI numbers (now a small "in 2026 £" line), and the price box label was split by the slider grid (now one line).
+- **Re-run:** the earlier 18 UI checks, slider directions, and the mobile check (390 px) with the toggle both off and on: all pass, no sideways scrolling.

@@ -178,3 +178,41 @@ Final pass before submission:
 Commit and push to my private GitHub repo (create it with `gh repo create --private` if it doesn't exist; ask me first).
 ```
 **You check:** add your own "what Claude got wrong" notes to BUILD_LOG.md, then share the repo with your instructor.
+
+---
+
+## Prompt 10: Two-page decision memo (PDF)
+```
+Write the two-page decision memo for the hand-in: memo/decision_memo.md (source) and memo/decision_memo.pdf (final). The reader is the pricing manager, not a data scientist: plain business language, no code, no jargon without a one-line explanation.
+
+Content, in this order:
+1. Title, my name, date, and the live dashboard link (https://bersupeker.github.io/pricing/).
+2. Recommendation in 2-3 sentences at the top: what to do each month, for which products, and what NOT to do. Base it honestly on our results: the model plan beats discount-nothing and both baselines on the test set, discount-everything loses a lot of money, and the gain is modest and seasonal. So recommend a targeted, monthly discount list plus a small controlled pilot to measure the real discount effect before rolling out.
+3. Money impact: a small table of EV by policy on the test set (model, logistic regression, rule, discount nothing, discount everything) and the live-month plan (Dec 2011): number of products to discount, revenue at risk, plan EV. Include one sentence on sensitivity from the what-if checks (e.g. discount 5% -> 50% and how the plan EV and product count change).
+4. Segment actions: a compact table of the 5 segments with size, revenue share and recommended action.
+5. Why trust it: PR-AUC / ROC-AUC vs baselines on the held-out test set (used once), calibration in one sentence, and that the threshold comes from expected value, not 0.5.
+6. Limits: margin/discount/recovery are assumptions, not data; recovery r is not measured (no causal evidence of discount effect); wholesale quantity-tier pricing distorts price features; only 2 years of history; test period is Aug–Oct (pre-Christmas); trees are not monotonic; where the model fails (from MODEL_CARD.md).
+7. Next steps: 3 bullets (pilot design, what to measure, when to retrain).
+
+Rules:
+- EVERY number must come from the repo files (MODEL_CARD.md, README.md, artifacts/, site/data/*.json, BUILD_LOG.md). Do not invent or round in a misleading way. Write memo/numbers_check.md listing each number in the memo with the file and field it came from.
+- Exactly 2 A4 pages, no more. Body text 10.5-11 pt, margins at least 1.8 cm. If it doesn't fit, cut words, not font size. At most one small figure (reuse one from reports/figures/ only if it earns its space).
+- Styling: print-friendly version of our look: white page, pink accents for headings and table headers (#E6007E / #8C0F4F), deep plum body text (#4A0E2E).
+- Build the PDF from HTML with headless Chrome print-to-PDF (or pandoc if easier). Then verify: the page count is 2 (check with pypdf or pdfinfo), render both pages to PNG and look at them for overflow, cut tables or orphaned headings.
+Append to BUILD_LOG.md and commit.
+```
+**You check:** read the PDF yourself. Does the first paragraph tell a manager what to do? Pick 3 numbers and confirm them in numbers_check.md. Make sure your name is right.
+
+---
+
+## Prompt 11: Private hand-in repo `bp.pricing.pv`
+```
+Create a PRIVATE GitHub repo named bp.pricing.pv for the hand-in, and share it with my lecturer. The existing public repo bersupeker/pricing must stay public and unchanged, because GitHub Pages (the live dashboard) needs it on a free account.
+1. Check `gh auth status`. Show me the commands before running anything that creates or shares a repo.
+2. Run `gh repo create bersupeker/bp.pricing.pv --private` and add it as a second remote named `handin`. Push main with full history. Do NOT change or remove the `origin` remote.
+3. Confirm the private repo contains: SPEC.md, DATA_CARD.md, MODEL_CARD.md, BUILD_LOG.md (with the "What Claude got wrong" summary at the top), README.md, memo/decision_memo.pdf, src/, site/, tests/, reports/figures/. Confirm it contains NO data/raw, data/processed, .venv, scripts/deploy.env, AWS credentials or Customer IDs (grep the pushed tree).
+4. In README.md, add a short "Hand-in" section at the top: live dashboard link, that this private repo is the hand-in copy of the public hosting repo, and links to the four documents and the memo. Commit and push to BOTH remotes.
+5. Share it: `gh api -X PUT repos/bersupeker/bp.pricing.pv/collaborators/LECTURER_GITHUB_USERNAME -f permission=read`. Then show the pending invitation with `gh api repos/bersupeker/bp.pricing.pv/invitations`.
+6. Print the private repo URL and append a dated entry to BUILD_LOG.md (commit + push to both remotes).
+```
+**Before pasting:** replace `LECTURER_GITHUB_USERNAME` with your lecturer's GitHub username. **You check:** open https://github.com/bersupeker/bp.pricing.pv while logged in. It should say "Private" and list the files. Your lecturer must accept the invitation email.

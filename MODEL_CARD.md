@@ -59,6 +59,8 @@ Figures: `reports/figures/test_pr_curves.png`, `reports/figures/test_calibration
 - "Review: bundle or clear" = p ≥ 0.4 but discounting has EV ≤ 0. "Hold" = p < 0.4.
 - Live plan for Dec 2011: 1,047 discount · 740 review · 914 hold.
 
+- Money can be shown in Oct 2026 pounds using UK CPI (factor 1.53). This rescales amounts only; predictions, threshold and the plan do not change, and demand is still 2009–2011. (ONS CPI index D7BT, 2015=100: Nov 2011 = 94.6, Oct 2026 = 144.9; factor 144.9 / 94.6 = 1.5317. Dashboard toggle "£ 2011 / £ today"; `site/data/money.json`.)
+
 ## Where it fails (test set)
 | Dimension | Slice | Rows | Actual stall | Mean predicted | PR-AUC | Brier |
 |---|---|---:|---:|---:|---:|---:|

@@ -1,0 +1,8 @@
+{
+ "base": "Nov 2011",
+ "cpi_base": 94.6,
+ "target": "Oct 2026",
+ "cpi_target": 144.9,
+ "factor": 1.5317124735729388,
+ "source": "ONS CPI index D7BT (2015=100), https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23"
+}

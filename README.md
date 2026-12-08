@@ -13,6 +13,8 @@ At the start of each month, the pricing manager of an online gift wholesaler dec
 | Action list | All 2,701 scored products ranked by EV, sortable and filterable, CSV download (standard or Excel decimal-comma format) |
 | Model card | Test results vs baselines, calibration, EV by policy, where the model fails, EV assumptions, limits |
 
+A **£ 2011 / £ today** switch in the nav bar shows money in Oct 2026 pounds (UK CPI ×1.53, `site/data/money.json`). It changes displayed amounts only; the model, threshold and plan stay in 2011 £.
+
 AWS mirror (S3 static website, HTTP only): http://pricing-dashboard-102364304304.s3-website.eu-north-1.amazonaws.com. It is updated by hand with `scripts/deploy.sh`; GitHub Pages is the main link. See "Hosting" below.
 
 > **The S3 mirror is out of date:** it was last uploaded before the real data existed, so it still shows the placeholder dashboard. Use the GitHub Pages link.
@@ -68,7 +70,7 @@ node tests/parity.test.js                    # or: python3 -m http.server 8001, 
 | Path | What |
 |---|---|
 | `src/01_load.py … 05_evaluate_export.py` | Pipeline scripts, run in order |
-| `tests/` | Leakage self-test; JS/Python parity test (`parity_rows.json`, `parity.test.js`, `parity.html`) |
+| `tests/` | Leakage self-test; JS/Python parity test (`parity_rows.json`, `parity.test.js`, `parity.html`); money-toggle test (`money_toggle.html`) |
 | `artifacts/` | Trained LightGBM model, calibrator, baselines, configs, validation metrics, segments, `TEST_USED.txt` |
 | `reports/figures/` | PNG charts (PR curves, calibration, EV vs threshold, feature importance, elbow, silhouette, test curves) |
 | `site/` | Static dashboard: `index.html`, `app.js` (pages), `model.js` (in-browser LightGBM + EV), `style.css`, `data/*.json`, `vendor/` (Chart.js, Nunito font) |

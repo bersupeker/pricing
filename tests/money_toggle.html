@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Money toggle test</title></head>
+<body>
+<!-- Serve the repo root (python3 -m http.server -d .) and open /tests/money_toggle.html.
+     Checks that the "£ today" view only rescales displayed money:
+     probabilities, thresholds and the discount/review/hold plan are identical with the toggle on and off,
+     a price typed in today's £ is converted back to 2011 £ before the model sees it,
+     and the CSV keeps the 2011 £ columns and adds *_2026gbp copies. -->
+<pre id="out">running…</pre>
+<iframe id="f" style="width:1280px;height:900px"></iframe>
+<script>
+const out = [];
+let allOk = true;
+const ok = (name, cond, extra = "") => { out.push(`${cond ? "PASS" : "FAIL"} ${name}${extra ? ": " + extra : ""}`); allOk = allOk && cond; };
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const f = document.getElementById("f");
+
+(async () => {
+  try { localStorage.removeItem("bp-money"); } catch (e) {}
+  f.src = "../site/index.html#/overview";
+  await new Promise((r) => (f.onload = r)); await wait(1500);
+  const W = f.contentWindow, d = W.document;
+  const money = await (await fetch("../site/data/money.json")).json();
+  const P = await (await fetch("../site/data/products.json")).json();
+  const F = money.factor, TAG = `(${money.target.slice(-4)} £)`;
+  const go = async (hash) => { W.location.hash = hash; await wait(900); };
+  const setMoney = async (today) => { d.querySelector(`.money-toggle [data-m="${today ? "today" : "2011"}"]`).click(); await wait(400); };
+  const num = (t) => { const m = t.replace(/,/g, "").match(/(−?)£([\d.]+)/); return m ? (m[1] ? -1 : 1) * +m[2] : NaN; };
+  const txt = (sel) => [...d.querySelectorAll(sel)].map((e) => e.textContent.trim());
+
+  ok("money.json factor = cpi_target / cpi_base", Math.abs(F - money.cpi_target / money.cpi_base) < 1e-12, F.toFixed(6));
+  ok("toggle visible, 2011 £ by default", !d.querySelector(".money-toggle").hidden && d.querySelector('[data-m="2011"]').getAttribute("aria-pressed") === "true");
+
+  // ---- Overview: counts identical, money scaled and labelled
+  const overview = async () => ({ v: txt("#kpis .value"), plan: txt("#plan .value"), seg: txt("#seg-table tbody tr").join("|") });
+  await go("#/overview"); const o0 = await overview();
+  await setMoney(true); const o1 = await overview();
+  ok("overview: products scored, % at risk and plan counts identical", o0.v[0] === o1.v[0] && o0.v[1] === o1.v[1] && o0.plan.join() === o1.plan.join(), `${o1.v[0]}, ${o1.v[1]}, plan ${o1.plan.join("/")}`);
+  ok("overview: money tiles = 2011 × factor and labelled", [2, 3, 4].every((i) => Math.abs(num(o1.v[i]) - num(o0.v[i]) * F) <= 0.5 * F + 0.5 && o1.v[i].includes(`in ${money.target.slice(-4)} £`)), `${o0.v[2]} → ${o1.v[2]}`);
+  await setMoney(false);
+  ok("overview: switching back restores 2011 £", (await overview()).v.join() === o0.v.join());
+
+  // ---- Action list: every row's P(stall) and action identical; money labelled
+  const actions = () => [...d.querySelectorAll("#a-table tbody tr")].map((tr) => [tr.querySelector(".col-description .code-m").textContent, tr.querySelector(".col-p_stall").textContent, tr.querySelector(".col-action").textContent, tr.querySelector(".col-ev_gbp").textContent]);
+  await go("#/actions"); const a0 = actions();
+  await setMoney(true); const a1 = actions();
+  ok(`action list: P(stall) and action identical for all ${a0.length} rows`, a0.length === P.products.length && a0.every((r, i) => r[0] === a1[i][0] && r[1] === a1[i][1] && r[2] === a1[i][2]));
+  // Displayed values are rounded to whole pounds, so the 2011 figure is off by up to £0.50 before scaling: allow 0.5 × factor + 0.5.
+  const evBad = a1.findIndex((r, i) => !r[3].includes(TAG) || Math.abs(num(r[3]) - num(a0[i][3]) * F) > 0.5 * F + 0.5 + 1e-9);
+  ok("action list: EV cells labelled and scaled", evBad < 0, evBad < 0 ? `e.g. ${a0[0][3]} → ${a1[0][3]}` : `row ${evBad}: ${a0[evBad][3]} → ${a1[evBad][3]}`);
+
+  // ---- CSV: 2011 £ columns kept, *_2026gbp added only when on
+  let cap; const orig = W.URL.createObjectURL; W.URL.createObjectURL = (b) => { cap = b; return orig.call(W.URL, b); };
+  const csv = async () => { d.getElementById("a-csv").click(); await wait(300); return (await cap.text()).replace(/^﻿/, "").split("\r\n").map((l) => l.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/)); };
+  const c1 = await csv(); await setMoney(false); const c0 = await csv();
+  const year = money.target.slice(-4);
+  ok("CSV (2011 £): 11 columns", c0[0].length === 11, c0[0].join(","));
+  ok(`CSV (£ today): 11 original columns + 4 *_${year}gbp`, c1[0].length === 15 && c1[0].slice(0, 11).join() === c0[0].join() && c1[0].slice(11).every((h) => h.endsWith(`_${year}gbp`)), c1[0].slice(11).join(","));
+  const iEv = c1[0].indexOf("ev_gbp"), iEv26 = c1[0].indexOf(`ev_${year}gbp`);
+  ok("CSV: 2011 £ values unchanged; converted = 2011 × factor", c1.slice(1).every((r, i) => r.slice(0, 11).join() === c0[i + 1].join() && Math.abs(+r[iEv26] - +r[iEv] * F) < 1e-6 * Math.max(1, Math.abs(+r[iEv]))), `${c1.length - 1} rows`);
+
+  // ---- Predict: p, threshold, action, plan line identical; typed price converted back to 2011 £
+  const out1 = () => { const o = d.getElementById("p-out"); return { p: o.querySelector(".big-prob").textContent, thr: [...o.querySelectorAll("strong")][1].textContent, act: o.querySelector(".status").textContent, plan: o.querySelector(".plan-line strong").textContent, ev: [...o.querySelectorAll("strong")][0].textContent }; };
+  const typePrice = (v) => { const el = d.getElementById("p-price"); el.value = String(v); el.dispatchEvent(new Event("input")); };
+  const sample = P.products.filter((p, i) => i % 90 === 0 && p.features[P.feature_order.indexOf("price_median_t")] != null);
+  let same = 0, priceSame = 0, evScaled = 0;
+  for (const q of sample) {
+    await setMoney(false); await go(`#/predict?code=${encodeURIComponent(q.stock_code)}`);
+    const r0 = out1();
+    const price2011 = q.features[P.feature_order.indexOf("price_median_t")] * 1.2;   // +20% in 2011 £
+    typePrice(price2011); const t0 = out1();
+    await setMoney(true);
+    const r1 = d.getElementById("p-price").value; // box shows current price in 2026 £
+    const s1 = out1();                            // +20% still applied after toggling
+    typePrice(price2011 * F); const t1 = out1();  // same price typed in 2026 £
+    if (t0.p === s1.p && t0.act === s1.act && t0.thr === s1.thr) same++;
+    if (t0.p === t1.p && t0.act === t1.act && t0.plan === t1.plan) priceSame++;
+    if (t1.ev.includes(TAG)) evScaled++;
+    void r0; void r1;
+  }
+  ok(`predict: p, threshold, action identical when toggling (${sample.length} products)`, same === sample.length, `${same}/${sample.length}`);
+  ok("predict: price typed in today's £ gives the same p and plan as the 2011 £ price", priceSame === sample.length, `${priceSame}/${sample.length}`);
+  ok("predict: EV shown with unit label when on", evScaled === sample.length);
+
+  // ---- Model card line, segments prices
+  await go("#/model");
+  ok("model card: CPI note present", d.body.textContent.includes("This rescales amounts only; predictions, threshold and the plan do not change"));
+  ok("model card: price-band names converted when on", txt("#app td").some((t) => /^Q1 \(≤ £1\.\d\d\) \(2026 £\)$/.test(t)), txt("#app td").find((t) => t.startsWith("Q1")));
+  await go("#/segments");
+  ok("segments: typical price labelled when on", txt(".seg-card .small").every((t) => t.includes(TAG)));
+  await setMoney(false);
+  ok("segments: no labels when off", txt(".seg-card .small").every((t) => !t.includes(TAG)));
+
+  document.getElementById("out").textContent = out.join("\n") + (allOk ? "\n\nALL MONEY-TOGGLE CHECKS PASSED" : "\n\nMONEY-TOGGLE TEST FAILED");
+})().catch((e) => (document.getElementById("out").textContent = out.join("\n") + "\nERROR " + e.stack));
+</script>
+</body>
+</html>
