@@ -96,3 +96,9 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 
 **Unsure**
 - Stall rates are high (33–40%): the "below half of the 3-month average" rule fires often for lumpy wholesale demand. Not a bug as far as checked, but worth keeping in mind for the threshold/EV step.
+
+## 2026-12-08 — Prompt 3 checks
+- **Stall rate:** train 40.3%, validation 32.9% — inside the plausible 20–45% range overall, but not identical. By month it is 23–45% except t = Nov–Jan (54–57%: the post-Christmas drop), which only occurs in train. Train without those three months ≈ 36%; the same months a year before validation (2010-05..07) were 37–41% vs 32–34% in 2011. So the gap is mostly seasonality, not a bug. Implication: a model should get the calendar features (next_month_of_year, next_is_q4) — it has them. Test stall rate deliberately not checked (CLAUDE.md test-set rule).
+- **Test split size:** 14,160 rows, 7,718 eligible — OK.
+- **Hand check against raw data:** 85123A (WHITE HANGING HEART T-LIGHT HOLDER) at t = 2010-10 (train), recomputed from `transactions_raw.parquet` with the cleaning rules applied by hand (not via `clean()`): units_t 4,580, baseline 4,557.3, customers 490, countries 14, UK share 0.880, bulk share 0.704, cancel rate 0.047, median price £2.95, next-month units 6,529 → stall 0. All 14 values match the panel exactly. Nothing looked off.
+- **Caveat noticed:** median line price stayed £2.95 every month even though bulk lines get a lower price, because most lines are at list price. Price features based on the line median may barely move for some products; a quantity-weighted average price could be more sensitive. Not changed (SPEC says median).
