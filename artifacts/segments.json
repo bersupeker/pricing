@@ -1,0 +1,277 @@
+{
+  "k": 5,
+  "silhouette": 0.18524866307612906,
+  "window": [
+    "2010-08",
+    "2011-07"
+  ],
+  "products": 3070,
+  "inclusion": "first sale <= 2010-09 and >= 10 units in the window",
+  "features": [
+    "revenue",
+    "velocity",
+    "demand_cv",
+    "median_price",
+    "price_cv",
+    "trend_slope",
+    "bulk_share",
+    "n_countries",
+    "q4_share"
+  ],
+  "log_transformed": [
+    "revenue",
+    "velocity",
+    "median_price",
+    "price_cv",
+    "n_countries"
+  ],
+  "feature_definitions": {
+    "revenue": "total revenue in the window (log)",
+    "velocity": "mean units per month",
+    "demand_cv": "CV of monthly units",
+    "median_price": "median line unit price (log)",
+    "price_cv": "CV of line unit prices",
+    "trend_slope": "OLS slope of log1p(monthly units) per month",
+    "bulk_share": "share of units in lines with quantity >= 24",
+    "n_countries": "distinct customer countries",
+    "q4_share": "share of units sold in Oct-Dec"
+  },
+  "segments": [
+    {
+      "id": 0,
+      "name": "Bestsellers",
+      "action": "Protect margin: no blanket discounts; discount only when the model flags a likely stall, with short, small promotions.",
+      "size": 738,
+      "revenue_share": 0.7038162342814801,
+      "medians": {
+        "revenue": 4295.23,
+        "velocity": 234.33333333333331,
+        "demand_cv": 0.6561139918187834,
+        "median_price": 1.45,
+        "price_cv": 0.3432124302544315,
+        "trend_slope": -0.048644909070745916,
+        "bulk_share": 0.5111459689957294,
+        "n_countries": 10.0,
+        "q4_share": 0.3130140430362817
+      }
+    },
+    {
+      "id": 3,
+      "name": "Christmas & winter seasonals",
+      "action": "Hold full price before Christmas; clear leftover stock with discounts or bundles from January.",
+      "size": 479,
+      "revenue_share": 0.1376856440013517,
+      "medians": {
+        "revenue": 1110.31,
+        "velocity": 56.0,
+        "demand_cv": 1.5240080318447045,
+        "median_price": 1.65,
+        "price_cv": 0.33475519128373843,
+        "trend_slope": -0.3641926208114015,
+        "bulk_share": 0.47840531561461797,
+        "n_countries": 4.0,
+        "q4_share": 0.6727272727272727
+      }
+    },
+    {
+      "id": 1,
+      "name": "Steady mid-range",
+      "action": "Main target for model-driven discounts: act on flagged products early to restore momentum.",
+      "size": 699,
+      "revenue_share": 0.12064599795240655,
+      "medians": {
+        "revenue": 849.12,
+        "velocity": 27.583333333333332,
+        "demand_cv": 0.8353686556502296,
+        "median_price": 2.95,
+        "price_cv": 0.33624521597949497,
+        "trend_slope": -0.04658986212376587,
+        "bulk_share": 0.12371134020618557,
+        "n_countries": 4.0,
+        "q4_share": 0.3
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cheap bulk lines",
+      "action": "Use volume-tier pricing for bulk buyers instead of across-the-board discounts.",
+      "size": 481,
+      "revenue_share": 0.026099619678595448,
+      "medians": {
+        "revenue": 301.18000000000006,
+        "velocity": 34.166666666666664,
+        "demand_cv": 1.8005540966869056,
+        "median_price": 1.25,
+        "price_cv": 0.49456499605956533,
+        "trend_slope": -0.062361688384299924,
+        "bulk_share": 0.7427466150870407,
+        "n_countries": 2.0,
+        "q4_share": 0.0975609756097561
+      }
+    },
+    {
+      "id": 2,
+      "name": "Long tail",
+      "action": "Don't discount: review for bundling with bestsellers or for delisting.",
+      "size": 673,
+      "revenue_share": 0.011752504086166092,
+      "medians": {
+        "revenue": 91.14,
+        "velocity": 2.4166666666666665,
+        "demand_cv": 1.487463385390454,
+        "median_price": 2.95,
+        "price_cv": 0.010341822161342025,
+        "trend_slope": -0.06449089954744644,
+        "bulk_share": 0.0,
+        "n_countries": 1.0,
+        "q4_share": 0.34782608695652173
+      }
+    }
+  ],
+  "k_selection": [
+    {
+      "k": 2,
+      "inertia": 20465.351808070584,
+      "silhouette": 0.24072345387307956,
+      "smallest_cluster": 1333,
+      "largest_cluster": 1737
+    },
+    {
+      "k": 3,
+      "inertia": 17670.133981534615,
+      "silhouette": 0.2255787207370885,
+      "smallest_cluster": 784,
+      "largest_cluster": 1245
+    },
+    {
+      "k": 4,
+      "inertia": 15650.95731340731,
+      "silhouette": 0.2254545185506132,
+      "smallest_cluster": 529,
+      "largest_cluster": 1064
+    },
+    {
+      "k": 5,
+      "inertia": 14274.884025974217,
+      "silhouette": 0.18524866307612906,
+      "smallest_cluster": 479,
+      "largest_cluster": 738
+    },
+    {
+      "k": 6,
+      "inertia": 13369.319861114696,
+      "silhouette": 0.1891630532326305,
+      "smallest_cluster": 246,
+      "largest_cluster": 678
+    },
+    {
+      "k": 7,
+      "inertia": 12606.245239557069,
+      "silhouette": 0.18255566172236268,
+      "smallest_cluster": 203,
+      "largest_cluster": 654
+    },
+    {
+      "k": 8,
+      "inertia": 11985.599105540638,
+      "silhouette": 0.17218809502454374,
+      "smallest_cluster": 215,
+      "largest_cluster": 617
+    },
+    {
+      "k": 9,
+      "inertia": 11400.44994548352,
+      "silhouette": 0.17509562520754413,
+      "smallest_cluster": 192,
+      "largest_cluster": 592
+    },
+    {
+      "k": 10,
+      "inertia": 10989.147226019664,
+      "silhouette": 0.16765570155825896,
+      "smallest_cluster": 158,
+      "largest_cluster": 456
+    }
+  ],
+  "scaler": {
+    "mean": [
+      6.504243090278168,
+      3.5687044100440066,
+      1.26427005238964,
+      0.6585433860109,
+      0.26520097435755896,
+      -0.09961998389784316,
+      0.3550352103175225,
+      1.5630666593557858,
+      0.34567351806369284
+    ],
+    "scale": [
+      1.7563809233403354,
+      1.6955594203338207,
+      0.6577119478018241,
+      0.971406980566971,
+      0.17263977685903087,
+      0.19030207089154247,
+      0.3203585642657217,
+      0.6968174289006812,
+      0.2283765208150785
+    ]
+  },
+  "centroids": [
+    [
+      1.0655951982788125,
+      1.1714919758774196,
+      -0.8473957704431452,
+      -0.30096275989405447,
+      0.21555896316253811,
+      0.368258757991559,
+      0.5835327924351347,
+      1.183636807457215,
+      -0.12762589973985625
+    ],
+    [
+      0.15715392750919177,
+      -0.1511163143496649,
+      -0.5542300205169707,
+      0.444665488152802,
+      0.13239333789221863,
+      0.3270341732273096,
+      -0.6385396112221602,
+      0.09386333876972072,
+      -0.19575345284407597
+    ],
+    [
+      -1.1637932462135978,
+      -1.3221648180958592,
+      0.522593183250553,
+      0.3907033593563735,
+      -1.0211243123944547,
+      0.15539337721304675,
+      -0.9970414730181092,
+      -1.0784810671378682,
+      0.05544660988243419
+    ],
+    [
+      0.2919236463319091,
+      0.29112910820734217,
+      0.464574583767667,
+      -0.06885604043153035,
+      0.08633023189817571,
+      -1.3647583112475847,
+      0.38263984044317567,
+      0.11886554544771048,
+      1.3168701616174403
+    ],
+    [
+      -0.5256931882534763,
+      -0.017806018128737413,
+      0.9117430872683343,
+      -0.6625197024888411,
+      0.8196237487767749,
+      0.1013880202485498,
+      1.046603773796396,
+      -0.5618571222227203,
+      -0.9086835723900414
+    ]
+  ]
+}

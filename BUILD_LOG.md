@@ -139,3 +139,25 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 
 ## 2026-12-08 — Rename units_t1/units_t2 → units_lag1/units_lag2
 - Renamed the lag features so they cannot be read as "t+1" (see Prompt 4 checks). Changed in `src/02_panel.py` and `tests/test_leakage.py`; reran 02_panel, the leakage test (all pass) and 03_train. Results identical: validation PR-AUC 0.6273, ROC-AUC 0.7511, Brier 0.1784. Earlier log entries and PROMPTS.md keep the old name as history.
+
+## 2026-12-08 — Prompt 5: product segmentation
+**Done**
+- `src/04_segments.py`: one row per product from cleaned sales in 2010-08..2011-07 only (nothing from 2011-08 on; asserted in code). Included: first sale by 2010-09 (so the product had a full Q4) and ≥ 10 units in the window → 3,070 products. Newer products get no segment.
+- Features (SPEC): revenue, velocity (units/month), demand CV, median price, price CV, trend slope (OLS slope of log1p monthly units), bulk share, number of countries, Q4 share. Revenue and price always logged; velocity, price CV and countries logged because skew > 1. Then standardised.
+- K-means k = 2..10 (n_init 10, random_state 42): silhouette 0.241, 0.226, 0.225, 0.185, 0.189, 0.183, 0.172, 0.175, 0.168; inertia falls smoothly (no clear elbow). Saved `artifacts/k_selection.json`, `reports/figures/segments_elbow.png`, `segments_silhouette.png`.
+- **k = 5 chosen by the user** on my recommendation. Trade-off: k = 4 separates better (0.225 vs 0.185) but leaves one segment with 1,064 products and 79% of revenue, too broad for one pricing action; k = 5 splits it into bestsellers and steady mid-range. k = 6 only adds a 246-product bulk/volatile group.
+- Final segments (size, revenue share, action):
+  - Bestsellers — 738, 70% — protect margin; discount only on a model stall flag, short and small.
+  - Christmas & winter seasonals — 479, 14% (67% of units in Q4, falling after) — full price before Christmas, clear from January.
+  - Steady mid-range — 699, 12% — main target for model-driven discounts.
+  - Cheap bulk lines — 481, 3% (£1.25, 74% bulk) — volume-tier pricing instead of discounts.
+  - Long tail — 673, 1% (~2 units/month) — don't discount; bundle or delist.
+- Saved `artifacts/segments.json` (profiles with medians, names, actions, k-selection values, scaler + centroids for assigning new products later) and `artifacts/product_segments.csv` (StockCode → segment; no personal data).
+
+**What went wrong / changed**
+- First name "Christmas seasonals" was too narrow: its top sellers include hot water bottles, and only 20% have CHRISTMAS/XMAS in the description. Renamed "Christmas & winter seasonals" after checking product names per segment.
+- Names are assigned from profile medians (lowest velocity, highest revenue share, highest Q4 share, highest bulk share, remainder), not hard-coded cluster ids.
+
+**Unsure**
+- All silhouettes are low (< 0.25): products form a continuum, not tight clusters. Segments are useful summaries, not natural groups.
+- SPEC doesn't define velocity, trend slope or Q4 share; definitions are in segments.json.

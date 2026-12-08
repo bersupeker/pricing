@@ -1,0 +1,92 @@
+{
+  "window": [
+    "2010-08",
+    "2011-07"
+  ],
+  "products": 3070,
+  "features": [
+    "revenue",
+    "velocity",
+    "demand_cv",
+    "median_price",
+    "price_cv",
+    "trend_slope",
+    "bulk_share",
+    "n_countries",
+    "q4_share"
+  ],
+  "log_transformed": [
+    "revenue",
+    "velocity",
+    "median_price",
+    "price_cv",
+    "n_countries"
+  ],
+  "n_init": 10,
+  "random_state": 42,
+  "results": [
+    {
+      "k": 2,
+      "inertia": 20465.351808070584,
+      "silhouette": 0.24072345387307956,
+      "smallest_cluster": 1333,
+      "largest_cluster": 1737
+    },
+    {
+      "k": 3,
+      "inertia": 17670.133981534615,
+      "silhouette": 0.2255787207370885,
+      "smallest_cluster": 784,
+      "largest_cluster": 1245
+    },
+    {
+      "k": 4,
+      "inertia": 15650.95731340731,
+      "silhouette": 0.2254545185506132,
+      "smallest_cluster": 529,
+      "largest_cluster": 1064
+    },
+    {
+      "k": 5,
+      "inertia": 14274.884025974217,
+      "silhouette": 0.18524866307612906,
+      "smallest_cluster": 479,
+      "largest_cluster": 738
+    },
+    {
+      "k": 6,
+      "inertia": 13369.319861114696,
+      "silhouette": 0.1891630532326305,
+      "smallest_cluster": 246,
+      "largest_cluster": 678
+    },
+    {
+      "k": 7,
+      "inertia": 12606.245239557069,
+      "silhouette": 0.18255566172236268,
+      "smallest_cluster": 203,
+      "largest_cluster": 654
+    },
+    {
+      "k": 8,
+      "inertia": 11985.599105540638,
+      "silhouette": 0.17218809502454374,
+      "smallest_cluster": 215,
+      "largest_cluster": 617
+    },
+    {
+      "k": 9,
+      "inertia": 11400.44994548352,
+      "silhouette": 0.17509562520754413,
+      "smallest_cluster": 192,
+      "largest_cluster": 592
+    },
+    {
+      "k": 10,
+      "inertia": 10989.147226019664,
+      "silhouette": 0.16765570155825896,
+      "smallest_cluster": 158,
+      "largest_cluster": 456
+    }
+  ]
+}
