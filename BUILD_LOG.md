@@ -73,3 +73,26 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 **Needs the user:** in the repo, Settings → Pages → Source = "GitHub Actions" (can't be set from the CLI without the `gh` tool).
 - First run failed: Pages was not enabled yet (user enabled it). Re-run then failed at deploy-pages ("No artifacts named github-pages"), a known issue with re-running old runs; the actions were also outdated (Node 20 deprecation warning). Fix: bumped to checkout@v7, configure-pages@v6, upload-pages-artifact@v5, deploy-pages@v5 and pushed, which starts a fresh run.
 - Fresh run succeeded. Verified https://bersupeker.github.io/pricing/ : all 11 files 200 over HTTPS, http:// redirects to https://, live app.js identical to local.
+
+## 2026-12-08 — Prompt 3: cleaning, panel, features, target, split
+**Done**
+- `src/02_panel.py`: cleaning (5 steps, counts in DATA_CARD.md), product × month panel with zero-sales months after first sale, all SPEC features, eligibility, baseline_units, `stall`, `split`. Saves `data/processed/panel.parquet` (98,684 rows, 4,876 products). Runs in ~6 s.
+- Eligible rows / stall rate: train 35,550 / 40.3% · validation 7,361 / 32.9% · test 7,718 / (not printed) · live 2,701 / no label. 4,355 products eligible at least once.
+- `tests/test_leakage.py`: for 8 random eligible train/validation rows, (1) recomputes 21 values by hand from transactions truncated at t, (2) rebuilds the panel from data cut off at t and checks every feature is unchanged, (3) checks Customer ID is not in the panel. All pass.
+- Checked the test itself: planted a leak (units_t + next month's units) — the truncation test caught it in 8/8 rows.
+
+**Decisions (SPEC left these open)**
+- Windows not given in SPEC: UK share, bulk share, cancellation rate, distinct customers and distinct countries all use t-2..t.
+- Cancellation rate = cancelled units / (sold + cancelled units) over t-2..t.
+- "Same month last year" = units in t-12 / mean units over t-14..t-12 (literal reading). NaN when that window is before the data or has no sales, so it is 71% missing on eligible train/val/live rows. Alternative worth considering: use t-11 (the same month as t+1 last year), which is also ≤ t.
+- Price features use line-level unit prices (unweighted medians). `price_median_t` is NaN when there were no sales in t (8% of eligible rows).
+- `mean_6m` and `cv_6m` average over the months available when the 6-month window reaches before the data start (only affects 2010-03/04).
+- Christmas flag uses only descriptions seen up to month t.
+- Kept `label_units_next` and `label_revenue_next` (month t+1) in the panel: the EV step needs next-month revenue to estimate the shortfall s. They are clearly prefixed and are not in FEATURES.
+- `revenue_mean_3m` (R_i for EV) is stored but not a model feature (log_revenue_3m already carries it).
+
+**Conflict handled**
+- The prompt asked for the stall rate per split; CLAUDE.md says only `05_evaluate_export.py` may read test rows. The script prints test row counts but hides the test stall rate. The leakage test samples only train/validation rows.
+
+**Unsure**
+- Stall rates are high (33–40%): the "below half of the 3-month average" rule fires often for lumpy wholesale demand. Not a bug as far as checked, but worth keeping in mind for the threshold/EV step.

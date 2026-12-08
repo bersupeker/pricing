@@ -40,7 +40,28 @@ The Excel file has two sheets, "Year 2009-2010" and "Year 2010-2011", which are 
 - **Incomplete final month:** data ends 9 Dec 2011, so December 2011 is dropped.
 - Descriptions are inconsistent for the same StockCode (typos, edits, lowercase notes on adjustment lines).
 
+## Cleaning (src/02_panel.py)
+Applied in this order; counts are rows removed from the sales stream.
+
+| Step | Removed | Remaining |
+|---|---:|---:|
+| Raw rows (both sheets) | – | 1,067,371 |
+| 1. Cancellations (Invoice starts with "C"), set aside for the cancellation-rate feature | 19,494 | 1,047,877 |
+| 2. Non-product StockCodes (not matching `^\d{5}[A-Za-z]*$`) | 4,884 | 1,042,993 |
+| 3. Quantity ≤ 0 or Price ≤ 0 | 6,116 | 1,036,877 |
+| 4. Exact duplicate rows | 33,663 | 1,003,214 |
+| 5. December 2011 (incomplete, data ends 9 Dec) | 24,752 | **978,462** |
+
+Cancellation lines kept for the feature: 17,567 of 19,494 (after the product-code filter, duplicate removal and dropping Dec 2011).
+
+## Panel (data/processed/panel.parquet)
+- One row per (StockCode, month t), from each product's first sale to 2011-11, with zero-sales months included: 98,684 rows, 4,876 products.
+- Splits by decision month: burn_in 2009-12…2010-02 (not used), train 2010-03…2011-04, validation 2011-05…07, test 2011-08…10, live 2011-11.
+- Eligible rows (≥ 10 units in t-2..t): train 35,550 · validation 7,361 · test 7,718 · live 2,701; 4,355 products eligible at least once.
+- Columns prefixed `label_` and `stall` describe month t+1 (target / evaluation only, never features).
+- Customer ID is used only to count distinct customers over t-2..t, then dropped; it is not in the panel. Lines without a Customer ID are not counted as customers.
+
 ## Personal-data handling
-- Customer ID is an anonymised number. It is used **only** to count distinct customers per product–month and is dropped after aggregation.
+- Customer ID is an anonymised number. It is used **only** to count distinct customers per product over a 3-month window and is dropped after aggregation (checked by `tests/test_leakage.py`).
 - It is **never** written to `artifacts/`, `site/`, or any published file.
 - Raw and processed data (`data/raw`, `data/processed`) are gitignored and not committed.
