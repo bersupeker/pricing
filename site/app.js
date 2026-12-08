@@ -110,6 +110,7 @@
       app.innerHTML = `
         <h1>Overview</h1>
         <p class="lede">${esc(o.decision)}</p>
+        <p class="data-line">Data: real transactions of a UK online gift retailer, Dec 2009 – Dec 2011 (UCI Online Retail II). Results are a back-test, as if the decision were made in late 2011.</p>
         <p class="muted">Data up to ${esc(o.scoring_month)} → plan for <strong>${esc(o.target_month)}</strong> (December 2011).
           December follows the Christmas wholesale peak, so many products are expected to stall.</p>
         <div class="filters" role="group" aria-label="Filters">

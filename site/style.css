@@ -244,3 +244,4 @@ table.wrap-first th { white-space: normal; }
   .nav-toggle { margin-left: .5rem; order: 4; }
 }
 .kpi .value .unit { display: block; font-size: .78rem; font-weight: 800; color: var(--muted); line-height: 1.2; }
+.data-line { font-weight: 700; color: var(--heading); margin-top: -.25rem; }

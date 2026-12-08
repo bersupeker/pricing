@@ -19,6 +19,18 @@ Each item is described in full in the dated entry named in brackets.
 | 10 | Pages deploy failed on first attempts (missing artifact), patched by re-runs three times before the cause was fixed | Watching every deploy until it was green (Hosting, Prompt 7, Prompt 8) | Separate build and deploy jobs (GitHub's template) |
 | 11 | CSV used comma + dot, which Excel in a Turkish-region Mac splits wrongly; a browser "auto" detection didn't work | The user's Excel check; a locale test in Chrome (Prompt 8 checks) | Explicit "Excel, decimal-comma region" format; opened in Excel: 11 columns × 2,701 rows |
 | 12 | My own UI test page had no charset, so "£" and "—" were misread and 3 checks failed | Failing checks investigated before trusting them (Prompt 8) | Test page fixed; all 18 checks pass |
+| 13 | **Claude (chat, SPEC/PROMPTS):** SPEC.md "Repo deliverables" left out the two-page decision memo (PDF) and the presentation slides from the brief's hand-in list. Prompt 9's final check then reported the memo as "not in SPEC's list" instead of as missing | **Caught by me (user)**, by re-reading the hand-in section of the brief | Memo prompt (Prompt 10) and `memo/` folder: done (Decision memo). Memo and slides added to SPEC.md "Repo deliverables": done (User corrections). Slides themselves: planned |
+| 14 | The repo was left public, but the brief requires a private repo shared with the lecturer; the final check left it as "user decides" | **Caught by me (user)** | Separate private hand-in repo `bp.pricing.pv` (Prompt 11): done (Private hand-in repo). The public repo stays only for GitHub Pages hosting |
+| 15 | The dashboard only shows 2011 months (test Aug–Oct 2011, live month Nov 2011 → Dec 2011) and nowhere states the full data period, so it looked as if the data covered only 2011 | **Caught by me (user)**, asking whether the data is 2011 only. Checked: Dec 2009 – Dec 2011 (1,067,371 rows), training from Mar 2010 | Data period and back-test framing stated on the Overview page, in the memo and in README.md: done (User corrections) |
+| 16 | **Claude (chat, SPEC/PROMPTS):** suggested slide wording "I take the role of its pricing manager", which reads as if I pretend to be the manager | **Caught by me (user)**, asking whether we are supposed to assume being a manager | Wording is now "This dashboard is built for the pricing manager of this retailer; using its real 2009-2011 transactions I test what would have happened if they had used it". Memo and README: done (User corrections). Slides: planned |
+
+### Changes I asked for (not mistakes)
+- **Hosting:** CloudFront was blocked by AWS account verification, so we moved to an S3 static website (lecturer approved), then to GitHub Pages (HTTPS) as the main link. Entries: "Decision: S3 static website is the final hosting", "Hosting: GitHub Pages added as the main link"; commits `db19f3c`, `25dff17`.
+- **Look and feel:** the dashboard must be very pink and very white, with readable deep-plum text (SPEC "Look and feel"). Entry: "Restyle"; commit `f484928`.
+- **Brand name "BP Pricing"** in the nav and the tab title. Entry: "Brand name"; commits `5b12a23`, `7709953`.
+- **"Today's money" toggle:** amounts can be shown in Oct 2026 pounds using UK CPI (×1.53); display only, model and plan unchanged. Entry: "Optional 'today's money' view (CPI)"; commit `11b2370`.
+- **Private hand-in repo named `bp.pricing.pv`.** Entry: "Private hand-in repo"; commits `b5cf5fd`, `5938380`.
+- **CSV format choice for Excel in a decimal-comma region (Turkey),** checked by me in Excel. Entry: "Prompt 8 checks"; commits `4f72f42`, `c42a7af`.
 
 Not mistakes, but worth knowing: CloudFront was blocked by AWS account verification (S3 website + GitHub Pages used instead); the test set was read exactly once (see `artifacts/TEST_USED.txt`).
 
@@ -352,3 +364,10 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
 - **Mistake caught before commit:** the first draft's "From" line used a name guessed from the GitHub username. That name isn't in any project file, so it was replaced with a `[Your name]` placeholder for the user to fill in.
 - **Layout fixes after reading the rendered PDF:** wrapped headers and number cells in the two test tables.
 - Later the same day: the user gave the author name ("Bersu"); the memo's From line was updated and the PDF re-rendered.
+
+## 2026-12-08 — User corrections: rows 13–16 and "Changes I asked for"
+- Added rows 13–16 to the summary table: mistakes the user caught. Rows 13 and 16 came from the chat assistant that wrote SPEC.md and PROMPTS.md, not from Claude Code. Also added the "Changes I asked for (not mistakes)" list after the table.
+- **Fix 15:** a line under the decision sentence on the Overview page, in README.md and in the memo: "Data: real transactions of a UK online gift retailer, Dec 2009 - Dec 2011 (UCI Online Retail II). Results are a back-test, as if the decision were made in late 2011." The period was checked against this log (Prompt 1: 1,067,371 rows, 2009-12-01 → 2011-12-09) and DATA_CARD.md (train from 2010-03).
+- **Fix 16:** the user's wording about the pricing manager was added to README.md and the memo. The memo PDF was re-rendered and is still 2 pages. The slides don't exist yet (planned).
+- **Fix 13:** SPEC.md "Repo deliverables" now lists the two-page decision memo (PDF) and the slides for a 5-minute presentation with live demo.
+- Statuses in the table: the memo (Prompt 10) and the private repo (Prompt 11) already existed, so they are marked done; the slides are marked planned.

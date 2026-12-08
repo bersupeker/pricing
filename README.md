@@ -8,6 +8,10 @@
 
 At the start of each month, the pricing manager of an online gift wholesaler decides which products to **discount**, which to **hold**, and which to **review for bundling or clearance**. This project predicts which products' sales will *stall* next month (units below half of their 3-month average) and turns that into an expected-value plan.
 
+This dashboard is built for the pricing manager of this retailer; using its real 2009-2011 transactions I test what would have happened if they had used it.
+
+Data: real transactions of a UK online gift retailer, Dec 2009 - Dec 2011 (UCI Online Retail II). Results are a back-test, as if the decision were made in late 2011.
+
 ## Live dashboard
 **https://bersupeker.github.io/pricing/** (GitHub Pages, HTTPS)
 

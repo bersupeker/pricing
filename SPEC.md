@@ -97,4 +97,4 @@ For product *i*:
 - The zero-spend budget alert stays on. Target: under $1.
 
 ## Repo deliverables
-SPEC.md, DATA_CARD.md, MODEL_CARD.md, BUILD_LOG.md (what Claude got wrong and how it was caught), README.md with the live link.
+SPEC.md, DATA_CARD.md, MODEL_CARD.md, BUILD_LOG.md (what Claude got wrong and how it was caught), README.md with the live link, a two-page decision memo (PDF), and slides for a 5-minute presentation with live demo.
