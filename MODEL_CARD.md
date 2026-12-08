@@ -80,6 +80,33 @@ Figures: `reports/figures/test_pr_curves.png`, `reports/figures/test_calibration
 | Target month | Non-Q4 | 2,499 | 26% | 29% | 0.535 | 0.163 |
 | Target month | Q4 (Oct–Dec) | 5,219 | 23% | 22% | 0.585 | 0.138 |
 
+### Reading the table (hand-written, added 2026-12-08)
+PR-AUC can't be compared across slices: a slice where more products stall scores higher automatically. The fair comparison is ROC-AUC (overall 0.779) plus the gap between predicted and actual stall rate:
+
+| Slice | ROC-AUC | Predicted − actual |
+|---|---:|---:|
+| Budget bulk-order lines | 0.756 | -2.1% |
+| Christmas & winter seasonals | 0.793 | +8.2% |
+| Higher-price steady sellers | 0.722 | -2.3% |
+| New / unsegmented | 0.753 | +1.3% |
+| Slow-moving niche items | 0.752 | -4.8% |
+| Year-round bestsellers | 0.771 | -0.4% |
+| Established (≥ 6 months) | 0.780 | -0.4% |
+| New (< 6 months) | 0.714 | +2.5% |
+| Christmas/Xmas item | 0.803 | +6.9% |
+| Other items | 0.776 | -0.3% |
+| No sales in month t | 0.708 | -5.4% |
+| Q1 (≤ £0.85) | 0.743 | +0.9% |
+| Q2 (£0.85–1.69) | 0.756 | +0.2% |
+| Q3 (£1.69–3.75) | 0.755 | +0.2% |
+| Q4 (> £3.75) | 0.720 | +0.1% |
+| Non-Q4 | 0.749 | +2.9% |
+| Q4 (Oct–Dec) | 0.793 | -1.4% |
+
+- **Ranks worse (ROC-AUC < 0.73):** new products (< 6 months), higher-price steady sellers, the top price quartile (> £3.75), and products with no sales in month t.
+- **Mis-calibrated (> 5 points):** Christmas & winter seasonals (+8 points) and Christmas items (+7) are over-predicted before Christmas, though their ranking is good. No-sales-in-t products are under-predicted (−5).
+- **Correction:** an earlier note (BUILD_LOG, Prompt 6) said year-round bestsellers and new/unsegmented products "rank worse". That was a PR-AUC artifact of their low stall rates. Their ROC-AUC (0.771 / 0.753) is close to overall.
+
 ### 10 most confident misses
 | StockCode | Description | Month t | p | Stalled | Baseline → next units | Type |
 |---|---|---|---:|---:|---|---|

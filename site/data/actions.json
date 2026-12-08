@@ -1,8 +1,0 @@
-{
-  "placeholder": true,
-  "rows": [
-    {"rank": 1, "stock_code": "PLACEHOLDER-1", "description": "Example product 1", "segment": "Segment A (placeholder)", "christmas": false, "p_stall": 0.00, "revenue_3m_mean_gbp": 0, "ev_gbp": 0, "action": "discount"},
-    {"rank": 2, "stock_code": "PLACEHOLDER-2", "description": "Example product 2", "segment": "Segment B (placeholder)", "christmas": true, "p_stall": 0.00, "revenue_3m_mean_gbp": 0, "ev_gbp": 0, "action": "review: bundle or clear"},
-    {"rank": 3, "stock_code": "PLACEHOLDER-3", "description": "Example product 3", "segment": "Segment C (placeholder)", "christmas": false, "p_stall": 0.00, "revenue_3m_mean_gbp": 0, "ev_gbp": 0, "action": "leave alone"}
-  ]
-}

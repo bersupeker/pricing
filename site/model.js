@@ -80,17 +80,5 @@
     return { ev: p * B - (1 - p) * C, threshold: B + C > 0 ? C / (B + C) : null, B, C };
   }
 
-  // Legacy entry point used by the placeholder Predict page (data/predict.json) until Prompt 8.
-  function predict(model, features) {
-    if (model.lightgbm) return { p: probability(model, features), drivers: [] };
-    let z = model.intercept;
-    model.features.forEach((f, i) => { z += model.coef[i] * (Number(features[f]) || 0); });
-    const p = sigmoid(z);
-    const drivers = model.features
-      .map((f, i) => ({ feature: f, contribution: model.coef[i] * (Number(features[f]) || 0) }))
-      .sort((a, b) => Math.abs(b.contribution) - Math.abs(a.contribution));
-    return { p, drivers };
-  }
-
-  return { rawScore, probability, whatMoves, expectedValue, predict };
+  return { rawScore, probability, whatMoves, expectedValue };
 });

@@ -228,3 +228,25 @@ Compared each segment's medians with the all-product median (velocity 37.8/month
 - **Missing-value handling passed on the first run. Nothing needed fixing there.** I inspected the dump before writing `model.js`: 494 splits with missing_type "NaN" (default_left decides), 3,398 with "None" (NaN treated as 0), and no "Zero" or categorical splits. I implemented LightGBM's `NumericalDecision` rules exactly. The 20 synthetic rows (NaN, 0, ±1e9 in random features) cover both paths, and they match exactly (difference 0).
 - **The failure the test did catch was different:** a 6-significant-digit rounding of a published input (22761, `cv_6m`) crossed a split threshold 8e-16 away. The fix is full-precision features in products.json (see the Prompt 7 entry above). Lesson: when a tree model runs in another language, round only what is displayed, never the model inputs.
 - Not done exactly as asked: the check was run in headless Chrome via `tests/parity.html`, not with `node`, because Node.js isn't installed on this Mac. `tests/parity.test.js` supports both.
+
+## 2026-12-08 — Prompt 8: real dashboard pages
+All five pages now read the real JSON and `model.js`. The placeholder banner, `predict.json`, `actions.json` and the old placeholder `predict()` in model.js are removed.
+- **Overview:** the decision sentence; 5 KPI tiles (products scored, % at risk, revenue at risk, total EV of the plan, EV vs discount-nothing, with "discounting everything" for contrast); plan tiles (discount / review / hold); a by-segment table. Segment and Christmas filters recompute everything in the browser from products.json. With no filter, the numbers equal overview.json exactly.
+- **Segments:** one card per segment (size, revenue share, typical product, recommended action); elbow and silhouette charts with chosen k highlighted, plus a table view. **Wording corrected:** inertia falls steadily with no sharp elbow, and the silhouette is low (≈ 0.2) and highest at k = 2–4. The page says plainly that k = 5 was a business choice, not something the charts show.
+- **Predict & what-if:** search by code or name (URL `#/predict?code=…`, also linked from the Action list); probability, EV, threshold and action; SHAP top drivers; a live "what moves this prediction" table (segment medians). Sliders: price change %, units this month, discount d, margin m, recovery r.
+  - The units slider recomputes every dependent feature (mean_3m, mean_6m, trend, cv_6m, months_with_sales_6m; price features become missing at 0 units). I checked the formula against values recomputed from the actual 6 months on 300 random validation-month changes: max error 4e-13.
+  - The price slider scales price_median_t and the two price ratios.
+  - Revenue, customers and orders stay at their actual values, and the page warns that the price effect is a learned association, not an elasticity.
+- **Action list:** sortable (click headers, aria-sort), with segment/action/Christmas/search filters and an EV total for the shown rows. "Download CSV" exports exactly the filtered rows in the current sort order, with B and C included (UTF-8 BOM so Excel shows £ and accents).
+- **Model card:** test metrics vs both baselines plus random; validation vs test note; calibration plot; EV by policy; where it fails; 10 confident misses; EV assumptions with the formula; limits.
+- **Correction to Prompt 6 (where it fails):** my first version flagged slices by PR-AUC, which marked every price band as "weaker". PR-AUC depends on each slice's stall rate, so it can't be compared across slices. The page now flags by ROC-AUC (more than 0.05 below the overall 0.779) and by calibration gap (more than 5 points).
+  - Real weak spots: new products (ROC-AUC 0.71), higher-price steady sellers (0.72), the top price quartile (0.72), and no-sales-in-t rows (0.71, under-predicted by 5 points).
+  - Christmas items rank fine but are over-predicted by 7–8 points.
+  - The earlier statement that year-round bestsellers and new/unsegmented products "rank worse" was a PR-AUC artifact (their ROC-AUC is 0.77 / 0.75). Corrected in MODEL_CARD.md ("Reading the table").
+- **Phone width (390 px):**
+  - The Predict result moves above the sliders.
+  - The Action list hides revenue, segment and Christmas columns (the CSV keeps them) and shows the code under the description.
+  - Tables wrap text but not numbers.
+  - The KPI tiles go to 2 columns.
+- **Checks:** automated headless-Chrome UI test, 18/18 pass. It covers: KPIs = overview.json; filters; action + segment filter = 285 rows; the CSV holds exactly those 285 rows in the current sort; sorting; sliders; the threshold reacting to d and r; and search, p and action matching the export for 51 products. Also checked: no page errors, screenshots of all pages at desktop and phone width.
+- Not done: re-running the parity test after removing `predict()` from model.js. The tool permission check blocked the re-run, and the evaluator code itself didn't change.
