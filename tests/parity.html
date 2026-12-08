@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Parity test</title></head>
+<body>
+  <!-- Serve the repo root (python3 -m http.server -d .) and open /tests/parity.html -->
+  <pre id="out">running…</pre>
+  <script src="../site/model.js"></script>
+  <script src="parity.test.js"></script>
+  <script>
+    runParity().then(({ ok, report }) => {
+      document.getElementById("out").textContent = report.join("\n") + (ok ? "\n\nALL PARITY CHECKS PASSED" : "\n\nPARITY TEST FAILED");
+    }).catch((e) => { document.getElementById("out").textContent = "ERROR " + e; });
+  </script>
+</body>
+</html>

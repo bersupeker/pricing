@@ -18,7 +18,7 @@ Overview · Segments · Predict & what-if · Action list · Model card
 | Path | What |
 |---|---|
 | `src/` | Numbered Python scripts, run in order (`python src/01_load.py`, ...) |
-| `tests/` | Self-tests, e.g. `python tests/test_leakage.py` |
+| `tests/` | Self-tests: `python tests/test_leakage.py`; JS/Python model parity: `python tests/export_parity_rows.py` then `node tests/parity.test.js` (or serve the repo root and open `/tests/parity.html`) |
 | `site/` | Static dashboard (HTML/CSS/JS, Chart.js vendored), data in `site/data/*.json` |
 | `scripts/deploy.sh` | Upload `site/` to the S3 website bucket |
 | `.github/workflows/pages.yml` | Publishes `site/` to GitHub Pages on every push to `main` |

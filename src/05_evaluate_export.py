@@ -116,8 +116,10 @@ def r6(x):
 # Data
 # ---------------------------------------------------------------------------
 def load(eval_split):
-    df = pd.read_parquet(PANEL, filters=[("split", "in", [eval_split, "live"])])
-    assert set(df["split"].unique()) <= {eval_split, "live"}
+    """eval_split=None loads live rows only (used by --refresh-live; never reads test)."""
+    splits = ["live"] if eval_split is None else [eval_split, "live"]
+    df = pd.read_parquet(PANEL, filters=[("split", "in", splits)])
+    assert set(df["split"].unique()) <= set(splits)
     seg = pd.read_csv(ART / "product_segments.csv", dtype={"StockCode": str}).set_index("StockCode")
     df["segment"] = df["StockCode"].map(seg["segment_name"]).fillna(NO_SEGMENT)
     df["segment_id"] = df["StockCode"].map(seg["segment_id"]).fillna(-1).astype(int)
@@ -271,6 +273,35 @@ def score_live(live, model):
 # ---------------------------------------------------------------------------
 # 4. Exports
 # ---------------------------------------------------------------------------
+def full(x):
+    """Full float precision for model inputs (NaN -> None)."""
+    return None if x is None or (isinstance(x, float) and np.isnan(x)) else float(x)
+
+
+def products_json(live, assumptions):
+    """products.json: live month, everything the what-if page needs."""
+    seg_medians = {}
+    for name, g in live.groupby("segment"):
+        seg_medians[name] = {f: r6(g[f].median()) for f in FEATURES}
+    products = []
+    for r in live.itertuples():
+        products.append({
+            "stock_code": r.StockCode, "description": r.description, "segment": r.segment, "segment_id": int(r.segment_id),
+            "christmas": bool(r.christmas_item), "p_stall": r6(r.p), "B_gbp": r6(r.B), "C_gbp": r6(r.C), "ev_gbp": r6(r.ev),
+            "action": r.action, "revenue_mean_3m_gbp": r6(r.revenue_mean_3m), "baseline_units": r6(r.baseline_units),
+            "features": [full(getattr(r, f)) for f in FEATURES], "drivers": r.drivers,
+        })
+    products_out = {"placeholder": False, "scoring_month": "2011-11", "target_month": "2011-12",
+                    "feature_order": FEATURES, "features_note": "each product's 'features' is a list in feature_order, at full precision "
+                                     "(rounding can flip a value that sits exactly on a tree split)",
+                    "segment_medians": seg_medians,
+                    "assumptions": assumptions, "at_risk_p": AT_RISK_P,
+                    "drivers_note": "Top 3 LightGBM pred_contrib (SHAP) values in log-odds; positive = pushes towards stall.",
+                    "products": products}
+
+    return products_out
+
+
 def export(live, res, model, out_site, label, eval_months):
     out_site.mkdir(parents=True, exist_ok=True)
     seg_art = json.loads((ART / "segments.json").read_text())
@@ -316,24 +347,7 @@ def export(live, res, model, out_site, label, eval_months):
         "silhouette": {"k": [r["k"] for r in ks], "score": [r6(r["silhouette"]) for r in ks]},
     }
 
-    # products.json: live month, everything the what-if page needs
-    seg_medians = {}
-    for name, g in live.groupby("segment"):
-        seg_medians[name] = {f: r6(g[f].median()) for f in FEATURES}
-    products = []
-    for r in live.itertuples():
-        products.append({
-            "stock_code": r.StockCode, "description": r.description, "segment": r.segment, "segment_id": int(r.segment_id),
-            "christmas": bool(r.christmas_item), "p_stall": r6(r.p), "B_gbp": r6(r.B), "C_gbp": r6(r.C), "ev_gbp": r6(r.ev),
-            "action": r.action, "revenue_mean_3m_gbp": r6(r.revenue_mean_3m), "baseline_units": r6(r.baseline_units),
-            "features": [r6(getattr(r, f)) for f in FEATURES], "drivers": r.drivers,
-        })
-    products_out = {"placeholder": False, "scoring_month": "2011-11", "target_month": "2011-12",
-                    "feature_order": FEATURES, "features_note": "each product's 'features' is a list in feature_order",
-                    "segment_medians": seg_medians,
-                    "assumptions": overview["assumptions"], "at_risk_p": AT_RISK_P,
-                    "drivers_note": "Top 3 LightGBM pred_contrib (SHAP) values in log-odds; positive = pushes towards stall.",
-                    "products": products}
+    products_out = products_json(live, overview["assumptions"])
 
     # model.json: everything needed to rebuild p in the browser
     dump = model.booster.dump_model()
@@ -461,7 +475,20 @@ def main():
     ap.add_argument("--force", action="store_true", help="rerun even though the test set was already used")
     ap.add_argument("--dry-run", action="store_true", help="use validation instead of test; write to --out")
     ap.add_argument("--out", default=None, help="output folder for --dry-run")
+    ap.add_argument("--refresh-live", action="store_true",
+                    help="rebuild site/data/products.json from LIVE rows only (never reads test, no TEST_USED check)")
     args = ap.parse_args()
+
+    if args.refresh_live:
+        model = Model()
+        _, live = load(None)
+        scored = score_live(live, model)
+        assumptions = json.loads((ROOT / "site" / "data" / "overview.json").read_text())["assumptions"]
+        out = ROOT / "site" / "data" / "products.json"
+        out.write_text(json.dumps(products_json(scored, assumptions), separators=(",", ":"), ensure_ascii=False, allow_nan=False))
+        print(f"Refreshed {out.relative_to(ROOT)} from {len(scored):,} live rows ({out.stat().st_size / 1e6:.2f} MB); test rows not read")
+        customer_id_check([ROOT / "site", ART])
+        return
 
     if args.dry_run:
         assert args.out, "--dry-run needs --out <scratch folder>"
