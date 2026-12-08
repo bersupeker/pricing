@@ -1,8 +1,8 @@
 {
   "features": [
     "units_t",
-    "units_t1",
-    "units_t2",
+    "units_lag1",
+    "units_lag2",
     "mean_3m",
     "mean_6m",
     "trend",

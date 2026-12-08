@@ -35,7 +35,7 @@ STALL_RATIO = 0.5
 # Model features: numeric only, from months <= t (+ calendar facts about t+1).
 FEATURES = [
     # demand
-    "units_t", "units_t1", "units_t2", "mean_3m", "mean_6m", "trend", "cv_6m",
+    "units_t", "units_lag1", "units_lag2", "mean_3m", "mean_6m", "trend", "cv_6m",
     "months_with_sales_6m", "age_months", "seasonal_ratio_ly",
     # revenue and customers
     "log_revenue_3m", "invoices_t", "customers_3m", "countries_3m",
@@ -181,8 +181,8 @@ def build_panel(sales: pd.DataFrame, cancels: pd.DataFrame, last_month: str = LA
 
     # --- Demand ---
     p["units_t"] = p["units"]
-    p["units_t1"] = gp["units"].shift(1)
-    p["units_t2"] = gp["units"].shift(2)
+    p["units_lag1"] = gp["units"].shift(1)
+    p["units_lag2"] = gp["units"].shift(2)
     p["units_3m_sum"] = roll("units", 3)
     p["mean_3m"] = p["units_3m_sum"] / 3                      # zeros included
     p["mean_6m"] = roll("units", 6, "mean")                   # mean of available months (data starts 2009-12)

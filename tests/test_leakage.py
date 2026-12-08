@@ -62,7 +62,7 @@ def _hand_features(sales, cancels, sc, t):
     p_t = in_t["Price"].median() if len(in_t) else np.nan
     mean_3m = units_3m / 3
     return {
-        "units_t": u(0), "units_t1": u(1), "units_t2": u(2),
+        "units_t": u(0), "units_lag1": u(1), "units_lag2": u(2),
         "mean_3m": mean_3m,
         "trend": u(0) / mean_3m if mean_3m > 0 else np.nan,
         "months_with_sales_6m": sum(u(k) > 0 for k in range(6)),
