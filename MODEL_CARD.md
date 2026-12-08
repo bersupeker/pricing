@@ -37,6 +37,21 @@ Validation, for comparison (LightGBM calibrated): PR-AUC 0.627, ROC-AUC 0.751, B
 
 Figures: `reports/figures/test_pr_curves.png`, `reports/figures/test_calibration.png`.
 
+## Validation vs test: is it overfitting? (hand-written interpretation)
+| LightGBM | Validation | Test |
+|---|---:|---:|
+| Stall rate (base rate) | 32.9% | 24.2% |
+| PR-AUC | 0.627 | 0.565 |
+| PR-AUC ÷ base rate (lift over random) | 1.91× | 2.33× |
+| ROC-AUC | 0.751 | 0.779 |
+| Brier | 0.178 | 0.146 |
+| Mean predicted vs actual | — | 24.3% vs 24.2% |
+| Total EV (per eligible row) | £10,099 (£1.37) | £3,741 (£0.48) |
+
+- **Ranking and calibration did not get worse.** PR-AUC fell by 0.06, but PR-AUC depends on the base rate, which fell from 33% to 24%; relative to random the model is better on test, and ROC-AUC (base-rate independent) went up. The calibrated probabilities match the test stall rate almost exactly. The two baselines moved the same way, so the change comes from the test months, not from the model memorising validation.
+- **The business value did drop, by about two thirds** (£1.37 → £0.48 per product-month). The test months are the pre-Christmas peak: fewer products stall, so fewer discounts pay off. The model's value is real but seasonal and small at the default assumptions, and it was positive on test only because it is selective (852 discounts); the rule lost money (−£2,623).
+- Honest summary: no sign of overfitting in the model, but the expected savings are modest and depend on the season and on the assumed recovery rate r.
+
 ## EV assumptions (editable on the dashboard)
 - R = mean monthly revenue over t-2..t; s = 0.806 = average revenue shortfall of stalled products in train; L = s × R.
 - Margin m = 40%, discount d = 15%, recovery r = 50% of the lost revenue if discounted.

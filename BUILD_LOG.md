@@ -211,3 +211,7 @@ Compared each segment's medians with the all-product median (velocity 37.8/month
 - "At risk" (for the review label and KPI) = calibrated p ≥ 0.40. SPEC doesn't define it. Because the EV threshold is 0.532 for every product, "review" = 0.40 ≤ p ≤ 0.532.
 - 715 live products have no segment (first sold after Sep 2010) → "New / unsegmented". They are scored but get no segment action.
 - Segment action vs model action can disagree (e.g. 31 slow-moving niche items get "discount" from the EV rule though the segment advice is "don't discount"). Prompt 8 should show both.
+
+## 2026-12-08 — Prompt 6 checks
+- **Test vs validation (overfitting?)** Ranking and calibration held up: PR-AUC 0.627 → 0.565, but the base rate fell 0.329 → 0.242, so lift over random rose 1.91× → 2.33×; ROC-AUC 0.751 → 0.779; Brier 0.178 → 0.146; mean predicted 24.3% vs actual 24.2%. Both baselines moved the same way (logreg lift 1.59× → 1.98×, rule 1.34× → 1.50×), so the shift comes from the test months, not from the model fitting validation. **Honest caveat:** EV per product-month fell by about two thirds (£1.37 → £0.48; £10,099 → £3,741) — the pre-Christmas test months have fewer stalls, so the business value is modest and seasonal. Added a hand-written "Validation vs test" section to MODEL_CARD.md (not produced by the script, since rerunning it would need --force).
+- **model.json size:** 1.48 MB raw, 0.27 MB gzipped (GitHub Pages serves gzip) — fine. products.json 1.73 MB raw / 0.35 MB gzipped.
