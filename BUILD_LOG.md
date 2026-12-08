@@ -311,3 +311,4 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - (c) The prompt asked for a *private* repo, but `bersupeker/pricing` is public, and GitHub Pages on a free account needs a public repo; visibility not changed, the user decides.
   - (d) `node tests/parity.test.js` has never been run with Node (not installed); the same file passes in Chrome.
   - (e) Any memo/slides for the hand-in are not in SPEC's list and not in the repo (figures for them are in `reports/figures/`).
+- **User decisions on the open items (2026-12-08):** keep the repo **public** (needed for GitHub Pages on a free account). **No further AWS work:** the S3 mirror stays on the old placeholder version (the README says so and points to GitHub Pages), and the live AWS inventory and the `aws ce get-cost-and-usage` check are skipped. The last confirmed AWS state is from this log: one budget, one S3 bucket, no CloudFront; Free plan with a zero-spend alert.
