@@ -161,3 +161,12 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 **Unsure**
 - All silhouettes are low (< 0.25): products form a continuum, not tight clusters. Segments are useful summaries, not natural groups.
 - SPEC doesn't define velocity, trend slope or Q4 share; definitions are in segments.json.
+
+## 2026-12-08 — Prompt 5 checks: segment names vs profiles
+Compared each segment's medians with the all-product median (velocity 37.8/month, price £1.95, bulk 33%, Q4 32%, demand CV 1.15, 4 countries):
+- Christmas & winter seasonals: Q4 share 67% vs 32% (2.1×), steepest post-season decline (−0.36). Name fits — kept.
+- Bestsellers → **Year-round bestsellers**: 234 units/month (6×), 10 countries, steadiest demand (CV 0.66), Q4 share 31% ≈ average. Old name fit but didn't say "not seasonal".
+- Cheap bulk lines → **Budget bulk-order lines**: lowest price £1.25, bulk 74% (2.2×), lumpiest demand (CV 1.80), Q4 only 10%. "Cheap" sounded like low quality.
+- Steady mid-range → **Higher-price steady sellers**: **what went wrong** — "mid-range" was inaccurate: median price £2.95 is *above* average (£1.95), with small orders (bulk 12%) and steady demand (CV 0.84). Top items look like homeware (cabinets, storage cubes, bread bin), but only 2% of the segment's names contain such words, so the name is based on the profile, not "homeware".
+- Long tail → **Slow-moving niche items**: ~2.4 units/month (16× below average), one country, price never varies (price CV 0.01). "Long tail" was generic.
+- `name_segments()` now asserts each name still fits its profile (e.g. seasonal Q4 share > 1.5× the median; budget bulk = lowest price and bulk > 60%; higher-price = price ≥ median and CV < 1; year-round = Q4 share within 10 points of the median). Segments and actions are unchanged; only names changed.

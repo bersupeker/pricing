@@ -1,883 +1,883 @@
 StockCode,segment_id,segment_name
 10002,3,Christmas & winter seasonals
-10080,4,Cheap bulk lines
-10120,2,Long tail
-10123C,4,Cheap bulk lines
-10123G,4,Cheap bulk lines
-10124A,2,Long tail
-10124G,2,Long tail
-10125,0,Bestsellers
-10133,0,Bestsellers
-10134,4,Cheap bulk lines
-10135,0,Bestsellers
-11001,0,Bestsellers
-15030,4,Cheap bulk lines
-15034,4,Cheap bulk lines
-15036,0,Bestsellers
-15039,0,Bestsellers
-15044A,1,Steady mid-range
-15044B,1,Steady mid-range
-15044C,1,Steady mid-range
-15044D,1,Steady mid-range
-15056BL,0,Bestsellers
-15056N,0,Bestsellers
-15056P,0,Bestsellers
-15056bl,2,Long tail
-15056n,1,Steady mid-range
-15056p,2,Long tail
-15058A,1,Steady mid-range
-15058B,1,Steady mid-range
-15058C,1,Steady mid-range
-15060B,1,Steady mid-range
-16008,4,Cheap bulk lines
-16010,2,Long tail
-16011,0,Bestsellers
-16012,0,Bestsellers
-16014,0,Bestsellers
-16015,4,Cheap bulk lines
-16016,0,Bestsellers
-16020C,2,Long tail
+10080,4,Budget bulk-order lines
+10120,2,Slow-moving niche items
+10123C,4,Budget bulk-order lines
+10123G,4,Budget bulk-order lines
+10124A,2,Slow-moving niche items
+10124G,2,Slow-moving niche items
+10125,0,Year-round bestsellers
+10133,0,Year-round bestsellers
+10134,4,Budget bulk-order lines
+10135,0,Year-round bestsellers
+11001,0,Year-round bestsellers
+15030,4,Budget bulk-order lines
+15034,4,Budget bulk-order lines
+15036,0,Year-round bestsellers
+15039,0,Year-round bestsellers
+15044A,1,Higher-price steady sellers
+15044B,1,Higher-price steady sellers
+15044C,1,Higher-price steady sellers
+15044D,1,Higher-price steady sellers
+15056BL,0,Year-round bestsellers
+15056N,0,Year-round bestsellers
+15056P,0,Year-round bestsellers
+15056bl,2,Slow-moving niche items
+15056n,1,Higher-price steady sellers
+15056p,2,Slow-moving niche items
+15058A,1,Higher-price steady sellers
+15058B,1,Higher-price steady sellers
+15058C,1,Higher-price steady sellers
+15060B,1,Higher-price steady sellers
+16008,4,Budget bulk-order lines
+16010,2,Slow-moving niche items
+16011,0,Year-round bestsellers
+16012,0,Year-round bestsellers
+16014,0,Year-round bestsellers
+16015,4,Budget bulk-order lines
+16016,0,Year-round bestsellers
+16020C,2,Slow-moving niche items
 16033,3,Christmas & winter seasonals
-16043,4,Cheap bulk lines
-16045,4,Cheap bulk lines
-16046,4,Cheap bulk lines
-16047,4,Cheap bulk lines
-16048,4,Cheap bulk lines
-16049,4,Cheap bulk lines
-16052,4,Cheap bulk lines
-16053,4,Cheap bulk lines
-16054,4,Cheap bulk lines
-16151A,4,Cheap bulk lines
-16156L,0,Bestsellers
-16156S,0,Bestsellers
-16161G,4,Cheap bulk lines
+16043,4,Budget bulk-order lines
+16045,4,Budget bulk-order lines
+16046,4,Budget bulk-order lines
+16047,4,Budget bulk-order lines
+16048,4,Budget bulk-order lines
+16049,4,Budget bulk-order lines
+16052,4,Budget bulk-order lines
+16053,4,Budget bulk-order lines
+16054,4,Budget bulk-order lines
+16151A,4,Budget bulk-order lines
+16156L,0,Year-round bestsellers
+16156S,0,Year-round bestsellers
+16161G,4,Budget bulk-order lines
 16161M,3,Christmas & winter seasonals
-16161P,0,Bestsellers
-16161U,0,Bestsellers
-16162L,4,Cheap bulk lines
-16162M,2,Long tail
-16168M,4,Cheap bulk lines
+16161P,0,Year-round bestsellers
+16161U,0,Year-round bestsellers
+16162L,4,Budget bulk-order lines
+16162M,2,Slow-moving niche items
+16168M,4,Budget bulk-order lines
 16169C,3,Christmas & winter seasonals
 16169F,3,Christmas & winter seasonals
 16169K,3,Christmas & winter seasonals
-16169M,4,Cheap bulk lines
-16169N,4,Cheap bulk lines
-16169P,4,Cheap bulk lines
-16202A,4,Cheap bulk lines
-16202B,4,Cheap bulk lines
-16202E,4,Cheap bulk lines
-16206B,2,Long tail
-16207A,2,Long tail
-16207B,2,Long tail
-16212,2,Long tail
-16216,4,Cheap bulk lines
-16218,4,Cheap bulk lines
-16219,4,Cheap bulk lines
+16169M,4,Budget bulk-order lines
+16169N,4,Budget bulk-order lines
+16169P,4,Budget bulk-order lines
+16202A,4,Budget bulk-order lines
+16202B,4,Budget bulk-order lines
+16202E,4,Budget bulk-order lines
+16206B,2,Slow-moving niche items
+16207A,2,Slow-moving niche items
+16207B,2,Slow-moving niche items
+16212,2,Slow-moving niche items
+16216,4,Budget bulk-order lines
+16218,4,Budget bulk-order lines
+16219,4,Budget bulk-order lines
 16225,3,Christmas & winter seasonals
-16235,0,Bestsellers
-16236,0,Bestsellers
-16237,0,Bestsellers
-16238,0,Bestsellers
-16248B,2,Long tail
-16254,2,Long tail
-16258A,4,Cheap bulk lines
-16259,4,Cheap bulk lines
+16235,0,Year-round bestsellers
+16236,0,Year-round bestsellers
+16237,0,Year-round bestsellers
+16238,0,Year-round bestsellers
+16248B,2,Slow-moving niche items
+16254,2,Slow-moving niche items
+16258A,4,Budget bulk-order lines
+16259,4,Budget bulk-order lines
 17001,3,Christmas & winter seasonals
-17003,0,Bestsellers
-17007B,2,Long tail
-17011A,4,Cheap bulk lines
-17011B,2,Long tail
-17011D,2,Long tail
-17011F,4,Cheap bulk lines
-17012A,1,Steady mid-range
-17012B,1,Steady mid-range
-17012C,1,Steady mid-range
-17012D,2,Long tail
+17003,0,Year-round bestsellers
+17007B,2,Slow-moving niche items
+17011A,4,Budget bulk-order lines
+17011B,2,Slow-moving niche items
+17011D,2,Slow-moving niche items
+17011F,4,Budget bulk-order lines
+17012A,1,Higher-price steady sellers
+17012B,1,Higher-price steady sellers
+17012C,1,Higher-price steady sellers
+17012D,2,Slow-moving niche items
 17012E,3,Christmas & winter seasonals
 17012F,3,Christmas & winter seasonals
-17013D,4,Cheap bulk lines
-17013F,4,Cheap bulk lines
-17014A,4,Cheap bulk lines
-17014D,4,Cheap bulk lines
-17014E,4,Cheap bulk lines
-17014F,4,Cheap bulk lines
-17021,4,Cheap bulk lines
-17033,4,Cheap bulk lines
-17038,4,Cheap bulk lines
-17039,4,Cheap bulk lines
-17084A,4,Cheap bulk lines
-17084J,4,Cheap bulk lines
-17084N,4,Cheap bulk lines
-17084P,4,Cheap bulk lines
-17084R,4,Cheap bulk lines
-17090A,2,Long tail
-17090D,2,Long tail
+17013D,4,Budget bulk-order lines
+17013F,4,Budget bulk-order lines
+17014A,4,Budget bulk-order lines
+17014D,4,Budget bulk-order lines
+17014E,4,Budget bulk-order lines
+17014F,4,Budget bulk-order lines
+17021,4,Budget bulk-order lines
+17033,4,Budget bulk-order lines
+17038,4,Budget bulk-order lines
+17039,4,Budget bulk-order lines
+17084A,4,Budget bulk-order lines
+17084J,4,Budget bulk-order lines
+17084N,4,Budget bulk-order lines
+17084P,4,Budget bulk-order lines
+17084R,4,Budget bulk-order lines
+17090A,2,Slow-moving niche items
+17090D,2,Slow-moving niche items
 17091A,3,Christmas & winter seasonals
-17091B,4,Cheap bulk lines
-17091J,4,Cheap bulk lines
-17096,4,Cheap bulk lines
-17107D,1,Steady mid-range
-17109D,4,Cheap bulk lines
-17129F,4,Cheap bulk lines
-17136A,4,Cheap bulk lines
+17091B,4,Budget bulk-order lines
+17091J,4,Budget bulk-order lines
+17096,4,Budget bulk-order lines
+17107D,1,Higher-price steady sellers
+17109D,4,Budget bulk-order lines
+17129F,4,Budget bulk-order lines
+17136A,4,Budget bulk-order lines
 17164B,3,Christmas & winter seasonals
-17165B,2,Long tail
+17165B,2,Slow-moving niche items
 17165D,3,Christmas & winter seasonals
-17178,4,Cheap bulk lines
-17191A,2,Long tail
-18007,4,Cheap bulk lines
-18094C,1,Steady mid-range
-18097A,2,Long tail
-18097C,1,Steady mid-range
+17178,4,Budget bulk-order lines
+17191A,2,Slow-moving niche items
+18007,4,Budget bulk-order lines
+18094C,1,Higher-price steady sellers
+18097A,2,Slow-moving niche items
+18097C,1,Higher-price steady sellers
 18098C,3,Christmas & winter seasonals
 18098c,3,Christmas & winter seasonals
-20615,1,Steady mid-range
-20616,1,Steady mid-range
+20615,1,Higher-price steady sellers
+20616,1,Higher-price steady sellers
 20617,3,Christmas & winter seasonals
-20618,1,Steady mid-range
-20619,1,Steady mid-range
-20621,4,Cheap bulk lines
+20618,1,Higher-price steady sellers
+20619,1,Higher-price steady sellers
+20621,4,Budget bulk-order lines
 20622,3,Christmas & winter seasonals
-20652,1,Steady mid-range
-20653,1,Steady mid-range
-20654,1,Steady mid-range
-20655,1,Steady mid-range
-20657,2,Long tail
-20658,1,Steady mid-range
-20659,1,Steady mid-range
-20661,4,Cheap bulk lines
-20662,4,Cheap bulk lines
-20663,4,Cheap bulk lines
-20664,2,Long tail
-20665,1,Steady mid-range
-20666,4,Cheap bulk lines
-20667,2,Long tail
-20668,0,Bestsellers
-20669,1,Steady mid-range
-20670,4,Cheap bulk lines
+20652,1,Higher-price steady sellers
+20653,1,Higher-price steady sellers
+20654,1,Higher-price steady sellers
+20655,1,Higher-price steady sellers
+20657,2,Slow-moving niche items
+20658,1,Higher-price steady sellers
+20659,1,Higher-price steady sellers
+20661,4,Budget bulk-order lines
+20662,4,Budget bulk-order lines
+20663,4,Budget bulk-order lines
+20664,2,Slow-moving niche items
+20665,1,Higher-price steady sellers
+20666,4,Budget bulk-order lines
+20667,2,Slow-moving niche items
+20668,0,Year-round bestsellers
+20669,1,Higher-price steady sellers
+20670,4,Budget bulk-order lines
 20671,3,Christmas & winter seasonals
-20674,0,Bestsellers
-20675,0,Bestsellers
-20676,0,Bestsellers
-20677,0,Bestsellers
-20679,0,Bestsellers
+20674,0,Year-round bestsellers
+20675,0,Year-round bestsellers
+20676,0,Year-round bestsellers
+20677,0,Year-round bestsellers
+20679,0,Year-round bestsellers
 20681,3,Christmas & winter seasonals
-20682,0,Bestsellers
-20684,1,Steady mid-range
-20685,0,Bestsellers
-20686,1,Steady mid-range
-20694,1,Steady mid-range
-20695,2,Long tail
-20696,1,Steady mid-range
-20697,2,Long tail
-20698,2,Long tail
-20699,1,Steady mid-range
-20700,1,Steady mid-range
-20701,2,Long tail
-20702,1,Steady mid-range
-20703,1,Steady mid-range
-20704,1,Steady mid-range
-20705,1,Steady mid-range
-20707,1,Steady mid-range
-20711,0,Bestsellers
-20712,0,Bestsellers
-20713,0,Bestsellers
-20716,1,Steady mid-range
-20717,0,Bestsellers
-20718,0,Bestsellers
-20719,0,Bestsellers
-20723,0,Bestsellers
-20724,0,Bestsellers
-20725,0,Bestsellers
-20726,0,Bestsellers
-20727,0,Bestsellers
-20728,0,Bestsellers
-20731,2,Long tail
+20682,0,Year-round bestsellers
+20684,1,Higher-price steady sellers
+20685,0,Year-round bestsellers
+20686,1,Higher-price steady sellers
+20694,1,Higher-price steady sellers
+20695,2,Slow-moving niche items
+20696,1,Higher-price steady sellers
+20697,2,Slow-moving niche items
+20698,2,Slow-moving niche items
+20699,1,Higher-price steady sellers
+20700,1,Higher-price steady sellers
+20701,2,Slow-moving niche items
+20702,1,Higher-price steady sellers
+20703,1,Higher-price steady sellers
+20704,1,Higher-price steady sellers
+20705,1,Higher-price steady sellers
+20707,1,Higher-price steady sellers
+20711,0,Year-round bestsellers
+20712,0,Year-round bestsellers
+20713,0,Year-round bestsellers
+20716,1,Higher-price steady sellers
+20717,0,Year-round bestsellers
+20718,0,Year-round bestsellers
+20719,0,Year-round bestsellers
+20723,0,Year-round bestsellers
+20724,0,Year-round bestsellers
+20725,0,Year-round bestsellers
+20726,0,Year-round bestsellers
+20727,0,Year-round bestsellers
+20728,0,Year-round bestsellers
+20731,2,Slow-moving niche items
 20733,3,Christmas & winter seasonals
 20734,3,Christmas & winter seasonals
 20735,3,Christmas & winter seasonals
-20738,4,Cheap bulk lines
-20748,1,Steady mid-range
-20749,0,Bestsellers
-20750,0,Bestsellers
-20751,0,Bestsellers
-20752,1,Steady mid-range
-20754,0,Bestsellers
+20738,4,Budget bulk-order lines
+20748,1,Higher-price steady sellers
+20749,0,Year-round bestsellers
+20750,0,Year-round bestsellers
+20751,0,Year-round bestsellers
+20752,1,Higher-price steady sellers
+20754,0,Year-round bestsellers
 20755,3,Christmas & winter seasonals
 20756,3,Christmas & winter seasonals
-20757,2,Long tail
+20757,2,Slow-moving niche items
 20758,3,Christmas & winter seasonals
 20759,3,Christmas & winter seasonals
 20760,3,Christmas & winter seasonals
-20761,1,Steady mid-range
-20762,1,Steady mid-range
-20763,2,Long tail
-20764,1,Steady mid-range
-20765,1,Steady mid-range
-20766,1,Steady mid-range
-20767,1,Steady mid-range
-20768,1,Steady mid-range
-20769,1,Steady mid-range
-20770,1,Steady mid-range
-20771,1,Steady mid-range
+20761,1,Higher-price steady sellers
+20762,1,Higher-price steady sellers
+20763,2,Slow-moving niche items
+20764,1,Higher-price steady sellers
+20765,1,Higher-price steady sellers
+20766,1,Higher-price steady sellers
+20767,1,Higher-price steady sellers
+20768,1,Higher-price steady sellers
+20769,1,Higher-price steady sellers
+20770,1,Higher-price steady sellers
+20771,1,Higher-price steady sellers
 20772,3,Christmas & winter seasonals
-20773,2,Long tail
-20774,2,Long tail
-20775,2,Long tail
-20776,2,Long tail
+20773,2,Slow-moving niche items
+20774,2,Slow-moving niche items
+20775,2,Slow-moving niche items
+20776,2,Slow-moving niche items
 20777,3,Christmas & winter seasonals
-20778,2,Long tail
-20780,2,Long tail
-20781,2,Long tail
-20782,2,Long tail
-20784,2,Long tail
-20785,2,Long tail
-20786,2,Long tail
-20793,2,Long tail
-20794,1,Steady mid-range
-20795,2,Long tail
-20796,2,Long tail
+20778,2,Slow-moving niche items
+20780,2,Slow-moving niche items
+20781,2,Slow-moving niche items
+20782,2,Slow-moving niche items
+20784,2,Slow-moving niche items
+20785,2,Slow-moving niche items
+20786,2,Slow-moving niche items
+20793,2,Slow-moving niche items
+20794,1,Higher-price steady sellers
+20795,2,Slow-moving niche items
+20796,2,Slow-moving niche items
 20798,3,Christmas & winter seasonals
-20801,4,Cheap bulk lines
-20802,1,Steady mid-range
-20803,4,Cheap bulk lines
-20816,2,Long tail
-20818,2,Long tail
-20819,4,Cheap bulk lines
-20821,2,Long tail
-20823,4,Cheap bulk lines
+20801,4,Budget bulk-order lines
+20802,1,Higher-price steady sellers
+20803,4,Budget bulk-order lines
+20816,2,Slow-moving niche items
+20818,2,Slow-moving niche items
+20819,4,Budget bulk-order lines
+20821,2,Slow-moving niche items
+20823,4,Budget bulk-order lines
 20825,3,Christmas & winter seasonals
-20826,4,Cheap bulk lines
-20827,4,Cheap bulk lines
-20828,0,Bestsellers
+20826,4,Budget bulk-order lines
+20827,4,Budget bulk-order lines
+20828,0,Year-round bestsellers
 20829,3,Christmas & winter seasonals
-20830,1,Steady mid-range
-20831,1,Steady mid-range
-20832,4,Cheap bulk lines
-20835,4,Cheap bulk lines
-20836,2,Long tail
-20837,4,Cheap bulk lines
-20838,4,Cheap bulk lines
-20839,1,Steady mid-range
-20840,4,Cheap bulk lines
-20845,2,Long tail
-20846,1,Steady mid-range
-20847,2,Long tail
-20848,2,Long tail
-20850,2,Long tail
-20851,2,Long tail
+20830,1,Higher-price steady sellers
+20831,1,Higher-price steady sellers
+20832,4,Budget bulk-order lines
+20835,4,Budget bulk-order lines
+20836,2,Slow-moving niche items
+20837,4,Budget bulk-order lines
+20838,4,Budget bulk-order lines
+20839,1,Higher-price steady sellers
+20840,4,Budget bulk-order lines
+20845,2,Slow-moving niche items
+20846,1,Higher-price steady sellers
+20847,2,Slow-moving niche items
+20848,2,Slow-moving niche items
+20850,2,Slow-moving niche items
+20851,2,Slow-moving niche items
 20854,3,Christmas & winter seasonals
-20856,1,Steady mid-range
-20857,2,Long tail
-20860,2,Long tail
-20861,2,Long tail
-20863,2,Long tail
-20864,2,Long tail
-20866,4,Cheap bulk lines
-20867,1,Steady mid-range
+20856,1,Higher-price steady sellers
+20857,2,Slow-moving niche items
+20860,2,Slow-moving niche items
+20861,2,Slow-moving niche items
+20863,2,Slow-moving niche items
+20864,2,Slow-moving niche items
+20866,4,Budget bulk-order lines
+20867,1,Higher-price steady sellers
 20868,3,Christmas & winter seasonals
-20869,1,Steady mid-range
+20869,1,Higher-price steady sellers
 20871,3,Christmas & winter seasonals
 20878,3,Christmas & winter seasonals
-20886,1,Steady mid-range
-20892,2,Long tail
+20886,1,Higher-price steady sellers
+20892,2,Slow-moving niche items
 20893,3,Christmas & winter seasonals
 20894,3,Christmas & winter seasonals
-20897,1,Steady mid-range
-20898,1,Steady mid-range
-20901,2,Long tail
-20902,1,Steady mid-range
-20903,1,Steady mid-range
-20906,2,Long tail
-20910,2,Long tail
-20914,0,Bestsellers
-20931,1,Steady mid-range
-20932,1,Steady mid-range
-20933,2,Long tail
-20934,1,Steady mid-range
-20935,2,Long tail
-20936,2,Long tail
+20897,1,Higher-price steady sellers
+20898,1,Higher-price steady sellers
+20901,2,Slow-moving niche items
+20902,1,Higher-price steady sellers
+20903,1,Higher-price steady sellers
+20906,2,Slow-moving niche items
+20910,2,Slow-moving niche items
+20914,0,Year-round bestsellers
+20931,1,Higher-price steady sellers
+20932,1,Higher-price steady sellers
+20933,2,Slow-moving niche items
+20934,1,Higher-price steady sellers
+20935,2,Slow-moving niche items
+20936,2,Slow-moving niche items
 20941,3,Christmas & winter seasonals
 20943,3,Christmas & winter seasonals
 20950,3,Christmas & winter seasonals
 20952,3,Christmas & winter seasonals
-20953,2,Long tail
+20953,2,Slow-moving niche items
 20956,3,Christmas & winter seasonals
 20957,3,Christmas & winter seasonals
-20958,2,Long tail
-20960,4,Cheap bulk lines
+20958,2,Slow-moving niche items
+20960,4,Budget bulk-order lines
 20961,3,Christmas & winter seasonals
-20963,0,Bestsellers
-20964,2,Long tail
+20963,0,Year-round bestsellers
+20964,2,Slow-moving niche items
 20966,3,Christmas & winter seasonals
 20967,3,Christmas & winter seasonals
-20969,1,Steady mid-range
-20970,1,Steady mid-range
-20971,0,Bestsellers
-20972,0,Bestsellers
-20973,0,Bestsellers
-20974,0,Bestsellers
-20975,0,Bestsellers
-20976,2,Long tail
-20977,0,Bestsellers
-20978,0,Bestsellers
-20979,0,Bestsellers
-20980,2,Long tail
-20981,0,Bestsellers
-20982,0,Bestsellers
-20983,0,Bestsellers
-20984,4,Cheap bulk lines
-20985,0,Bestsellers
+20969,1,Higher-price steady sellers
+20970,1,Higher-price steady sellers
+20971,0,Year-round bestsellers
+20972,0,Year-round bestsellers
+20973,0,Year-round bestsellers
+20974,0,Year-round bestsellers
+20975,0,Year-round bestsellers
+20976,2,Slow-moving niche items
+20977,0,Year-round bestsellers
+20978,0,Year-round bestsellers
+20979,0,Year-round bestsellers
+20980,2,Slow-moving niche items
+20981,0,Year-round bestsellers
+20982,0,Year-round bestsellers
+20983,0,Year-round bestsellers
+20984,4,Budget bulk-order lines
+20985,0,Year-round bestsellers
 20986,3,Christmas & winter seasonals
-20992,0,Bestsellers
-20996,4,Cheap bulk lines
-20997,2,Long tail
-20998,1,Steady mid-range
-21000,1,Steady mid-range
-21001,1,Steady mid-range
-21002,1,Steady mid-range
-21003,2,Long tail
-21004,2,Long tail
-21007,4,Cheap bulk lines
+20992,0,Year-round bestsellers
+20996,4,Budget bulk-order lines
+20997,2,Slow-moving niche items
+20998,1,Higher-price steady sellers
+21000,1,Higher-price steady sellers
+21001,1,Higher-price steady sellers
+21002,1,Higher-price steady sellers
+21003,2,Slow-moving niche items
+21004,2,Slow-moving niche items
+21007,4,Budget bulk-order lines
 21009,3,Christmas & winter seasonals
 21010,3,Christmas & winter seasonals
 21011,3,Christmas & winter seasonals
-21012,1,Steady mid-range
+21012,1,Higher-price steady sellers
 21014,3,Christmas & winter seasonals
 21015,3,Christmas & winter seasonals
 21016,3,Christmas & winter seasonals
 21017,3,Christmas & winter seasonals
 21018,3,Christmas & winter seasonals
-21025,1,Steady mid-range
-21026,1,Steady mid-range
-21027,1,Steady mid-range
-21028,1,Steady mid-range
-21030,1,Steady mid-range
-21031,2,Long tail
-21032,2,Long tail
-21033,0,Bestsellers
-21034,1,Steady mid-range
-21035,0,Bestsellers
-21038,1,Steady mid-range
-21039,1,Steady mid-range
-21040,2,Long tail
-21041,0,Bestsellers
-21042,1,Steady mid-range
-21043,1,Steady mid-range
-21051,1,Steady mid-range
-21054,1,Steady mid-range
-21055,1,Steady mid-range
-21056,1,Steady mid-range
-21058,0,Bestsellers
-21059,1,Steady mid-range
-21060,1,Steady mid-range
-21061,1,Steady mid-range
-21062,1,Steady mid-range
-21063,1,Steady mid-range
+21025,1,Higher-price steady sellers
+21026,1,Higher-price steady sellers
+21027,1,Higher-price steady sellers
+21028,1,Higher-price steady sellers
+21030,1,Higher-price steady sellers
+21031,2,Slow-moving niche items
+21032,2,Slow-moving niche items
+21033,0,Year-round bestsellers
+21034,1,Higher-price steady sellers
+21035,0,Year-round bestsellers
+21038,1,Higher-price steady sellers
+21039,1,Higher-price steady sellers
+21040,2,Slow-moving niche items
+21041,0,Year-round bestsellers
+21042,1,Higher-price steady sellers
+21043,1,Higher-price steady sellers
+21051,1,Higher-price steady sellers
+21054,1,Higher-price steady sellers
+21055,1,Higher-price steady sellers
+21056,1,Higher-price steady sellers
+21058,0,Year-round bestsellers
+21059,1,Higher-price steady sellers
+21060,1,Higher-price steady sellers
+21061,1,Higher-price steady sellers
+21062,1,Higher-price steady sellers
+21063,1,Higher-price steady sellers
 21064,3,Christmas & winter seasonals
-21065,4,Cheap bulk lines
-21066,4,Cheap bulk lines
-21067,4,Cheap bulk lines
+21065,4,Budget bulk-order lines
+21066,4,Budget bulk-order lines
+21067,4,Budget bulk-order lines
 21068,3,Christmas & winter seasonals
-21069,0,Bestsellers
-21070,1,Steady mid-range
-21071,0,Bestsellers
-21077,2,Long tail
-21078,0,Bestsellers
-21080,0,Bestsellers
-21082,4,Cheap bulk lines
-21084,4,Cheap bulk lines
-21086,0,Bestsellers
-21087,4,Cheap bulk lines
-21088,4,Cheap bulk lines
-21089,4,Cheap bulk lines
-21090,0,Bestsellers
-21094,0,Bestsellers
-21095,1,Steady mid-range
-21096,4,Cheap bulk lines
+21069,0,Year-round bestsellers
+21070,1,Higher-price steady sellers
+21071,0,Year-round bestsellers
+21077,2,Slow-moving niche items
+21078,0,Year-round bestsellers
+21080,0,Year-round bestsellers
+21082,4,Budget bulk-order lines
+21084,4,Budget bulk-order lines
+21086,0,Year-round bestsellers
+21087,4,Budget bulk-order lines
+21088,4,Budget bulk-order lines
+21089,4,Budget bulk-order lines
+21090,0,Year-round bestsellers
+21094,0,Year-round bestsellers
+21095,1,Higher-price steady sellers
+21096,4,Budget bulk-order lines
 21098,3,Christmas & winter seasonals
 21100,3,Christmas & winter seasonals
-21106,1,Steady mid-range
+21106,1,Higher-price steady sellers
 21107,3,Christmas & winter seasonals
-21108,0,Bestsellers
+21108,0,Year-round bestsellers
 21109,3,Christmas & winter seasonals
-21110,0,Bestsellers
+21110,0,Year-round bestsellers
 21111,3,Christmas & winter seasonals
 21112,3,Christmas & winter seasonals
-21114,0,Bestsellers
-21115,1,Steady mid-range
-21116,1,Steady mid-range
-21117,4,Cheap bulk lines
-21121,0,Bestsellers
-21122,0,Bestsellers
-21123,0,Bestsellers
-21124,0,Bestsellers
-21125,1,Steady mid-range
-21126,1,Steady mid-range
-21128,1,Steady mid-range
-21129,2,Long tail
+21114,0,Year-round bestsellers
+21115,1,Higher-price steady sellers
+21116,1,Higher-price steady sellers
+21117,4,Budget bulk-order lines
+21121,0,Year-round bestsellers
+21122,0,Year-round bestsellers
+21123,0,Year-round bestsellers
+21124,0,Year-round bestsellers
+21125,1,Higher-price steady sellers
+21126,1,Higher-price steady sellers
+21128,1,Higher-price steady sellers
+21129,2,Slow-moving niche items
 21131,3,Christmas & winter seasonals
-21132,1,Steady mid-range
-21133,2,Long tail
-21134,2,Long tail
-21135,0,Bestsellers
-21136,0,Bestsellers
-21137,0,Bestsellers
+21132,1,Higher-price steady sellers
+21133,2,Slow-moving niche items
+21134,2,Slow-moving niche items
+21135,0,Year-round bestsellers
+21136,0,Year-round bestsellers
+21137,0,Year-round bestsellers
 21143,3,Christmas & winter seasonals
 21144,3,Christmas & winter seasonals
-21145,4,Cheap bulk lines
+21145,4,Budget bulk-order lines
 21146,3,Christmas & winter seasonals
 21147,3,Christmas & winter seasonals
-21153,2,Long tail
-21154,0,Bestsellers
-21155,0,Bestsellers
-21156,0,Bestsellers
-21157,1,Steady mid-range
-21158,4,Cheap bulk lines
-21159,4,Cheap bulk lines
-21160,4,Cheap bulk lines
+21153,2,Slow-moving niche items
+21154,0,Year-round bestsellers
+21155,0,Year-round bestsellers
+21156,0,Year-round bestsellers
+21157,1,Higher-price steady sellers
+21158,4,Budget bulk-order lines
+21159,4,Budget bulk-order lines
+21160,4,Budget bulk-order lines
 21161,3,Christmas & winter seasonals
-21162,1,Steady mid-range
+21162,1,Higher-price steady sellers
 21163,3,Christmas & winter seasonals
-21164,0,Bestsellers
-21165,0,Bestsellers
-21166,0,Bestsellers
-21167,4,Cheap bulk lines
-21169,0,Bestsellers
-21171,1,Steady mid-range
-21172,0,Bestsellers
-21174,0,Bestsellers
-21175,0,Bestsellers
-21179,0,Bestsellers
-21181,0,Bestsellers
+21164,0,Year-round bestsellers
+21165,0,Year-round bestsellers
+21166,0,Year-round bestsellers
+21167,4,Budget bulk-order lines
+21169,0,Year-round bestsellers
+21171,1,Higher-price steady sellers
+21172,0,Year-round bestsellers
+21174,0,Year-round bestsellers
+21175,0,Year-round bestsellers
+21179,0,Year-round bestsellers
+21181,0,Year-round bestsellers
 21186,3,Christmas & winter seasonals
 21187,3,Christmas & winter seasonals
-21188,1,Steady mid-range
-21189,1,Steady mid-range
+21188,1,Higher-price steady sellers
+21189,1,Higher-price steady sellers
 21190,3,Christmas & winter seasonals
 21191,3,Christmas & winter seasonals
 21192,3,Christmas & winter seasonals
-21194,1,Steady mid-range
-21195,0,Bestsellers
-21196,1,Steady mid-range
-21197,1,Steady mid-range
-21198,4,Cheap bulk lines
-21199,4,Cheap bulk lines
-21200,4,Cheap bulk lines
-21201,1,Steady mid-range
-21202,1,Steady mid-range
-21203,2,Long tail
-21204,1,Steady mid-range
-21205,1,Steady mid-range
-21206,0,Bestsellers
-21207,0,Bestsellers
-21208,4,Cheap bulk lines
-21209,0,Bestsellers
-21210,0,Bestsellers
-21211,0,Bestsellers
-21212,0,Bestsellers
-21213,0,Bestsellers
-21215,0,Bestsellers
-21216,0,Bestsellers
-21217,0,Bestsellers
-21218,0,Bestsellers
-21219,1,Steady mid-range
-21220,1,Steady mid-range
-21221,1,Steady mid-range
-21222,1,Steady mid-range
-21224,1,Steady mid-range
-21226,2,Long tail
-21228,2,Long tail
-21231,0,Bestsellers
-21232,0,Bestsellers
-21238,0,Bestsellers
-21239,0,Bestsellers
-21240,0,Bestsellers
+21194,1,Higher-price steady sellers
+21195,0,Year-round bestsellers
+21196,1,Higher-price steady sellers
+21197,1,Higher-price steady sellers
+21198,4,Budget bulk-order lines
+21199,4,Budget bulk-order lines
+21200,4,Budget bulk-order lines
+21201,1,Higher-price steady sellers
+21202,1,Higher-price steady sellers
+21203,2,Slow-moving niche items
+21204,1,Higher-price steady sellers
+21205,1,Higher-price steady sellers
+21206,0,Year-round bestsellers
+21207,0,Year-round bestsellers
+21208,4,Budget bulk-order lines
+21209,0,Year-round bestsellers
+21210,0,Year-round bestsellers
+21211,0,Year-round bestsellers
+21212,0,Year-round bestsellers
+21213,0,Year-round bestsellers
+21215,0,Year-round bestsellers
+21216,0,Year-round bestsellers
+21217,0,Year-round bestsellers
+21218,0,Year-round bestsellers
+21219,1,Higher-price steady sellers
+21220,1,Higher-price steady sellers
+21221,1,Higher-price steady sellers
+21222,1,Higher-price steady sellers
+21224,1,Higher-price steady sellers
+21226,2,Slow-moving niche items
+21228,2,Slow-moving niche items
+21231,0,Year-round bestsellers
+21232,0,Year-round bestsellers
+21238,0,Year-round bestsellers
+21239,0,Year-round bestsellers
+21240,0,Year-round bestsellers
 21241,3,Christmas & winter seasonals
-21242,0,Bestsellers
-21243,0,Bestsellers
-21244,0,Bestsellers
-21245,0,Bestsellers
-21246,1,Steady mid-range
-21247,2,Long tail
+21242,0,Year-round bestsellers
+21243,0,Year-round bestsellers
+21244,0,Year-round bestsellers
+21245,0,Year-round bestsellers
+21246,1,Higher-price steady sellers
+21247,2,Slow-moving niche items
 21248,3,Christmas & winter seasonals
-21249,0,Bestsellers
-21250,4,Cheap bulk lines
-21251,1,Steady mid-range
-21253,1,Steady mid-range
-21257,1,Steady mid-range
+21249,0,Year-round bestsellers
+21250,4,Budget bulk-order lines
+21251,1,Higher-price steady sellers
+21253,1,Higher-price steady sellers
+21257,1,Higher-price steady sellers
 21258,3,Christmas & winter seasonals
-21259,0,Bestsellers
-21260,0,Bestsellers
-21261,1,Steady mid-range
-21262,1,Steady mid-range
-21263,4,Cheap bulk lines
-21264,1,Steady mid-range
-21265,4,Cheap bulk lines
-21268,4,Cheap bulk lines
-21269,1,Steady mid-range
-21270,2,Long tail
-21272,0,Bestsellers
-21274,2,Long tail
-21275,2,Long tail
-21277,1,Steady mid-range
-21278,4,Cheap bulk lines
-21279,4,Cheap bulk lines
-21280,4,Cheap bulk lines
-21281,4,Cheap bulk lines
+21259,0,Year-round bestsellers
+21260,0,Year-round bestsellers
+21261,1,Higher-price steady sellers
+21262,1,Higher-price steady sellers
+21263,4,Budget bulk-order lines
+21264,1,Higher-price steady sellers
+21265,4,Budget bulk-order lines
+21268,4,Budget bulk-order lines
+21269,1,Higher-price steady sellers
+21270,2,Slow-moving niche items
+21272,0,Year-round bestsellers
+21274,2,Slow-moving niche items
+21275,2,Slow-moving niche items
+21277,1,Higher-price steady sellers
+21278,4,Budget bulk-order lines
+21279,4,Budget bulk-order lines
+21280,4,Budget bulk-order lines
+21281,4,Budget bulk-order lines
 21282,3,Christmas & winter seasonals
 21283,3,Christmas & winter seasonals
 21284,3,Christmas & winter seasonals
 21285,3,Christmas & winter seasonals
 21286,3,Christmas & winter seasonals
-21287,4,Cheap bulk lines
-21288,1,Steady mid-range
-21289,1,Steady mid-range
-21291,0,Bestsellers
-21292,4,Cheap bulk lines
-21293,2,Long tail
-21294,0,Bestsellers
-21306,4,Cheap bulk lines
-21307,4,Cheap bulk lines
-21311,4,Cheap bulk lines
-21312,4,Cheap bulk lines
-21313,0,Bestsellers
-21314,0,Bestsellers
-21316,4,Cheap bulk lines
-21317,1,Steady mid-range
-21318,4,Cheap bulk lines
-21319,4,Cheap bulk lines
-21320,4,Cheap bulk lines
-21324,1,Steady mid-range
-21326,0,Bestsellers
-21327,1,Steady mid-range
-21328,1,Steady mid-range
-21329,1,Steady mid-range
-21330,2,Long tail
-21331,2,Long tail
-21332,1,Steady mid-range
+21287,4,Budget bulk-order lines
+21288,1,Higher-price steady sellers
+21289,1,Higher-price steady sellers
+21291,0,Year-round bestsellers
+21292,4,Budget bulk-order lines
+21293,2,Slow-moving niche items
+21294,0,Year-round bestsellers
+21306,4,Budget bulk-order lines
+21307,4,Budget bulk-order lines
+21311,4,Budget bulk-order lines
+21312,4,Budget bulk-order lines
+21313,0,Year-round bestsellers
+21314,0,Year-round bestsellers
+21316,4,Budget bulk-order lines
+21317,1,Higher-price steady sellers
+21318,4,Budget bulk-order lines
+21319,4,Budget bulk-order lines
+21320,4,Budget bulk-order lines
+21324,1,Higher-price steady sellers
+21326,0,Year-round bestsellers
+21327,1,Higher-price steady sellers
+21328,1,Higher-price steady sellers
+21329,1,Higher-price steady sellers
+21330,2,Slow-moving niche items
+21331,2,Slow-moving niche items
+21332,1,Higher-price steady sellers
 21333,3,Christmas & winter seasonals
-21336,4,Cheap bulk lines
-21340,1,Steady mid-range
-21344,2,Long tail
+21336,4,Budget bulk-order lines
+21340,1,Higher-price steady sellers
+21344,2,Slow-moving niche items
 21348,3,Christmas & winter seasonals
 21349,3,Christmas & winter seasonals
-21350,2,Long tail
+21350,2,Slow-moving niche items
 21351,3,Christmas & winter seasonals
 21352,3,Christmas & winter seasonals
-21354,1,Steady mid-range
+21354,1,Higher-price steady sellers
 21355,3,Christmas & winter seasonals
 21356,3,Christmas & winter seasonals
 21357,3,Christmas & winter seasonals
-21358,1,Steady mid-range
-21359,1,Steady mid-range
+21358,1,Higher-price steady sellers
+21359,1,Higher-price steady sellers
 21360,3,Christmas & winter seasonals
-21361,1,Steady mid-range
-21363,1,Steady mid-range
+21361,1,Higher-price steady sellers
+21363,1,Higher-price steady sellers
 21364,3,Christmas & winter seasonals
-21365,1,Steady mid-range
-21366,1,Steady mid-range
-21367,4,Cheap bulk lines
-21368,4,Cheap bulk lines
-21369,1,Steady mid-range
+21365,1,Higher-price steady sellers
+21366,1,Higher-price steady sellers
+21367,4,Budget bulk-order lines
+21368,4,Budget bulk-order lines
+21369,1,Higher-price steady sellers
 21370,3,Christmas & winter seasonals
-21371,1,Steady mid-range
-21372,4,Cheap bulk lines
-21373,4,Cheap bulk lines
-21374,1,Steady mid-range
-21375,1,Steady mid-range
-21376,2,Long tail
-21377,1,Steady mid-range
-21378,1,Steady mid-range
-21379,1,Steady mid-range
-21380,0,Bestsellers
-21381,0,Bestsellers
-21382,1,Steady mid-range
-21383,1,Steady mid-range
-21385,0,Bestsellers
-21386,4,Cheap bulk lines
-21389,0,Bestsellers
-21390,0,Bestsellers
-21391,4,Cheap bulk lines
-21392,4,Cheap bulk lines
-21393,4,Cheap bulk lines
-21394,0,Bestsellers
-21395,0,Bestsellers
-21397,4,Cheap bulk lines
-21398,4,Cheap bulk lines
-21399,4,Cheap bulk lines
-21400,4,Cheap bulk lines
-21401,4,Cheap bulk lines
-21402,4,Cheap bulk lines
-21403,4,Cheap bulk lines
-21407,1,Steady mid-range
-21408,1,Steady mid-range
+21371,1,Higher-price steady sellers
+21372,4,Budget bulk-order lines
+21373,4,Budget bulk-order lines
+21374,1,Higher-price steady sellers
+21375,1,Higher-price steady sellers
+21376,2,Slow-moving niche items
+21377,1,Higher-price steady sellers
+21378,1,Higher-price steady sellers
+21379,1,Higher-price steady sellers
+21380,0,Year-round bestsellers
+21381,0,Year-round bestsellers
+21382,1,Higher-price steady sellers
+21383,1,Higher-price steady sellers
+21385,0,Year-round bestsellers
+21386,4,Budget bulk-order lines
+21389,0,Year-round bestsellers
+21390,0,Year-round bestsellers
+21391,4,Budget bulk-order lines
+21392,4,Budget bulk-order lines
+21393,4,Budget bulk-order lines
+21394,0,Year-round bestsellers
+21395,0,Year-round bestsellers
+21397,4,Budget bulk-order lines
+21398,4,Budget bulk-order lines
+21399,4,Budget bulk-order lines
+21400,4,Budget bulk-order lines
+21401,4,Budget bulk-order lines
+21402,4,Budget bulk-order lines
+21403,4,Budget bulk-order lines
+21407,1,Higher-price steady sellers
+21408,1,Higher-price steady sellers
 21410,3,Christmas & winter seasonals
-21411,1,Steady mid-range
+21411,1,Higher-price steady sellers
 21412,3,Christmas & winter seasonals
-21413,2,Long tail
-21414,2,Long tail
-21415,1,Steady mid-range
-21417,1,Steady mid-range
-21418,2,Long tail
-21420,2,Long tail
+21413,2,Slow-moving niche items
+21414,2,Slow-moving niche items
+21415,1,Higher-price steady sellers
+21417,1,Higher-price steady sellers
+21418,2,Slow-moving niche items
+21420,2,Slow-moving niche items
 21421,3,Christmas & winter seasonals
-21422,0,Bestsellers
-21424,1,Steady mid-range
-21425,4,Cheap bulk lines
-21426,4,Cheap bulk lines
-21427,4,Cheap bulk lines
-21428,0,Bestsellers
+21422,0,Year-round bestsellers
+21424,1,Higher-price steady sellers
+21425,4,Budget bulk-order lines
+21426,4,Budget bulk-order lines
+21427,4,Budget bulk-order lines
+21428,0,Year-round bestsellers
 21429,3,Christmas & winter seasonals
-21430,0,Bestsellers
+21430,0,Year-round bestsellers
 21431,3,Christmas & winter seasonals
-21432,1,Steady mid-range
-21439,0,Bestsellers
-21441,1,Steady mid-range
-21442,1,Steady mid-range
+21432,1,Higher-price steady sellers
+21439,0,Year-round bestsellers
+21441,1,Higher-price steady sellers
+21442,1,Higher-price steady sellers
 21445,3,Christmas & winter seasonals
-21446,1,Steady mid-range
-21447,0,Bestsellers
-21448,1,Steady mid-range
-21452,0,Bestsellers
-21454,1,Steady mid-range
-21455,1,Steady mid-range
-21456,1,Steady mid-range
-21457,1,Steady mid-range
-21458,1,Steady mid-range
-21459,2,Long tail
-21460,2,Long tail
-21461,2,Long tail
-21462,1,Steady mid-range
-21463,1,Steady mid-range
-21464,1,Steady mid-range
-21465,1,Steady mid-range
-21466,1,Steady mid-range
-21467,1,Steady mid-range
-21468,1,Steady mid-range
-21469,1,Steady mid-range
-21470,1,Steady mid-range
-21471,1,Steady mid-range
-21472,1,Steady mid-range
-21473,1,Steady mid-range
-21474,2,Long tail
-21476,1,Steady mid-range
-21478,2,Long tail
+21446,1,Higher-price steady sellers
+21447,0,Year-round bestsellers
+21448,1,Higher-price steady sellers
+21452,0,Year-round bestsellers
+21454,1,Higher-price steady sellers
+21455,1,Higher-price steady sellers
+21456,1,Higher-price steady sellers
+21457,1,Higher-price steady sellers
+21458,1,Higher-price steady sellers
+21459,2,Slow-moving niche items
+21460,2,Slow-moving niche items
+21461,2,Slow-moving niche items
+21462,1,Higher-price steady sellers
+21463,1,Higher-price steady sellers
+21464,1,Higher-price steady sellers
+21465,1,Higher-price steady sellers
+21466,1,Higher-price steady sellers
+21467,1,Higher-price steady sellers
+21468,1,Higher-price steady sellers
+21469,1,Higher-price steady sellers
+21470,1,Higher-price steady sellers
+21471,1,Higher-price steady sellers
+21472,1,Higher-price steady sellers
+21473,1,Higher-price steady sellers
+21474,2,Slow-moving niche items
+21476,1,Higher-price steady sellers
+21478,2,Slow-moving niche items
 21479,3,Christmas & winter seasonals
 21481,3,Christmas & winter seasonals
-21482,2,Long tail
+21482,2,Slow-moving niche items
 21484,3,Christmas & winter seasonals
-21485,0,Bestsellers
+21485,0,Year-round bestsellers
 21486,3,Christmas & winter seasonals
 21488,3,Christmas & winter seasonals
-21490,2,Long tail
+21490,2,Slow-moving niche items
 21491,3,Christmas & winter seasonals
-21494,0,Bestsellers
-21495,0,Bestsellers
-21497,0,Bestsellers
-21498,0,Bestsellers
-21499,0,Bestsellers
-21500,0,Bestsellers
-21503,0,Bestsellers
-21504,0,Bestsellers
-21506,0,Bestsellers
-21507,0,Bestsellers
-21508,0,Bestsellers
-21509,0,Bestsellers
-21518,1,Steady mid-range
-21519,0,Bestsellers
-21520,1,Steady mid-range
-21523,0,Bestsellers
-21524,0,Bestsellers
+21494,0,Year-round bestsellers
+21495,0,Year-round bestsellers
+21497,0,Year-round bestsellers
+21498,0,Year-round bestsellers
+21499,0,Year-round bestsellers
+21500,0,Year-round bestsellers
+21503,0,Year-round bestsellers
+21504,0,Year-round bestsellers
+21506,0,Year-round bestsellers
+21507,0,Year-round bestsellers
+21508,0,Year-round bestsellers
+21509,0,Year-round bestsellers
+21518,1,Higher-price steady sellers
+21519,0,Year-round bestsellers
+21520,1,Higher-price steady sellers
+21523,0,Year-round bestsellers
+21524,0,Year-round bestsellers
 21527,3,Christmas & winter seasonals
-21528,1,Steady mid-range
-21530,1,Steady mid-range
-21531,0,Bestsellers
-21533,0,Bestsellers
-21534,1,Steady mid-range
-21535,0,Bestsellers
-21537,1,Steady mid-range
-21538,2,Long tail
-21539,1,Steady mid-range
-21540,2,Long tail
+21528,1,Higher-price steady sellers
+21530,1,Higher-price steady sellers
+21531,0,Year-round bestsellers
+21533,0,Year-round bestsellers
+21534,1,Higher-price steady sellers
+21535,0,Year-round bestsellers
+21537,1,Higher-price steady sellers
+21538,2,Slow-moving niche items
+21539,1,Higher-price steady sellers
+21540,2,Slow-moving niche items
 21541,3,Christmas & winter seasonals
-21542,2,Long tail
-21544,0,Bestsellers
-21547,1,Steady mid-range
-21548,2,Long tail
-21555,1,Steady mid-range
-21556,0,Bestsellers
-21557,1,Steady mid-range
-21558,0,Bestsellers
-21559,0,Bestsellers
-21561,0,Bestsellers
-21562,4,Cheap bulk lines
-21563,0,Bestsellers
-21564,1,Steady mid-range
-21576,1,Steady mid-range
-21577,1,Steady mid-range
-21578,0,Bestsellers
-21579,1,Steady mid-range
-21580,1,Steady mid-range
-21581,1,Steady mid-range
+21542,2,Slow-moving niche items
+21544,0,Year-round bestsellers
+21547,1,Higher-price steady sellers
+21548,2,Slow-moving niche items
+21555,1,Higher-price steady sellers
+21556,0,Year-round bestsellers
+21557,1,Higher-price steady sellers
+21558,0,Year-round bestsellers
+21559,0,Year-round bestsellers
+21561,0,Year-round bestsellers
+21562,4,Budget bulk-order lines
+21563,0,Year-round bestsellers
+21564,1,Higher-price steady sellers
+21576,1,Higher-price steady sellers
+21577,1,Higher-price steady sellers
+21578,0,Year-round bestsellers
+21579,1,Higher-price steady sellers
+21580,1,Higher-price steady sellers
+21581,1,Higher-price steady sellers
 21584,3,Christmas & winter seasonals
 21586,3,Christmas & winter seasonals
 21587,3,Christmas & winter seasonals
 21588,3,Christmas & winter seasonals
 21590,3,Christmas & winter seasonals
 21591,3,Christmas & winter seasonals
-21592,0,Bestsellers
-21609,1,Steady mid-range
-21610,2,Long tail
-21611,2,Long tail
-21612,2,Long tail
-21613,1,Steady mid-range
+21592,0,Year-round bestsellers
+21609,1,Higher-price steady sellers
+21610,2,Slow-moving niche items
+21611,2,Slow-moving niche items
+21612,2,Slow-moving niche items
+21613,1,Higher-price steady sellers
 21614,3,Christmas & winter seasonals
-21615,1,Steady mid-range
-21616,1,Steady mid-range
-21617,1,Steady mid-range
-21618,1,Steady mid-range
-21619,1,Steady mid-range
-21620,1,Steady mid-range
-21621,0,Bestsellers
-21622,0,Bestsellers
-21623,0,Bestsellers
+21615,1,Higher-price steady sellers
+21616,1,Higher-price steady sellers
+21617,1,Higher-price steady sellers
+21618,1,Higher-price steady sellers
+21619,1,Higher-price steady sellers
+21620,1,Higher-price steady sellers
+21621,0,Year-round bestsellers
+21622,0,Year-round bestsellers
+21623,0,Year-round bestsellers
 21624,3,Christmas & winter seasonals
-21625,1,Steady mid-range
-21626,1,Steady mid-range
-21627,1,Steady mid-range
-21628,1,Steady mid-range
-21629,1,Steady mid-range
-21630,1,Steady mid-range
-21631,1,Steady mid-range
-21632,1,Steady mid-range
-21633,1,Steady mid-range
-21634,4,Cheap bulk lines
-21635,4,Cheap bulk lines
-21636,4,Cheap bulk lines
+21625,1,Higher-price steady sellers
+21626,1,Higher-price steady sellers
+21627,1,Higher-price steady sellers
+21628,1,Higher-price steady sellers
+21629,1,Higher-price steady sellers
+21630,1,Higher-price steady sellers
+21631,1,Higher-price steady sellers
+21632,1,Higher-price steady sellers
+21633,1,Higher-price steady sellers
+21634,4,Budget bulk-order lines
+21635,4,Budget bulk-order lines
+21636,4,Budget bulk-order lines
 21637,3,Christmas & winter seasonals
-21638,1,Steady mid-range
+21638,1,Higher-price steady sellers
 21640,3,Christmas & winter seasonals
-21641,4,Cheap bulk lines
-21642,4,Cheap bulk lines
-21643,1,Steady mid-range
+21641,4,Budget bulk-order lines
+21642,4,Budget bulk-order lines
+21643,1,Higher-price steady sellers
 21644,3,Christmas & winter seasonals
 21645,3,Christmas & winter seasonals
 21647,3,Christmas & winter seasonals
 21648,3,Christmas & winter seasonals
-21650,4,Cheap bulk lines
+21650,4,Budget bulk-order lines
 21651,3,Christmas & winter seasonals
-21652,2,Long tail
+21652,2,Slow-moving niche items
 21653,3,Christmas & winter seasonals
-21654,4,Cheap bulk lines
-21655,2,Long tail
-21656,1,Steady mid-range
-21657,1,Steady mid-range
-21658,0,Bestsellers
-21661,2,Long tail
+21654,4,Budget bulk-order lines
+21655,2,Slow-moving niche items
+21656,1,Higher-price steady sellers
+21657,1,Higher-price steady sellers
+21658,0,Year-round bestsellers
+21661,2,Slow-moving niche items
 21662,3,Christmas & winter seasonals
 21664,3,Christmas & winter seasonals
-21666,4,Cheap bulk lines
+21666,4,Budget bulk-order lines
 21667,3,Christmas & winter seasonals
-21668,0,Bestsellers
-21669,0,Bestsellers
-21670,0,Bestsellers
-21671,0,Bestsellers
-21672,0,Bestsellers
-21673,0,Bestsellers
-21675,1,Steady mid-range
-21676,4,Cheap bulk lines
-21677,1,Steady mid-range
-21678,4,Cheap bulk lines
-21679,0,Bestsellers
-21680,0,Bestsellers
+21668,0,Year-round bestsellers
+21669,0,Year-round bestsellers
+21670,0,Year-round bestsellers
+21671,0,Year-round bestsellers
+21672,0,Year-round bestsellers
+21673,0,Year-round bestsellers
+21675,1,Higher-price steady sellers
+21676,4,Budget bulk-order lines
+21677,1,Higher-price steady sellers
+21678,4,Budget bulk-order lines
+21679,0,Year-round bestsellers
+21680,0,Year-round bestsellers
 21681,3,Christmas & winter seasonals
-21682,1,Steady mid-range
-21683,1,Steady mid-range
-21684,4,Cheap bulk lines
-21686,1,Steady mid-range
-21687,2,Long tail
-21688,1,Steady mid-range
-21689,1,Steady mid-range
-21690,2,Long tail
-21691,2,Long tail
+21682,1,Higher-price steady sellers
+21683,1,Higher-price steady sellers
+21684,4,Budget bulk-order lines
+21686,1,Higher-price steady sellers
+21687,2,Slow-moving niche items
+21688,1,Higher-price steady sellers
+21689,1,Higher-price steady sellers
+21690,2,Slow-moving niche items
+21691,2,Slow-moving niche items
 21692,3,Christmas & winter seasonals
-21693,1,Steady mid-range
-21694,4,Cheap bulk lines
-21695,1,Steady mid-range
-21696,1,Steady mid-range
-21698,1,Steady mid-range
-21700,0,Bestsellers
-21703,0,Bestsellers
-21704,0,Bestsellers
+21693,1,Higher-price steady sellers
+21694,4,Budget bulk-order lines
+21695,1,Higher-price steady sellers
+21696,1,Higher-price steady sellers
+21698,1,Higher-price steady sellers
+21700,0,Year-round bestsellers
+21703,0,Year-round bestsellers
+21704,0,Year-round bestsellers
 21705,3,Christmas & winter seasonals
-21706,1,Steady mid-range
-21707,1,Steady mid-range
-21708,1,Steady mid-range
-21709,1,Steady mid-range
-21710,1,Steady mid-range
-21711,1,Steady mid-range
-21713,1,Steady mid-range
-21714,1,Steady mid-range
-21715,0,Bestsellers
-21716,0,Bestsellers
-21717,4,Cheap bulk lines
-21718,0,Bestsellers
-21719,1,Steady mid-range
+21706,1,Higher-price steady sellers
+21707,1,Higher-price steady sellers
+21708,1,Higher-price steady sellers
+21709,1,Higher-price steady sellers
+21710,1,Higher-price steady sellers
+21711,1,Higher-price steady sellers
+21713,1,Higher-price steady sellers
+21714,1,Higher-price steady sellers
+21715,0,Year-round bestsellers
+21716,0,Year-round bestsellers
+21717,4,Budget bulk-order lines
+21718,0,Year-round bestsellers
+21719,1,Higher-price steady sellers
 21720,3,Christmas & winter seasonals
 21721,3,Christmas & winter seasonals
-21722,1,Steady mid-range
-21723,1,Steady mid-range
-21724,1,Steady mid-range
-21725,1,Steady mid-range
-21726,1,Steady mid-range
-21730,1,Steady mid-range
-21731,0,Bestsellers
-21732,2,Long tail
-21733,0,Bestsellers
-21735,1,Steady mid-range
-21736,1,Steady mid-range
-21737,2,Long tail
+21722,1,Higher-price steady sellers
+21723,1,Higher-price steady sellers
+21724,1,Higher-price steady sellers
+21725,1,Higher-price steady sellers
+21726,1,Higher-price steady sellers
+21730,1,Higher-price steady sellers
+21731,0,Year-round bestsellers
+21732,2,Slow-moving niche items
+21733,0,Year-round bestsellers
+21735,1,Higher-price steady sellers
+21736,1,Higher-price steady sellers
+21737,2,Slow-moving niche items
 21738,3,Christmas & winter seasonals
-21739,1,Steady mid-range
+21739,1,Higher-price steady sellers
 21741,3,Christmas & winter seasonals
-21742,1,Steady mid-range
+21742,1,Higher-price steady sellers
 21743,3,Christmas & winter seasonals
 21744,3,Christmas & winter seasonals
-21745,0,Bestsellers
-21746,0,Bestsellers
-21747,1,Steady mid-range
-21749,0,Bestsellers
-21750,1,Steady mid-range
-21754,0,Bestsellers
-21755,0,Bestsellers
-21756,1,Steady mid-range
-21757,2,Long tail
-21758,1,Steady mid-range
-21761,2,Long tail
-21763,2,Long tail
-21765,2,Long tail
+21745,0,Year-round bestsellers
+21746,0,Year-round bestsellers
+21747,1,Higher-price steady sellers
+21749,0,Year-round bestsellers
+21750,1,Higher-price steady sellers
+21754,0,Year-round bestsellers
+21755,0,Year-round bestsellers
+21756,1,Higher-price steady sellers
+21757,2,Slow-moving niche items
+21758,1,Higher-price steady sellers
+21761,2,Slow-moving niche items
+21763,2,Slow-moving niche items
+21765,2,Slow-moving niche items
 21768,3,Christmas & winter seasonals
 21769,3,Christmas & winter seasonals
-21770,0,Bestsellers
-21773,4,Cheap bulk lines
-21774,1,Steady mid-range
-21775,1,Steady mid-range
+21770,0,Year-round bestsellers
+21773,4,Budget bulk-order lines
+21774,1,Higher-price steady sellers
+21775,1,Higher-price steady sellers
 21777,3,Christmas & winter seasonals
-21781,1,Steady mid-range
-21784,1,Steady mid-range
+21781,1,Higher-price steady sellers
+21784,1,Higher-price steady sellers
 21785,3,Christmas & winter seasonals
-21786,0,Bestsellers
-21787,0,Bestsellers
-21788,0,Bestsellers
-21789,0,Bestsellers
-21790,0,Bestsellers
-21791,0,Bestsellers
-21792,1,Steady mid-range
-21793,1,Steady mid-range
-21794,1,Steady mid-range
-21795,4,Cheap bulk lines
-21796,4,Cheap bulk lines
+21786,0,Year-round bestsellers
+21787,0,Year-round bestsellers
+21788,0,Year-round bestsellers
+21789,0,Year-round bestsellers
+21790,0,Year-round bestsellers
+21791,0,Year-round bestsellers
+21792,1,Higher-price steady sellers
+21793,1,Higher-price steady sellers
+21794,1,Higher-price steady sellers
+21795,4,Budget bulk-order lines
+21796,4,Budget bulk-order lines
 21801,3,Christmas & winter seasonals
 21802,3,Christmas & winter seasonals
 21803,3,Christmas & winter seasonals
@@ -905,622 +905,622 @@ StockCode,segment_id,segment_name
 21825,3,Christmas & winter seasonals
 21826,3,Christmas & winter seasonals
 21827,3,Christmas & winter seasonals
-21828,1,Steady mid-range
-21829,0,Bestsellers
-21830,0,Bestsellers
-21832,0,Bestsellers
-21833,0,Bestsellers
+21828,1,Higher-price steady sellers
+21829,0,Year-round bestsellers
+21830,0,Year-round bestsellers
+21832,0,Year-round bestsellers
+21833,0,Year-round bestsellers
 21836,3,Christmas & winter seasonals
-21839,2,Long tail
+21839,2,Slow-moving niche items
 21841,3,Christmas & winter seasonals
-21843,0,Bestsellers
-21844,0,Bestsellers
-21845,4,Cheap bulk lines
+21843,0,Year-round bestsellers
+21844,0,Year-round bestsellers
+21845,4,Budget bulk-order lines
 21846,3,Christmas & winter seasonals
 21847,3,Christmas & winter seasonals
 21849,3,Christmas & winter seasonals
 21850,3,Christmas & winter seasonals
-21851,1,Steady mid-range
-21864,1,Steady mid-range
-21865,1,Steady mid-range
-21866,1,Steady mid-range
-21867,1,Steady mid-range
-21868,0,Bestsellers
+21851,1,Higher-price steady sellers
+21864,1,Higher-price steady sellers
+21865,1,Higher-price steady sellers
+21866,1,Higher-price steady sellers
+21867,1,Higher-price steady sellers
+21868,0,Year-round bestsellers
 21870,3,Christmas & winter seasonals
-21871,0,Bestsellers
-21872,0,Bestsellers
-21873,0,Bestsellers
-21874,0,Bestsellers
-21875,0,Bestsellers
-21876,0,Bestsellers
-21877,0,Bestsellers
-21878,0,Bestsellers
-21879,4,Cheap bulk lines
-21880,0,Bestsellers
-21881,4,Cheap bulk lines
-21882,4,Cheap bulk lines
-21883,0,Bestsellers
-21884,4,Cheap bulk lines
-21888,0,Bestsellers
-21889,0,Bestsellers
-21890,0,Bestsellers
-21891,0,Bestsellers
-21892,0,Bestsellers
-21894,1,Steady mid-range
-21895,2,Long tail
-21896,0,Bestsellers
-21897,4,Cheap bulk lines
-21898,4,Cheap bulk lines
-21899,0,Bestsellers
-21900,0,Bestsellers
-21901,0,Bestsellers
-21902,0,Bestsellers
-21903,1,Steady mid-range
-21904,2,Long tail
-21905,1,Steady mid-range
-21906,0,Bestsellers
-21907,0,Bestsellers
-21908,0,Bestsellers
-21910,1,Steady mid-range
+21871,0,Year-round bestsellers
+21872,0,Year-round bestsellers
+21873,0,Year-round bestsellers
+21874,0,Year-round bestsellers
+21875,0,Year-round bestsellers
+21876,0,Year-round bestsellers
+21877,0,Year-round bestsellers
+21878,0,Year-round bestsellers
+21879,4,Budget bulk-order lines
+21880,0,Year-round bestsellers
+21881,4,Budget bulk-order lines
+21882,4,Budget bulk-order lines
+21883,0,Year-round bestsellers
+21884,4,Budget bulk-order lines
+21888,0,Year-round bestsellers
+21889,0,Year-round bestsellers
+21890,0,Year-round bestsellers
+21891,0,Year-round bestsellers
+21892,0,Year-round bestsellers
+21894,1,Higher-price steady sellers
+21895,2,Slow-moving niche items
+21896,0,Year-round bestsellers
+21897,4,Budget bulk-order lines
+21898,4,Budget bulk-order lines
+21899,0,Year-round bestsellers
+21900,0,Year-round bestsellers
+21901,0,Year-round bestsellers
+21902,0,Year-round bestsellers
+21903,1,Higher-price steady sellers
+21904,2,Slow-moving niche items
+21905,1,Higher-price steady sellers
+21906,0,Year-round bestsellers
+21907,0,Year-round bestsellers
+21908,0,Year-round bestsellers
+21910,1,Higher-price steady sellers
 21911,3,Christmas & winter seasonals
-21912,0,Bestsellers
-21913,1,Steady mid-range
-21914,0,Bestsellers
-21915,0,Bestsellers
-21916,0,Bestsellers
-21917,0,Bestsellers
-21918,0,Bestsellers
-21922,1,Steady mid-range
-21925,1,Steady mid-range
-21926,1,Steady mid-range
-21927,1,Steady mid-range
-21928,0,Bestsellers
-21929,0,Bestsellers
-21930,0,Bestsellers
-21931,0,Bestsellers
-21932,0,Bestsellers
-21933,0,Bestsellers
-21934,0,Bestsellers
-21935,0,Bestsellers
-21936,0,Bestsellers
-21937,0,Bestsellers
-21942,1,Steady mid-range
-21943,1,Steady mid-range
-21944,1,Steady mid-range
-21945,1,Steady mid-range
-21946,1,Steady mid-range
-21947,0,Bestsellers
-21948,1,Steady mid-range
-21949,0,Bestsellers
-21955,0,Bestsellers
-21967,0,Bestsellers
-21972,1,Steady mid-range
-21973,0,Bestsellers
-21974,0,Bestsellers
-21975,0,Bestsellers
-21976,0,Bestsellers
-21977,0,Bestsellers
-21980,0,Bestsellers
-21981,0,Bestsellers
-21982,0,Bestsellers
-21983,0,Bestsellers
-21984,0,Bestsellers
-21985,0,Bestsellers
-21986,0,Bestsellers
-21987,0,Bestsellers
-21988,0,Bestsellers
-21989,0,Bestsellers
-21990,1,Steady mid-range
-21991,1,Steady mid-range
-21992,1,Steady mid-range
-21993,1,Steady mid-range
-22021,1,Steady mid-range
-22023,0,Bestsellers
-22024,0,Bestsellers
-22025,0,Bestsellers
-22026,0,Bestsellers
-22027,0,Bestsellers
-22028,0,Bestsellers
-22029,0,Bestsellers
-22030,0,Bestsellers
-22031,1,Steady mid-range
-22032,1,Steady mid-range
-22033,4,Cheap bulk lines
+21912,0,Year-round bestsellers
+21913,1,Higher-price steady sellers
+21914,0,Year-round bestsellers
+21915,0,Year-round bestsellers
+21916,0,Year-round bestsellers
+21917,0,Year-round bestsellers
+21918,0,Year-round bestsellers
+21922,1,Higher-price steady sellers
+21925,1,Higher-price steady sellers
+21926,1,Higher-price steady sellers
+21927,1,Higher-price steady sellers
+21928,0,Year-round bestsellers
+21929,0,Year-round bestsellers
+21930,0,Year-round bestsellers
+21931,0,Year-round bestsellers
+21932,0,Year-round bestsellers
+21933,0,Year-round bestsellers
+21934,0,Year-round bestsellers
+21935,0,Year-round bestsellers
+21936,0,Year-round bestsellers
+21937,0,Year-round bestsellers
+21942,1,Higher-price steady sellers
+21943,1,Higher-price steady sellers
+21944,1,Higher-price steady sellers
+21945,1,Higher-price steady sellers
+21946,1,Higher-price steady sellers
+21947,0,Year-round bestsellers
+21948,1,Higher-price steady sellers
+21949,0,Year-round bestsellers
+21955,0,Year-round bestsellers
+21967,0,Year-round bestsellers
+21972,1,Higher-price steady sellers
+21973,0,Year-round bestsellers
+21974,0,Year-round bestsellers
+21975,0,Year-round bestsellers
+21976,0,Year-round bestsellers
+21977,0,Year-round bestsellers
+21980,0,Year-round bestsellers
+21981,0,Year-round bestsellers
+21982,0,Year-round bestsellers
+21983,0,Year-round bestsellers
+21984,0,Year-round bestsellers
+21985,0,Year-round bestsellers
+21986,0,Year-round bestsellers
+21987,0,Year-round bestsellers
+21988,0,Year-round bestsellers
+21989,0,Year-round bestsellers
+21990,1,Higher-price steady sellers
+21991,1,Higher-price steady sellers
+21992,1,Higher-price steady sellers
+21993,1,Higher-price steady sellers
+22021,1,Higher-price steady sellers
+22023,0,Year-round bestsellers
+22024,0,Year-round bestsellers
+22025,0,Year-round bestsellers
+22026,0,Year-round bestsellers
+22027,0,Year-round bestsellers
+22028,0,Year-round bestsellers
+22029,0,Year-round bestsellers
+22030,0,Year-round bestsellers
+22031,1,Higher-price steady sellers
+22032,1,Higher-price steady sellers
+22033,4,Budget bulk-order lines
 22034,3,Christmas & winter seasonals
-22035,0,Bestsellers
-22036,2,Long tail
-22037,0,Bestsellers
-22038,4,Cheap bulk lines
-22039,4,Cheap bulk lines
+22035,0,Year-round bestsellers
+22036,2,Slow-moving niche items
+22037,0,Year-round bestsellers
+22038,4,Budget bulk-order lines
+22039,4,Budget bulk-order lines
 22040,3,Christmas & winter seasonals
-22041,0,Bestsellers
+22041,0,Year-round bestsellers
 22042,3,Christmas & winter seasonals
 22043,3,Christmas & winter seasonals
 22044,3,Christmas & winter seasonals
-22045,0,Bestsellers
-22046,0,Bestsellers
-22047,0,Bestsellers
-22048,0,Bestsellers
+22045,0,Year-round bestsellers
+22046,0,Year-round bestsellers
+22047,0,Year-round bestsellers
+22048,0,Year-round bestsellers
 22049,3,Christmas & winter seasonals
-22050,0,Bestsellers
-22051,0,Bestsellers
+22050,0,Year-round bestsellers
+22051,0,Year-round bestsellers
 22052,3,Christmas & winter seasonals
-22053,4,Cheap bulk lines
-22055,0,Bestsellers
-22057,1,Steady mid-range
+22053,4,Budget bulk-order lines
+22055,0,Year-round bestsellers
+22057,1,Higher-price steady sellers
 22058,3,Christmas & winter seasonals
-22059,0,Bestsellers
-22060,1,Steady mid-range
-22061,1,Steady mid-range
-22062,1,Steady mid-range
-22063,1,Steady mid-range
-22064,0,Bestsellers
+22059,0,Year-round bestsellers
+22060,1,Higher-price steady sellers
+22061,1,Higher-price steady sellers
+22062,1,Higher-price steady sellers
+22063,1,Higher-price steady sellers
+22064,0,Year-round bestsellers
 22065,3,Christmas & winter seasonals
-22066,0,Bestsellers
-22067,1,Steady mid-range
-22068,1,Steady mid-range
-22069,1,Steady mid-range
-22070,1,Steady mid-range
+22066,0,Year-round bestsellers
+22067,1,Higher-price steady sellers
+22068,1,Higher-price steady sellers
+22069,1,Higher-price steady sellers
+22070,1,Higher-price steady sellers
 22071,3,Christmas & winter seasonals
-22072,1,Steady mid-range
+22072,1,Higher-price steady sellers
 22073,3,Christmas & winter seasonals
 22074,3,Christmas & winter seasonals
 22075,3,Christmas & winter seasonals
-22076,0,Bestsellers
-22077,0,Bestsellers
+22076,0,Year-round bestsellers
+22077,0,Year-round bestsellers
 22078,3,Christmas & winter seasonals
-22079,0,Bestsellers
+22079,0,Year-round bestsellers
 22080,3,Christmas & winter seasonals
-22081,1,Steady mid-range
-22082,0,Bestsellers
-22083,0,Bestsellers
-22084,0,Bestsellers
-22085,1,Steady mid-range
+22081,1,Higher-price steady sellers
+22082,0,Year-round bestsellers
+22083,0,Year-round bestsellers
+22084,0,Year-round bestsellers
+22085,1,Higher-price steady sellers
 22086,3,Christmas & winter seasonals
-22087,0,Bestsellers
-22088,0,Bestsellers
-22089,0,Bestsellers
-22090,0,Bestsellers
-22091,4,Cheap bulk lines
-22092,4,Cheap bulk lines
-22093,4,Cheap bulk lines
-22094,0,Bestsellers
+22087,0,Year-round bestsellers
+22088,0,Year-round bestsellers
+22089,0,Year-round bestsellers
+22090,0,Year-round bestsellers
+22091,4,Budget bulk-order lines
+22092,4,Budget bulk-order lines
+22093,4,Budget bulk-order lines
+22094,0,Year-round bestsellers
 22095,3,Christmas & winter seasonals
-22096,4,Cheap bulk lines
-22097,4,Cheap bulk lines
-22098,0,Bestsellers
-22099,0,Bestsellers
-22100,1,Steady mid-range
-22101,1,Steady mid-range
-22102,1,Steady mid-range
-22103,4,Cheap bulk lines
+22096,4,Budget bulk-order lines
+22097,4,Budget bulk-order lines
+22098,0,Year-round bestsellers
+22099,0,Year-round bestsellers
+22100,1,Higher-price steady sellers
+22101,1,Higher-price steady sellers
+22102,1,Higher-price steady sellers
+22103,4,Budget bulk-order lines
 22104,3,Christmas & winter seasonals
-22105,1,Steady mid-range
-22106,2,Long tail
-22107,1,Steady mid-range
-22108,1,Steady mid-range
-22109,0,Bestsellers
+22105,1,Higher-price steady sellers
+22106,2,Slow-moving niche items
+22107,1,Higher-price steady sellers
+22108,1,Higher-price steady sellers
+22109,0,Year-round bestsellers
 22110,3,Christmas & winter seasonals
 22111,3,Christmas & winter seasonals
-22112,0,Bestsellers
-22113,0,Bestsellers
+22112,0,Year-round bestsellers
+22113,0,Year-round bestsellers
 22114,3,Christmas & winter seasonals
-22115,1,Steady mid-range
-22116,1,Steady mid-range
-22117,1,Steady mid-range
+22115,1,Higher-price steady sellers
+22116,1,Higher-price steady sellers
+22117,1,Higher-price steady sellers
 22118,3,Christmas & winter seasonals
-22119,1,Steady mid-range
-22120,1,Steady mid-range
+22119,1,Higher-price steady sellers
+22120,1,Higher-price steady sellers
 22121,3,Christmas & winter seasonals
-22123,1,Steady mid-range
-22124,2,Long tail
+22123,1,Higher-price steady sellers
+22124,2,Slow-moving niche items
 22127,3,Christmas & winter seasonals
-22128,0,Bestsellers
-22129,0,Bestsellers
+22128,0,Year-round bestsellers
+22129,0,Year-round bestsellers
 22130,3,Christmas & winter seasonals
-22131,0,Bestsellers
-22132,0,Bestsellers
-22133,0,Bestsellers
-22134,1,Steady mid-range
-22135,1,Steady mid-range
+22131,0,Year-round bestsellers
+22132,0,Year-round bestsellers
+22133,0,Year-round bestsellers
+22134,1,Higher-price steady sellers
+22135,1,Higher-price steady sellers
 22136,3,Christmas & winter seasonals
-22137,1,Steady mid-range
-22138,0,Bestsellers
-22139,0,Bestsellers
+22137,1,Higher-price steady sellers
+22138,0,Year-round bestsellers
+22139,0,Year-round bestsellers
 22141,3,Christmas & winter seasonals
 22142,3,Christmas & winter seasonals
-22143,4,Cheap bulk lines
+22143,4,Budget bulk-order lines
 22144,3,Christmas & winter seasonals
 22145,3,Christmas & winter seasonals
-22146,2,Long tail
-22147,0,Bestsellers
-22148,0,Bestsellers
-22149,0,Bestsellers
-22150,0,Bestsellers
-22151,0,Bestsellers
-22152,0,Bestsellers
+22146,2,Slow-moving niche items
+22147,0,Year-round bestsellers
+22148,0,Year-round bestsellers
+22149,0,Year-round bestsellers
+22150,0,Year-round bestsellers
+22151,0,Year-round bestsellers
+22152,0,Year-round bestsellers
 22153,3,Christmas & winter seasonals
 22154,3,Christmas & winter seasonals
 22155,3,Christmas & winter seasonals
-22156,0,Bestsellers
+22156,0,Year-round bestsellers
 22157,3,Christmas & winter seasonals
 22158,3,Christmas & winter seasonals
-22161,0,Bestsellers
+22161,0,Year-round bestsellers
 22162,3,Christmas & winter seasonals
-22163,1,Steady mid-range
+22163,1,Higher-price steady sellers
 22164,3,Christmas & winter seasonals
 22165,3,Christmas & winter seasonals
-22166,1,Steady mid-range
-22167,1,Steady mid-range
-22168,1,Steady mid-range
-22169,1,Steady mid-range
-22170,1,Steady mid-range
-22171,0,Bestsellers
-22173,0,Bestsellers
-22174,0,Bestsellers
-22175,1,Steady mid-range
-22176,1,Steady mid-range
-22177,2,Long tail
-22178,0,Bestsellers
-22179,0,Bestsellers
-22180,1,Steady mid-range
-22181,0,Bestsellers
-22182,1,Steady mid-range
-22183,1,Steady mid-range
+22166,1,Higher-price steady sellers
+22167,1,Higher-price steady sellers
+22168,1,Higher-price steady sellers
+22169,1,Higher-price steady sellers
+22170,1,Higher-price steady sellers
+22171,0,Year-round bestsellers
+22173,0,Year-round bestsellers
+22174,0,Year-round bestsellers
+22175,1,Higher-price steady sellers
+22176,1,Higher-price steady sellers
+22177,2,Slow-moving niche items
+22178,0,Year-round bestsellers
+22179,0,Year-round bestsellers
+22180,1,Higher-price steady sellers
+22181,0,Year-round bestsellers
+22182,1,Higher-price steady sellers
+22183,1,Higher-price steady sellers
 22184,3,Christmas & winter seasonals
-22185,1,Steady mid-range
+22185,1,Higher-price steady sellers
 22186,3,Christmas & winter seasonals
 22187,3,Christmas & winter seasonals
-22188,0,Bestsellers
-22189,0,Bestsellers
+22188,0,Year-round bestsellers
+22189,0,Year-round bestsellers
 22190,3,Christmas & winter seasonals
-22191,1,Steady mid-range
-22192,1,Steady mid-range
-22193,1,Steady mid-range
-22194,1,Steady mid-range
-22195,0,Bestsellers
-22196,0,Bestsellers
-22197,0,Bestsellers
+22191,1,Higher-price steady sellers
+22192,1,Higher-price steady sellers
+22193,1,Higher-price steady sellers
+22194,1,Higher-price steady sellers
+22195,0,Year-round bestsellers
+22196,0,Year-round bestsellers
+22197,0,Year-round bestsellers
 22198,3,Christmas & winter seasonals
-22199,1,Steady mid-range
-22200,1,Steady mid-range
-22201,1,Steady mid-range
+22199,1,Higher-price steady sellers
+22200,1,Higher-price steady sellers
+22201,1,Higher-price steady sellers
 22202,3,Christmas & winter seasonals
-22203,1,Steady mid-range
-22204,1,Steady mid-range
-22206,2,Long tail
-22207,0,Bestsellers
-22208,1,Steady mid-range
-22209,1,Steady mid-range
-22210,1,Steady mid-range
-22211,1,Steady mid-range
-22212,0,Bestsellers
-22214,1,Steady mid-range
-22215,1,Steady mid-range
-22216,4,Cheap bulk lines
-22217,1,Steady mid-range
+22203,1,Higher-price steady sellers
+22204,1,Higher-price steady sellers
+22206,2,Slow-moving niche items
+22207,0,Year-round bestsellers
+22208,1,Higher-price steady sellers
+22209,1,Higher-price steady sellers
+22210,1,Higher-price steady sellers
+22211,1,Higher-price steady sellers
+22212,0,Year-round bestsellers
+22214,1,Higher-price steady sellers
+22215,1,Higher-price steady sellers
+22216,4,Budget bulk-order lines
+22217,1,Higher-price steady sellers
 22218,3,Christmas & winter seasonals
-22219,0,Bestsellers
-22220,1,Steady mid-range
-22221,1,Steady mid-range
-22222,1,Steady mid-range
-22223,1,Steady mid-range
-22224,1,Steady mid-range
-22227,0,Bestsellers
-22228,1,Steady mid-range
-22229,1,Steady mid-range
-22230,4,Cheap bulk lines
-22231,0,Bestsellers
-22232,1,Steady mid-range
-22233,1,Steady mid-range
-22236,1,Steady mid-range
-22241,1,Steady mid-range
+22219,0,Year-round bestsellers
+22220,1,Higher-price steady sellers
+22221,1,Higher-price steady sellers
+22222,1,Higher-price steady sellers
+22223,1,Higher-price steady sellers
+22224,1,Higher-price steady sellers
+22227,0,Year-round bestsellers
+22228,1,Higher-price steady sellers
+22229,1,Higher-price steady sellers
+22230,4,Budget bulk-order lines
+22231,0,Year-round bestsellers
+22232,1,Higher-price steady sellers
+22233,1,Higher-price steady sellers
+22236,1,Higher-price steady sellers
+22241,1,Higher-price steady sellers
 22242,3,Christmas & winter seasonals
-22243,0,Bestsellers
-22244,0,Bestsellers
-22245,0,Bestsellers
-22246,1,Steady mid-range
-22247,1,Steady mid-range
-22248,1,Steady mid-range
-22249,1,Steady mid-range
-22250,1,Steady mid-range
-22251,1,Steady mid-range
-22252,1,Steady mid-range
-22254,1,Steady mid-range
-22255,1,Steady mid-range
-22256,1,Steady mid-range
-22257,4,Cheap bulk lines
-22258,4,Cheap bulk lines
-22259,4,Cheap bulk lines
-22260,1,Steady mid-range
-22261,1,Steady mid-range
-22262,1,Steady mid-range
-22263,4,Cheap bulk lines
-22264,4,Cheap bulk lines
-22265,4,Cheap bulk lines
-22266,4,Cheap bulk lines
-22267,4,Cheap bulk lines
-22268,4,Cheap bulk lines
-22269,1,Steady mid-range
-22270,1,Steady mid-range
-22271,0,Bestsellers
+22243,0,Year-round bestsellers
+22244,0,Year-round bestsellers
+22245,0,Year-round bestsellers
+22246,1,Higher-price steady sellers
+22247,1,Higher-price steady sellers
+22248,1,Higher-price steady sellers
+22249,1,Higher-price steady sellers
+22250,1,Higher-price steady sellers
+22251,1,Higher-price steady sellers
+22252,1,Higher-price steady sellers
+22254,1,Higher-price steady sellers
+22255,1,Higher-price steady sellers
+22256,1,Higher-price steady sellers
+22257,4,Budget bulk-order lines
+22258,4,Budget bulk-order lines
+22259,4,Budget bulk-order lines
+22260,1,Higher-price steady sellers
+22261,1,Higher-price steady sellers
+22262,1,Higher-price steady sellers
+22263,4,Budget bulk-order lines
+22264,4,Budget bulk-order lines
+22265,4,Budget bulk-order lines
+22266,4,Budget bulk-order lines
+22267,4,Budget bulk-order lines
+22268,4,Budget bulk-order lines
+22269,1,Higher-price steady sellers
+22270,1,Higher-price steady sellers
+22271,0,Year-round bestsellers
 22272,3,Christmas & winter seasonals
-22273,0,Bestsellers
-22274,0,Bestsellers
+22273,0,Year-round bestsellers
+22274,0,Year-round bestsellers
 22275,3,Christmas & winter seasonals
-22276,1,Steady mid-range
-22277,1,Steady mid-range
-22278,1,Steady mid-range
-22279,1,Steady mid-range
-22280,1,Steady mid-range
-22281,1,Steady mid-range
-22282,1,Steady mid-range
-22283,1,Steady mid-range
-22284,1,Steady mid-range
-22285,1,Steady mid-range
-22286,1,Steady mid-range
-22287,4,Cheap bulk lines
-22288,4,Cheap bulk lines
-22289,4,Cheap bulk lines
-22291,0,Bestsellers
-22292,4,Cheap bulk lines
-22293,4,Cheap bulk lines
-22294,0,Bestsellers
-22295,0,Bestsellers
-22296,0,Bestsellers
-22297,0,Bestsellers
+22276,1,Higher-price steady sellers
+22277,1,Higher-price steady sellers
+22278,1,Higher-price steady sellers
+22279,1,Higher-price steady sellers
+22280,1,Higher-price steady sellers
+22281,1,Higher-price steady sellers
+22282,1,Higher-price steady sellers
+22283,1,Higher-price steady sellers
+22284,1,Higher-price steady sellers
+22285,1,Higher-price steady sellers
+22286,1,Higher-price steady sellers
+22287,4,Budget bulk-order lines
+22288,4,Budget bulk-order lines
+22289,4,Budget bulk-order lines
+22291,0,Year-round bestsellers
+22292,4,Budget bulk-order lines
+22293,4,Budget bulk-order lines
+22294,0,Year-round bestsellers
+22295,0,Year-round bestsellers
+22296,0,Year-round bestsellers
+22297,0,Year-round bestsellers
 22299,3,Christmas & winter seasonals
-22300,0,Bestsellers
-22301,0,Bestsellers
-22302,0,Bestsellers
-22303,0,Bestsellers
-22304,1,Steady mid-range
-22305,0,Bestsellers
+22300,0,Year-round bestsellers
+22301,0,Year-round bestsellers
+22302,0,Year-round bestsellers
+22303,0,Year-round bestsellers
+22304,1,Higher-price steady sellers
+22305,0,Year-round bestsellers
 22306,3,Christmas & winter seasonals
 22307,3,Christmas & winter seasonals
-22308,1,Steady mid-range
+22308,1,Higher-price steady sellers
 22309,3,Christmas & winter seasonals
 22310,3,Christmas & winter seasonals
 22311,3,Christmas & winter seasonals
 22312,3,Christmas & winter seasonals
 22313,3,Christmas & winter seasonals
 22314,3,Christmas & winter seasonals
-22315,0,Bestsellers
-22316,0,Bestsellers
-22317,1,Steady mid-range
-22318,1,Steady mid-range
-22319,0,Bestsellers
-22320,1,Steady mid-range
-22321,0,Bestsellers
-22322,1,Steady mid-range
-22323,1,Steady mid-range
-22324,1,Steady mid-range
-22325,1,Steady mid-range
-22326,0,Bestsellers
-22327,0,Bestsellers
-22328,0,Bestsellers
-22329,0,Bestsellers
-22331,0,Bestsellers
-22332,0,Bestsellers
-22333,0,Bestsellers
-22334,1,Steady mid-range
-22335,0,Bestsellers
+22315,0,Year-round bestsellers
+22316,0,Year-round bestsellers
+22317,1,Higher-price steady sellers
+22318,1,Higher-price steady sellers
+22319,0,Year-round bestsellers
+22320,1,Higher-price steady sellers
+22321,0,Year-round bestsellers
+22322,1,Higher-price steady sellers
+22323,1,Higher-price steady sellers
+22324,1,Higher-price steady sellers
+22325,1,Higher-price steady sellers
+22326,0,Year-round bestsellers
+22327,0,Year-round bestsellers
+22328,0,Year-round bestsellers
+22329,0,Year-round bestsellers
+22331,0,Year-round bestsellers
+22332,0,Year-round bestsellers
+22333,0,Year-round bestsellers
+22334,1,Higher-price steady sellers
+22335,0,Year-round bestsellers
 22336,3,Christmas & winter seasonals
 22337,3,Christmas & winter seasonals
 22338,3,Christmas & winter seasonals
 22339,3,Christmas & winter seasonals
 22340,3,Christmas & winter seasonals
 22341,3,Christmas & winter seasonals
-22342,1,Steady mid-range
-22343,0,Bestsellers
-22344,0,Bestsellers
+22342,1,Higher-price steady sellers
+22343,0,Year-round bestsellers
+22344,0,Year-round bestsellers
 22345,3,Christmas & winter seasonals
-22346,4,Cheap bulk lines
-22347,4,Cheap bulk lines
-22348,0,Bestsellers
-22349,0,Bestsellers
-22350,0,Bestsellers
-22351,2,Long tail
-22352,0,Bestsellers
-22353,1,Steady mid-range
-22354,0,Bestsellers
-22355,0,Bestsellers
-22356,0,Bestsellers
-22357,0,Bestsellers
-22358,0,Bestsellers
-22359,4,Cheap bulk lines
-22360,0,Bestsellers
-22361,0,Bestsellers
-22362,1,Steady mid-range
-22363,0,Bestsellers
-22364,0,Bestsellers
-22365,0,Bestsellers
-22366,0,Bestsellers
-22367,0,Bestsellers
-22371,1,Steady mid-range
-22372,1,Steady mid-range
-22374,1,Steady mid-range
-22375,1,Steady mid-range
-22376,1,Steady mid-range
-22377,0,Bestsellers
-22378,0,Bestsellers
-22379,0,Bestsellers
-22380,0,Bestsellers
-22381,0,Bestsellers
-22382,0,Bestsellers
-22383,0,Bestsellers
-22384,0,Bestsellers
-22385,0,Bestsellers
-22386,0,Bestsellers
+22346,4,Budget bulk-order lines
+22347,4,Budget bulk-order lines
+22348,0,Year-round bestsellers
+22349,0,Year-round bestsellers
+22350,0,Year-round bestsellers
+22351,2,Slow-moving niche items
+22352,0,Year-round bestsellers
+22353,1,Higher-price steady sellers
+22354,0,Year-round bestsellers
+22355,0,Year-round bestsellers
+22356,0,Year-round bestsellers
+22357,0,Year-round bestsellers
+22358,0,Year-round bestsellers
+22359,4,Budget bulk-order lines
+22360,0,Year-round bestsellers
+22361,0,Year-round bestsellers
+22362,1,Higher-price steady sellers
+22363,0,Year-round bestsellers
+22364,0,Year-round bestsellers
+22365,0,Year-round bestsellers
+22366,0,Year-round bestsellers
+22367,0,Year-round bestsellers
+22371,1,Higher-price steady sellers
+22372,1,Higher-price steady sellers
+22374,1,Higher-price steady sellers
+22375,1,Higher-price steady sellers
+22376,1,Higher-price steady sellers
+22377,0,Year-round bestsellers
+22378,0,Year-round bestsellers
+22379,0,Year-round bestsellers
+22380,0,Year-round bestsellers
+22381,0,Year-round bestsellers
+22382,0,Year-round bestsellers
+22383,0,Year-round bestsellers
+22384,0,Year-round bestsellers
+22385,0,Year-round bestsellers
+22386,0,Year-round bestsellers
 22389,3,Christmas & winter seasonals
 22390,3,Christmas & winter seasonals
-22391,1,Steady mid-range
-22393,1,Steady mid-range
+22391,1,Higher-price steady sellers
+22393,1,Higher-price steady sellers
 22394,3,Christmas & winter seasonals
-22395,1,Steady mid-range
-22396,0,Bestsellers
-22398,0,Bestsellers
-22399,0,Bestsellers
-22400,0,Bestsellers
-22402,0,Bestsellers
-22403,4,Cheap bulk lines
-22405,1,Steady mid-range
+22395,1,Higher-price steady sellers
+22396,0,Year-round bestsellers
+22398,0,Year-round bestsellers
+22399,0,Year-round bestsellers
+22400,0,Year-round bestsellers
+22402,0,Year-round bestsellers
+22403,4,Budget bulk-order lines
+22405,1,Higher-price steady sellers
 22406,3,Christmas & winter seasonals
-22407,1,Steady mid-range
+22407,1,Higher-price steady sellers
 22408,3,Christmas & winter seasonals
-22409,4,Cheap bulk lines
+22409,4,Budget bulk-order lines
 22410,3,Christmas & winter seasonals
-22411,0,Bestsellers
-22412,1,Steady mid-range
-22413,0,Bestsellers
+22411,0,Year-round bestsellers
+22412,1,Higher-price steady sellers
+22413,0,Year-round bestsellers
 22414,3,Christmas & winter seasonals
-22415,2,Long tail
-22416,0,Bestsellers
-22417,0,Bestsellers
-22418,0,Bestsellers
-22419,0,Bestsellers
-22420,0,Bestsellers
-22421,0,Bestsellers
+22415,2,Slow-moving niche items
+22416,0,Year-round bestsellers
+22417,0,Year-round bestsellers
+22418,0,Year-round bestsellers
+22419,0,Year-round bestsellers
+22420,0,Year-round bestsellers
+22421,0,Year-round bestsellers
 22422,3,Christmas & winter seasonals
-22423,0,Bestsellers
-22424,1,Steady mid-range
-22425,1,Steady mid-range
-22426,1,Steady mid-range
-22427,0,Bestsellers
-22428,1,Steady mid-range
-22429,1,Steady mid-range
-22430,1,Steady mid-range
-22431,0,Bestsellers
-22432,0,Bestsellers
-22433,0,Bestsellers
-22434,0,Bestsellers
-22435,0,Bestsellers
-22436,0,Bestsellers
-22437,0,Bestsellers
-22438,1,Steady mid-range
-22439,0,Bestsellers
-22440,0,Bestsellers
-22441,1,Steady mid-range
-22442,1,Steady mid-range
-22443,1,Steady mid-range
+22423,0,Year-round bestsellers
+22424,1,Higher-price steady sellers
+22425,1,Higher-price steady sellers
+22426,1,Higher-price steady sellers
+22427,0,Year-round bestsellers
+22428,1,Higher-price steady sellers
+22429,1,Higher-price steady sellers
+22430,1,Higher-price steady sellers
+22431,0,Year-round bestsellers
+22432,0,Year-round bestsellers
+22433,0,Year-round bestsellers
+22434,0,Year-round bestsellers
+22435,0,Year-round bestsellers
+22436,0,Year-round bestsellers
+22437,0,Year-round bestsellers
+22438,1,Higher-price steady sellers
+22439,0,Year-round bestsellers
+22440,0,Year-round bestsellers
+22441,1,Higher-price steady sellers
+22442,1,Higher-price steady sellers
+22443,1,Higher-price steady sellers
 22444,3,Christmas & winter seasonals
-22445,1,Steady mid-range
-22446,1,Steady mid-range
-22447,1,Steady mid-range
-22448,1,Steady mid-range
-22449,1,Steady mid-range
-22450,1,Steady mid-range
+22445,1,Higher-price steady sellers
+22446,1,Higher-price steady sellers
+22447,1,Higher-price steady sellers
+22448,1,Higher-price steady sellers
+22449,1,Higher-price steady sellers
+22450,1,Higher-price steady sellers
 22451,3,Christmas & winter seasonals
-22452,0,Bestsellers
+22452,0,Year-round bestsellers
 22453,3,Christmas & winter seasonals
 22454,3,Christmas & winter seasonals
-22456,0,Bestsellers
-22457,0,Bestsellers
-22458,4,Cheap bulk lines
+22456,0,Year-round bestsellers
+22457,0,Year-round bestsellers
+22458,4,Budget bulk-order lines
 22459,3,Christmas & winter seasonals
-22460,0,Bestsellers
-22461,1,Steady mid-range
-22464,0,Bestsellers
-22465,0,Bestsellers
-22466,0,Bestsellers
-22467,0,Bestsellers
-22468,0,Bestsellers
-22469,0,Bestsellers
-22470,0,Bestsellers
-22471,1,Steady mid-range
-22472,1,Steady mid-range
-22473,1,Steady mid-range
-22474,1,Steady mid-range
-22475,1,Steady mid-range
-22476,1,Steady mid-range
-22477,4,Cheap bulk lines
-22478,0,Bestsellers
-22479,4,Cheap bulk lines
-22480,0,Bestsellers
-22481,1,Steady mid-range
-22482,0,Bestsellers
-22483,0,Bestsellers
-22485,1,Steady mid-range
-22486,2,Long tail
-22487,1,Steady mid-range
-22488,0,Bestsellers
-22489,0,Bestsellers
-22491,0,Bestsellers
-22492,0,Bestsellers
-22493,0,Bestsellers
-22494,0,Bestsellers
-22495,1,Steady mid-range
-22496,1,Steady mid-range
-22497,1,Steady mid-range
-22498,1,Steady mid-range
-22499,0,Bestsellers
-22500,1,Steady mid-range
-22501,0,Bestsellers
-22502,0,Bestsellers
-22503,1,Steady mid-range
-22504,1,Steady mid-range
-22505,0,Bestsellers
-22507,0,Bestsellers
-22508,1,Steady mid-range
-22509,1,Steady mid-range
-22510,1,Steady mid-range
-22511,1,Steady mid-range
+22460,0,Year-round bestsellers
+22461,1,Higher-price steady sellers
+22464,0,Year-round bestsellers
+22465,0,Year-round bestsellers
+22466,0,Year-round bestsellers
+22467,0,Year-round bestsellers
+22468,0,Year-round bestsellers
+22469,0,Year-round bestsellers
+22470,0,Year-round bestsellers
+22471,1,Higher-price steady sellers
+22472,1,Higher-price steady sellers
+22473,1,Higher-price steady sellers
+22474,1,Higher-price steady sellers
+22475,1,Higher-price steady sellers
+22476,1,Higher-price steady sellers
+22477,4,Budget bulk-order lines
+22478,0,Year-round bestsellers
+22479,4,Budget bulk-order lines
+22480,0,Year-round bestsellers
+22481,1,Higher-price steady sellers
+22482,0,Year-round bestsellers
+22483,0,Year-round bestsellers
+22485,1,Higher-price steady sellers
+22486,2,Slow-moving niche items
+22487,1,Higher-price steady sellers
+22488,0,Year-round bestsellers
+22489,0,Year-round bestsellers
+22491,0,Year-round bestsellers
+22492,0,Year-round bestsellers
+22493,0,Year-round bestsellers
+22494,0,Year-round bestsellers
+22495,1,Higher-price steady sellers
+22496,1,Higher-price steady sellers
+22497,1,Higher-price steady sellers
+22498,1,Higher-price steady sellers
+22499,0,Year-round bestsellers
+22500,1,Higher-price steady sellers
+22501,0,Year-round bestsellers
+22502,0,Year-round bestsellers
+22503,1,Higher-price steady sellers
+22504,1,Higher-price steady sellers
+22505,0,Year-round bestsellers
+22507,0,Year-round bestsellers
+22508,1,Higher-price steady sellers
+22509,1,Higher-price steady sellers
+22510,1,Higher-price steady sellers
+22511,1,Higher-price steady sellers
 22512,3,Christmas & winter seasonals
 22513,3,Christmas & winter seasonals
-22514,1,Steady mid-range
-22515,1,Steady mid-range
-22516,1,Steady mid-range
-22517,1,Steady mid-range
-22518,1,Steady mid-range
-22519,1,Steady mid-range
-22520,1,Steady mid-range
-22521,1,Steady mid-range
-22522,1,Steady mid-range
-22523,1,Steady mid-range
-22524,1,Steady mid-range
+22514,1,Higher-price steady sellers
+22515,1,Higher-price steady sellers
+22516,1,Higher-price steady sellers
+22517,1,Higher-price steady sellers
+22518,1,Higher-price steady sellers
+22519,1,Higher-price steady sellers
+22520,1,Higher-price steady sellers
+22521,1,Higher-price steady sellers
+22522,1,Higher-price steady sellers
+22523,1,Higher-price steady sellers
+22524,1,Higher-price steady sellers
 22525,3,Christmas & winter seasonals
-22526,1,Steady mid-range
-22528,4,Cheap bulk lines
-22529,4,Cheap bulk lines
-22530,0,Bestsellers
-22531,0,Bestsellers
-22532,0,Bestsellers
-22533,0,Bestsellers
-22534,0,Bestsellers
-22535,0,Bestsellers
-22536,0,Bestsellers
-22537,0,Bestsellers
-22538,4,Cheap bulk lines
-22539,0,Bestsellers
-22540,0,Bestsellers
-22541,4,Cheap bulk lines
-22543,4,Cheap bulk lines
-22544,0,Bestsellers
-22545,0,Bestsellers
-22546,0,Bestsellers
-22547,0,Bestsellers
-22548,0,Bestsellers
-22549,0,Bestsellers
-22550,0,Bestsellers
-22551,0,Bestsellers
-22553,0,Bestsellers
-22554,0,Bestsellers
-22555,0,Bestsellers
-22556,0,Bestsellers
-22557,0,Bestsellers
-22558,0,Bestsellers
-22559,1,Steady mid-range
-22560,0,Bestsellers
-22561,0,Bestsellers
-22562,0,Bestsellers
-22563,0,Bestsellers
-22564,0,Bestsellers
-22565,0,Bestsellers
+22526,1,Higher-price steady sellers
+22528,4,Budget bulk-order lines
+22529,4,Budget bulk-order lines
+22530,0,Year-round bestsellers
+22531,0,Year-round bestsellers
+22532,0,Year-round bestsellers
+22533,0,Year-round bestsellers
+22534,0,Year-round bestsellers
+22535,0,Year-round bestsellers
+22536,0,Year-round bestsellers
+22537,0,Year-round bestsellers
+22538,4,Budget bulk-order lines
+22539,0,Year-round bestsellers
+22540,0,Year-round bestsellers
+22541,4,Budget bulk-order lines
+22543,4,Budget bulk-order lines
+22544,0,Year-round bestsellers
+22545,0,Year-round bestsellers
+22546,0,Year-round bestsellers
+22547,0,Year-round bestsellers
+22548,0,Year-round bestsellers
+22549,0,Year-round bestsellers
+22550,0,Year-round bestsellers
+22551,0,Year-round bestsellers
+22553,0,Year-round bestsellers
+22554,0,Year-round bestsellers
+22555,0,Year-round bestsellers
+22556,0,Year-round bestsellers
+22557,0,Year-round bestsellers
+22558,0,Year-round bestsellers
+22559,1,Higher-price steady sellers
+22560,0,Year-round bestsellers
+22561,0,Year-round bestsellers
+22562,0,Year-round bestsellers
+22563,0,Year-round bestsellers
+22564,0,Year-round bestsellers
+22565,0,Year-round bestsellers
 22566,3,Christmas & winter seasonals
-22567,0,Bestsellers
-22568,0,Bestsellers
-22569,0,Bestsellers
-22570,0,Bestsellers
+22567,0,Year-round bestsellers
+22568,0,Year-round bestsellers
+22569,0,Year-round bestsellers
+22570,0,Year-round bestsellers
 22571,3,Christmas & winter seasonals
 22572,3,Christmas & winter seasonals
 22573,3,Christmas & winter seasonals
@@ -1532,10 +1532,10 @@ StockCode,segment_id,segment_name
 22579,3,Christmas & winter seasonals
 22580,3,Christmas & winter seasonals
 22581,3,Christmas & winter seasonals
-22582,0,Bestsellers
-22583,0,Bestsellers
-22584,0,Bestsellers
-22585,0,Bestsellers
+22582,0,Year-round bestsellers
+22583,0,Year-round bestsellers
+22584,0,Year-round bestsellers
+22585,0,Year-round bestsellers
 22586,3,Christmas & winter seasonals
 22587,3,Christmas & winter seasonals
 22588,3,Christmas & winter seasonals
@@ -1544,133 +1544,133 @@ StockCode,segment_id,segment_name
 22592,3,Christmas & winter seasonals
 22593,3,Christmas & winter seasonals
 22594,3,Christmas & winter seasonals
-22595,0,Bestsellers
+22595,0,Year-round bestsellers
 22596,3,Christmas & winter seasonals
 22597,3,Christmas & winter seasonals
 22598,3,Christmas & winter seasonals
 22599,3,Christmas & winter seasonals
 22600,3,Christmas & winter seasonals
 22601,3,Christmas & winter seasonals
-22602,0,Bestsellers
+22602,0,Year-round bestsellers
 22603,3,Christmas & winter seasonals
-22604,0,Bestsellers
-22605,1,Steady mid-range
-22606,1,Steady mid-range
-22607,1,Steady mid-range
-22608,4,Cheap bulk lines
-22609,4,Cheap bulk lines
-22610,0,Bestsellers
-22611,1,Steady mid-range
-22612,4,Cheap bulk lines
-22613,0,Bestsellers
-22614,0,Bestsellers
-22615,0,Bestsellers
-22616,0,Bestsellers
-22617,0,Bestsellers
+22604,0,Year-round bestsellers
+22605,1,Higher-price steady sellers
+22606,1,Higher-price steady sellers
+22607,1,Higher-price steady sellers
+22608,4,Budget bulk-order lines
+22609,4,Budget bulk-order lines
+22610,0,Year-round bestsellers
+22611,1,Higher-price steady sellers
+22612,4,Budget bulk-order lines
+22613,0,Year-round bestsellers
+22614,0,Year-round bestsellers
+22615,0,Year-round bestsellers
+22616,0,Year-round bestsellers
+22617,0,Year-round bestsellers
 22618,3,Christmas & winter seasonals
-22619,0,Bestsellers
-22620,0,Bestsellers
-22621,0,Bestsellers
-22622,0,Bestsellers
-22623,0,Bestsellers
-22624,0,Bestsellers
-22625,0,Bestsellers
-22626,1,Steady mid-range
-22627,1,Steady mid-range
-22628,0,Bestsellers
-22629,0,Bestsellers
-22630,0,Bestsellers
-22631,0,Bestsellers
+22619,0,Year-round bestsellers
+22620,0,Year-round bestsellers
+22621,0,Year-round bestsellers
+22622,0,Year-round bestsellers
+22623,0,Year-round bestsellers
+22624,0,Year-round bestsellers
+22625,0,Year-round bestsellers
+22626,1,Higher-price steady sellers
+22627,1,Higher-price steady sellers
+22628,0,Year-round bestsellers
+22629,0,Year-round bestsellers
+22630,0,Year-round bestsellers
+22631,0,Year-round bestsellers
 22632,3,Christmas & winter seasonals
-22634,0,Bestsellers
-22635,0,Bestsellers
-22636,0,Bestsellers
-22637,0,Bestsellers
+22634,0,Year-round bestsellers
+22635,0,Year-round bestsellers
+22636,0,Year-round bestsellers
+22637,0,Year-round bestsellers
 22638,3,Christmas & winter seasonals
-22639,1,Steady mid-range
-22640,1,Steady mid-range
+22639,1,Higher-price steady sellers
+22640,1,Higher-price steady sellers
 22641,3,Christmas & winter seasonals
 22642,3,Christmas & winter seasonals
-22643,1,Steady mid-range
-22644,0,Bestsellers
-22645,0,Bestsellers
-22646,0,Bestsellers
-22647,4,Cheap bulk lines
-22649,0,Bestsellers
-22650,0,Bestsellers
-22651,0,Bestsellers
-22652,0,Bestsellers
-22653,0,Bestsellers
-22654,0,Bestsellers
-22655,1,Steady mid-range
-22656,1,Steady mid-range
-22659,0,Bestsellers
-22660,1,Steady mid-range
-22661,0,Bestsellers
-22662,0,Bestsellers
-22663,0,Bestsellers
-22664,0,Bestsellers
-22665,0,Bestsellers
-22666,0,Bestsellers
-22667,0,Bestsellers
-22668,0,Bestsellers
-22669,0,Bestsellers
-22670,0,Bestsellers
-22671,0,Bestsellers
-22672,0,Bestsellers
-22673,1,Steady mid-range
-22674,0,Bestsellers
-22675,0,Bestsellers
-22676,0,Bestsellers
-22677,1,Steady mid-range
-22678,1,Steady mid-range
-22679,1,Steady mid-range
-22680,1,Steady mid-range
-22681,1,Steady mid-range
-22682,1,Steady mid-range
-22683,1,Steady mid-range
-22684,1,Steady mid-range
-22685,1,Steady mid-range
-22686,1,Steady mid-range
+22643,1,Higher-price steady sellers
+22644,0,Year-round bestsellers
+22645,0,Year-round bestsellers
+22646,0,Year-round bestsellers
+22647,4,Budget bulk-order lines
+22649,0,Year-round bestsellers
+22650,0,Year-round bestsellers
+22651,0,Year-round bestsellers
+22652,0,Year-round bestsellers
+22653,0,Year-round bestsellers
+22654,0,Year-round bestsellers
+22655,1,Higher-price steady sellers
+22656,1,Higher-price steady sellers
+22659,0,Year-round bestsellers
+22660,1,Higher-price steady sellers
+22661,0,Year-round bestsellers
+22662,0,Year-round bestsellers
+22663,0,Year-round bestsellers
+22664,0,Year-round bestsellers
+22665,0,Year-round bestsellers
+22666,0,Year-round bestsellers
+22667,0,Year-round bestsellers
+22668,0,Year-round bestsellers
+22669,0,Year-round bestsellers
+22670,0,Year-round bestsellers
+22671,0,Year-round bestsellers
+22672,0,Year-round bestsellers
+22673,1,Higher-price steady sellers
+22674,0,Year-round bestsellers
+22675,0,Year-round bestsellers
+22676,0,Year-round bestsellers
+22677,1,Higher-price steady sellers
+22678,1,Higher-price steady sellers
+22679,1,Higher-price steady sellers
+22680,1,Higher-price steady sellers
+22681,1,Higher-price steady sellers
+22682,1,Higher-price steady sellers
+22683,1,Higher-price steady sellers
+22684,1,Higher-price steady sellers
+22685,1,Higher-price steady sellers
+22686,1,Higher-price steady sellers
 22687,3,Christmas & winter seasonals
 22688,3,Christmas & winter seasonals
 22689,3,Christmas & winter seasonals
-22690,0,Bestsellers
-22691,1,Steady mid-range
-22692,1,Steady mid-range
-22693,0,Bestsellers
+22690,0,Year-round bestsellers
+22691,1,Higher-price steady sellers
+22692,1,Higher-price steady sellers
+22693,0,Year-round bestsellers
 22694,3,Christmas & winter seasonals
 22695,3,Christmas & winter seasonals
 22696,3,Christmas & winter seasonals
-22697,0,Bestsellers
-22698,0,Bestsellers
-22699,0,Bestsellers
-22700,0,Bestsellers
-22701,1,Steady mid-range
-22702,4,Cheap bulk lines
-22703,1,Steady mid-range
-22704,0,Bestsellers
-22705,0,Bestsellers
-22706,0,Bestsellers
-22707,0,Bestsellers
-22708,0,Bestsellers
-22709,0,Bestsellers
-22710,0,Bestsellers
-22711,0,Bestsellers
-22712,0,Bestsellers
-22713,0,Bestsellers
-22714,0,Bestsellers
-22715,0,Bestsellers
-22716,0,Bestsellers
-22717,0,Bestsellers
-22718,0,Bestsellers
+22697,0,Year-round bestsellers
+22698,0,Year-round bestsellers
+22699,0,Year-round bestsellers
+22700,0,Year-round bestsellers
+22701,1,Higher-price steady sellers
+22702,4,Budget bulk-order lines
+22703,1,Higher-price steady sellers
+22704,0,Year-round bestsellers
+22705,0,Year-round bestsellers
+22706,0,Year-round bestsellers
+22707,0,Year-round bestsellers
+22708,0,Year-round bestsellers
+22709,0,Year-round bestsellers
+22710,0,Year-round bestsellers
+22711,0,Year-round bestsellers
+22712,0,Year-round bestsellers
+22713,0,Year-round bestsellers
+22714,0,Year-round bestsellers
+22715,0,Year-round bestsellers
+22716,0,Year-round bestsellers
+22717,0,Year-round bestsellers
+22718,0,Year-round bestsellers
 22719,3,Christmas & winter seasonals
-22725,0,Bestsellers
-22726,0,Bestsellers
-22727,0,Bestsellers
-22728,0,Bestsellers
-22729,0,Bestsellers
-22730,0,Bestsellers
+22725,0,Year-round bestsellers
+22726,0,Year-round bestsellers
+22727,0,Year-round bestsellers
+22728,0,Year-round bestsellers
+22729,0,Year-round bestsellers
+22730,0,Year-round bestsellers
 22731,3,Christmas & winter seasonals
 22732,3,Christmas & winter seasonals
 22733,3,Christmas & winter seasonals
@@ -1680,1392 +1680,1392 @@ StockCode,segment_id,segment_name
 22737,3,Christmas & winter seasonals
 22738,3,Christmas & winter seasonals
 22739,3,Christmas & winter seasonals
-22740,0,Bestsellers
-22741,0,Bestsellers
-22742,1,Steady mid-range
-22743,1,Steady mid-range
-22744,0,Bestsellers
-22745,0,Bestsellers
-22746,0,Bestsellers
-22747,0,Bestsellers
-22748,0,Bestsellers
-22749,0,Bestsellers
-22750,0,Bestsellers
-22751,0,Bestsellers
-22752,0,Bestsellers
-22753,0,Bestsellers
-22754,0,Bestsellers
-22755,0,Bestsellers
-22756,1,Steady mid-range
-22757,0,Bestsellers
-22758,0,Bestsellers
-22759,0,Bestsellers
-22804,0,Bestsellers
-22806,1,Steady mid-range
-22807,1,Steady mid-range
-22808,1,Steady mid-range
+22740,0,Year-round bestsellers
+22741,0,Year-round bestsellers
+22742,1,Higher-price steady sellers
+22743,1,Higher-price steady sellers
+22744,0,Year-round bestsellers
+22745,0,Year-round bestsellers
+22746,0,Year-round bestsellers
+22747,0,Year-round bestsellers
+22748,0,Year-round bestsellers
+22749,0,Year-round bestsellers
+22750,0,Year-round bestsellers
+22751,0,Year-round bestsellers
+22752,0,Year-round bestsellers
+22753,0,Year-round bestsellers
+22754,0,Year-round bestsellers
+22755,0,Year-round bestsellers
+22756,1,Higher-price steady sellers
+22757,0,Year-round bestsellers
+22758,0,Year-round bestsellers
+22759,0,Year-round bestsellers
+22804,0,Year-round bestsellers
+22806,1,Higher-price steady sellers
+22807,1,Higher-price steady sellers
+22808,1,Higher-price steady sellers
 22809,3,Christmas & winter seasonals
 22810,3,Christmas & winter seasonals
-22811,1,Steady mid-range
+22811,1,Higher-price steady sellers
 22812,3,Christmas & winter seasonals
-22813,0,Bestsellers
-22814,0,Bestsellers
-22815,0,Bestsellers
+22813,0,Year-round bestsellers
+22814,0,Year-round bestsellers
+22815,0,Year-round bestsellers
 22816,3,Christmas & winter seasonals
-22817,0,Bestsellers
+22817,0,Year-round bestsellers
 22818,3,Christmas & winter seasonals
-22819,0,Bestsellers
-22820,0,Bestsellers
-22821,1,Steady mid-range
+22819,0,Year-round bestsellers
+22820,0,Year-round bestsellers
+22821,1,Higher-price steady sellers
 22834,3,Christmas & winter seasonals
-22835,0,Bestsellers
-22851,0,Bestsellers
-22854,1,Steady mid-range
-22855,0,Bestsellers
+22835,0,Year-round bestsellers
+22851,0,Year-round bestsellers
+22854,1,Higher-price steady sellers
+22855,0,Year-round bestsellers
 22862,3,Christmas & winter seasonals
-22863,0,Bestsellers
+22863,0,Year-round bestsellers
 22865,3,Christmas & winter seasonals
 22866,3,Christmas & winter seasonals
 22867,3,Christmas & winter seasonals
-22894,1,Steady mid-range
-22895,0,Bestsellers
-22896,0,Bestsellers
-22897,0,Bestsellers
-22898,0,Bestsellers
-22899,0,Bestsellers
-22900,0,Bestsellers
-22902,0,Bestsellers
+22894,1,Higher-price steady sellers
+22895,0,Year-round bestsellers
+22896,0,Year-round bestsellers
+22897,0,Year-round bestsellers
+22898,0,Year-round bestsellers
+22899,0,Year-round bestsellers
+22900,0,Year-round bestsellers
+22902,0,Year-round bestsellers
 22903,3,Christmas & winter seasonals
-22904,0,Bestsellers
-22905,1,Steady mid-range
-22906,0,Bestsellers
-22907,0,Bestsellers
-22908,0,Bestsellers
-22909,0,Bestsellers
-22910,0,Bestsellers
-22911,1,Steady mid-range
-22938,0,Bestsellers
-22939,1,Steady mid-range
+22904,0,Year-round bestsellers
+22905,1,Higher-price steady sellers
+22906,0,Year-round bestsellers
+22907,0,Year-round bestsellers
+22908,0,Year-round bestsellers
+22909,0,Year-round bestsellers
+22910,0,Year-round bestsellers
+22911,1,Higher-price steady sellers
+22938,0,Year-round bestsellers
+22939,1,Higher-price steady sellers
 22940,3,Christmas & winter seasonals
 22944,3,Christmas & winter seasonals
 22945,3,Christmas & winter seasonals
 22946,3,Christmas & winter seasonals
 22947,3,Christmas & winter seasonals
-22948,0,Bestsellers
-22949,0,Bestsellers
-22950,0,Bestsellers
-22951,0,Bestsellers
-22952,0,Bestsellers
+22948,0,Year-round bestsellers
+22949,0,Year-round bestsellers
+22950,0,Year-round bestsellers
+22951,0,Year-round bestsellers
+22952,0,Year-round bestsellers
 22959,3,Christmas & winter seasonals
-22961,0,Bestsellers
-22963,0,Bestsellers
-22983,0,Bestsellers
-22984,0,Bestsellers
-22985,0,Bestsellers
-22986,0,Bestsellers
-22987,4,Cheap bulk lines
+22961,0,Year-round bestsellers
+22963,0,Year-round bestsellers
+22983,0,Year-round bestsellers
+22984,0,Year-round bestsellers
+22985,0,Year-round bestsellers
+22986,0,Year-round bestsellers
+22987,4,Budget bulk-order lines
 35001G,3,Christmas & winter seasonals
 35001W,3,Christmas & winter seasonals
-35004B,1,Steady mid-range
+35004B,1,Higher-price steady sellers
 35004C,3,Christmas & winter seasonals
-35004G,1,Steady mid-range
-35004c,2,Long tail
-35015,4,Cheap bulk lines
-35095A,4,Cheap bulk lines
-35095B,4,Cheap bulk lines
+35004G,1,Higher-price steady sellers
+35004c,2,Slow-moving niche items
+35015,4,Budget bulk-order lines
+35095A,4,Budget bulk-order lines
+35095B,4,Budget bulk-order lines
 35160,3,Christmas & winter seasonals
-35240,2,Long tail
-35241,1,Steady mid-range
-35265,2,Long tail
+35240,2,Slow-moving niche items
+35241,1,Higher-price steady sellers
+35265,2,Slow-moving niche items
 35271S,3,Christmas & winter seasonals
 35400,3,Christmas & winter seasonals
 35471A,3,Christmas & winter seasonals
-35471D,1,Steady mid-range
-35591T,2,Long tail
-35594,4,Cheap bulk lines
-35597A,2,Long tail
-35597B,4,Cheap bulk lines
-35597D,2,Long tail
+35471D,1,Higher-price steady sellers
+35591T,2,Slow-moving niche items
+35594,4,Budget bulk-order lines
+35597A,2,Slow-moving niche items
+35597B,4,Budget bulk-order lines
+35597D,2,Slow-moving niche items
 35598B,3,Christmas & winter seasonals
 35598D,3,Christmas & winter seasonals
-35599B,2,Long tail
+35599B,2,Slow-moving niche items
 35599D,3,Christmas & winter seasonals
-35600D,4,Cheap bulk lines
-35603C,2,Long tail
+35600D,4,Budget bulk-order lines
+35603C,2,Slow-moving niche items
 35607A,3,Christmas & winter seasonals
-35607B,4,Cheap bulk lines
+35607B,4,Budget bulk-order lines
 35609A,3,Christmas & winter seasonals
 35610A,3,Christmas & winter seasonals
 35610B,3,Christmas & winter seasonals
 35610C,3,Christmas & winter seasonals
-35611B,2,Long tail
-35633B,2,Long tail
-35637A,4,Cheap bulk lines
-35637C,4,Cheap bulk lines
-35638B,4,Cheap bulk lines
-35645,2,Long tail
-35646,4,Cheap bulk lines
-35647,4,Cheap bulk lines
-35648,4,Cheap bulk lines
-35649,2,Long tail
-35651,1,Steady mid-range
-35653,1,Steady mid-range
-35809A,4,Cheap bulk lines
-35809B,2,Long tail
-35810A,0,Bestsellers
-35810B,1,Steady mid-range
-35811A,4,Cheap bulk lines
+35611B,2,Slow-moving niche items
+35633B,2,Slow-moving niche items
+35637A,4,Budget bulk-order lines
+35637C,4,Budget bulk-order lines
+35638B,4,Budget bulk-order lines
+35645,2,Slow-moving niche items
+35646,4,Budget bulk-order lines
+35647,4,Budget bulk-order lines
+35648,4,Budget bulk-order lines
+35649,2,Slow-moving niche items
+35651,1,Higher-price steady sellers
+35653,1,Higher-price steady sellers
+35809A,4,Budget bulk-order lines
+35809B,2,Slow-moving niche items
+35810A,0,Year-round bestsellers
+35810B,1,Higher-price steady sellers
+35811A,4,Budget bulk-order lines
 35816P,3,Christmas & winter seasonals
-35817P,4,Cheap bulk lines
+35817P,4,Budget bulk-order lines
 35818B,3,Christmas & winter seasonals
-35818P,4,Cheap bulk lines
-35819B,2,Long tail
+35818P,4,Budget bulk-order lines
+35819B,2,Slow-moving niche items
 35832,3,Christmas & winter seasonals
 35833G,3,Christmas & winter seasonals
 35833P,3,Christmas & winter seasonals
-35838A,4,Cheap bulk lines
-35838B,2,Long tail
-35910A,2,Long tail
-35910B,2,Long tail
-35911A,4,Cheap bulk lines
-35911B,4,Cheap bulk lines
-35912B,4,Cheap bulk lines
-35913B,4,Cheap bulk lines
-35914,4,Cheap bulk lines
-35915B,4,Cheap bulk lines
-35915C,4,Cheap bulk lines
-35916A,2,Long tail
-35916B,4,Cheap bulk lines
-35916C,4,Cheap bulk lines
-35920,4,Cheap bulk lines
-35921,4,Cheap bulk lines
-35922,2,Long tail
-35923,4,Cheap bulk lines
-35924,0,Bestsellers
-35931,2,Long tail
-35932,2,Long tail
-35933,4,Cheap bulk lines
-35936,2,Long tail
+35838A,4,Budget bulk-order lines
+35838B,2,Slow-moving niche items
+35910A,2,Slow-moving niche items
+35910B,2,Slow-moving niche items
+35911A,4,Budget bulk-order lines
+35911B,4,Budget bulk-order lines
+35912B,4,Budget bulk-order lines
+35913B,4,Budget bulk-order lines
+35914,4,Budget bulk-order lines
+35915B,4,Budget bulk-order lines
+35915C,4,Budget bulk-order lines
+35916A,2,Slow-moving niche items
+35916B,4,Budget bulk-order lines
+35916C,4,Budget bulk-order lines
+35920,4,Budget bulk-order lines
+35921,4,Budget bulk-order lines
+35922,2,Slow-moving niche items
+35923,4,Budget bulk-order lines
+35924,0,Year-round bestsellers
+35931,2,Slow-moving niche items
+35932,2,Slow-moving niche items
+35933,4,Budget bulk-order lines
+35936,2,Slow-moving niche items
 35937,3,Christmas & winter seasonals
 35951,3,Christmas & winter seasonals
 35953,3,Christmas & winter seasonals
 35954,3,Christmas & winter seasonals
 35957,3,Christmas & winter seasonals
 35958,3,Christmas & winter seasonals
-35961,0,Bestsellers
+35961,0,Year-round bestsellers
 35962,3,Christmas & winter seasonals
-35963,4,Cheap bulk lines
+35963,4,Budget bulk-order lines
 35964,3,Christmas & winter seasonals
-35965,1,Steady mid-range
-35966,4,Cheap bulk lines
+35965,1,Higher-price steady sellers
+35966,4,Budget bulk-order lines
 35967,3,Christmas & winter seasonals
 35968,3,Christmas & winter seasonals
 35969,3,Christmas & winter seasonals
 35970,3,Christmas & winter seasonals
 35971,3,Christmas & winter seasonals
-35972,2,Long tail
+35972,2,Slow-moving niche items
 35980C,3,Christmas & winter seasonals
 35981C,3,Christmas & winter seasonals
 35991,3,Christmas & winter seasonals
-37327,4,Cheap bulk lines
-37330,4,Cheap bulk lines
-37333,1,Steady mid-range
-37340,4,Cheap bulk lines
-37342,0,Bestsellers
+37327,4,Budget bulk-order lines
+37330,4,Budget bulk-order lines
+37333,1,Higher-price steady sellers
+37340,4,Budget bulk-order lines
+37342,0,Year-round bestsellers
 37343,3,Christmas & winter seasonals
-37351,2,Long tail
-37352,2,Long tail
-37370,0,Bestsellers
-37423,4,Cheap bulk lines
-37424,4,Cheap bulk lines
-37444A,4,Cheap bulk lines
-37444B,4,Cheap bulk lines
-37444C,4,Cheap bulk lines
-37446,0,Bestsellers
-37447,0,Bestsellers
-37448,0,Bestsellers
-37449,0,Bestsellers
-37450,0,Bestsellers
-37461,2,Long tail
-37462B,2,Long tail
-37462E,2,Long tail
+37351,2,Slow-moving niche items
+37352,2,Slow-moving niche items
+37370,0,Year-round bestsellers
+37423,4,Budget bulk-order lines
+37424,4,Budget bulk-order lines
+37444A,4,Budget bulk-order lines
+37444B,4,Budget bulk-order lines
+37444C,4,Budget bulk-order lines
+37446,0,Year-round bestsellers
+37447,0,Year-round bestsellers
+37448,0,Year-round bestsellers
+37449,0,Year-round bestsellers
+37450,0,Year-round bestsellers
+37461,2,Slow-moving niche items
+37462B,2,Slow-moving niche items
+37462E,2,Slow-moving niche items
 37464,3,Christmas & winter seasonals
-37467,1,Steady mid-range
-37468,4,Cheap bulk lines
-37471,4,Cheap bulk lines
-37474,2,Long tail
-37475,1,Steady mid-range
-37476,1,Steady mid-range
-37479B,4,Cheap bulk lines
-37479P,4,Cheap bulk lines
-37482P,4,Cheap bulk lines
-37488A,2,Long tail
-37489A,4,Cheap bulk lines
-37489B,4,Cheap bulk lines
-37489C,4,Cheap bulk lines
-37489D,4,Cheap bulk lines
-37491D,2,Long tail
-37492B,2,Long tail
-37495,1,Steady mid-range
-37500,1,Steady mid-range
-37501,1,Steady mid-range
-37509,2,Long tail
-40001,4,Cheap bulk lines
-40003,4,Cheap bulk lines
-40005B,2,Long tail
-40016,0,Bestsellers
-40018F,4,Cheap bulk lines
-40046A,4,Cheap bulk lines
-44089A,2,Long tail
-44089C,2,Long tail
-44092B,2,Long tail
-44092C,2,Long tail
-44230,2,Long tail
-44234,4,Cheap bulk lines
-44235,4,Cheap bulk lines
-44236,4,Cheap bulk lines
-44242A,2,Long tail
-44242B,2,Long tail
-45013,2,Long tail
-45016,2,Long tail
-46000M,1,Steady mid-range
-46000P,2,Long tail
-46000R,2,Long tail
-46000S,1,Steady mid-range
-46000U,2,Long tail
+37467,1,Higher-price steady sellers
+37468,4,Budget bulk-order lines
+37471,4,Budget bulk-order lines
+37474,2,Slow-moving niche items
+37475,1,Higher-price steady sellers
+37476,1,Higher-price steady sellers
+37479B,4,Budget bulk-order lines
+37479P,4,Budget bulk-order lines
+37482P,4,Budget bulk-order lines
+37488A,2,Slow-moving niche items
+37489A,4,Budget bulk-order lines
+37489B,4,Budget bulk-order lines
+37489C,4,Budget bulk-order lines
+37489D,4,Budget bulk-order lines
+37491D,2,Slow-moving niche items
+37492B,2,Slow-moving niche items
+37495,1,Higher-price steady sellers
+37500,1,Higher-price steady sellers
+37501,1,Higher-price steady sellers
+37509,2,Slow-moving niche items
+40001,4,Budget bulk-order lines
+40003,4,Budget bulk-order lines
+40005B,2,Slow-moving niche items
+40016,0,Year-round bestsellers
+40018F,4,Budget bulk-order lines
+40046A,4,Budget bulk-order lines
+44089A,2,Slow-moving niche items
+44089C,2,Slow-moving niche items
+44092B,2,Slow-moving niche items
+44092C,2,Slow-moving niche items
+44230,2,Slow-moving niche items
+44234,4,Budget bulk-order lines
+44235,4,Budget bulk-order lines
+44236,4,Budget bulk-order lines
+44242A,2,Slow-moving niche items
+44242B,2,Slow-moving niche items
+45013,2,Slow-moving niche items
+45016,2,Slow-moving niche items
+46000M,1,Higher-price steady sellers
+46000P,2,Slow-moving niche items
+46000R,2,Slow-moving niche items
+46000S,1,Higher-price steady sellers
+46000U,2,Slow-moving niche items
 46115B,3,Christmas & winter seasonals
-46118,1,Steady mid-range
-46126A,2,Long tail
-46138B,4,Cheap bulk lines
-46775D,1,Steady mid-range
-46776A,2,Long tail
-46776B,2,Long tail
-46776C,1,Steady mid-range
-46776D,2,Long tail
-46776E,2,Long tail
-46776F,2,Long tail
-47013A,2,Long tail
-47013C,4,Cheap bulk lines
-47021G,4,Cheap bulk lines
-47310M,1,Steady mid-range
-47341A,2,Long tail
-47341B,4,Cheap bulk lines
-47343A,1,Steady mid-range
-47344B,2,Long tail
-47348A,4,Cheap bulk lines
-47351B,2,Long tail
-47367B,1,Steady mid-range
-47369A,2,Long tail
-47369B,2,Long tail
-47420,4,Cheap bulk lines
-47421,4,Cheap bulk lines
-47422,4,Cheap bulk lines
-47469,4,Cheap bulk lines
-47471,4,Cheap bulk lines
-47480,0,Bestsellers
-47481,4,Cheap bulk lines
-47502,2,Long tail
-47503A,0,Bestsellers
-47503H,2,Long tail
-47503J,2,Long tail
-47504E,2,Long tail
-47504H,4,Cheap bulk lines
-47504K,0,Bestsellers
-47518F,4,Cheap bulk lines
+46118,1,Higher-price steady sellers
+46126A,2,Slow-moving niche items
+46138B,4,Budget bulk-order lines
+46775D,1,Higher-price steady sellers
+46776A,2,Slow-moving niche items
+46776B,2,Slow-moving niche items
+46776C,1,Higher-price steady sellers
+46776D,2,Slow-moving niche items
+46776E,2,Slow-moving niche items
+46776F,2,Slow-moving niche items
+47013A,2,Slow-moving niche items
+47013C,4,Budget bulk-order lines
+47021G,4,Budget bulk-order lines
+47310M,1,Higher-price steady sellers
+47341A,2,Slow-moving niche items
+47341B,4,Budget bulk-order lines
+47343A,1,Higher-price steady sellers
+47344B,2,Slow-moving niche items
+47348A,4,Budget bulk-order lines
+47351B,2,Slow-moving niche items
+47367B,1,Higher-price steady sellers
+47369A,2,Slow-moving niche items
+47369B,2,Slow-moving niche items
+47420,4,Budget bulk-order lines
+47421,4,Budget bulk-order lines
+47422,4,Budget bulk-order lines
+47469,4,Budget bulk-order lines
+47471,4,Budget bulk-order lines
+47480,0,Year-round bestsellers
+47481,4,Budget bulk-order lines
+47502,2,Slow-moving niche items
+47503A,0,Year-round bestsellers
+47503H,2,Slow-moving niche items
+47503J,2,Slow-moving niche items
+47504E,2,Slow-moving niche items
+47504H,4,Budget bulk-order lines
+47504K,0,Year-round bestsellers
+47518F,4,Budget bulk-order lines
 47556B,3,Christmas & winter seasonals
-47559B,0,Bestsellers
-47559b,2,Long tail
-47563A,1,Steady mid-range
-47566,0,Bestsellers
-47566B,0,Bestsellers
-47566b,1,Steady mid-range
+47559B,0,Year-round bestsellers
+47559b,2,Slow-moving niche items
+47563A,1,Higher-price steady sellers
+47566,0,Year-round bestsellers
+47566B,0,Year-round bestsellers
+47566b,1,Higher-price steady sellers
 47567B,3,Christmas & winter seasonals
-47568,4,Cheap bulk lines
+47568,4,Budget bulk-order lines
 47570B,3,Christmas & winter seasonals
-47574A,4,Cheap bulk lines
-47574B,2,Long tail
-47578A,2,Long tail
-47579,2,Long tail
-47580,0,Bestsellers
-47585A,1,Steady mid-range
-47586A,2,Long tail
-47589,2,Long tail
-47590A,0,Bestsellers
-47590B,0,Bestsellers
-47591A,2,Long tail
+47574A,4,Budget bulk-order lines
+47574B,2,Slow-moving niche items
+47578A,2,Slow-moving niche items
+47579,2,Slow-moving niche items
+47580,0,Year-round bestsellers
+47585A,1,Higher-price steady sellers
+47586A,2,Slow-moving niche items
+47589,2,Slow-moving niche items
+47590A,0,Year-round bestsellers
+47590B,0,Year-round bestsellers
+47591A,2,Slow-moving niche items
 47591B,3,Christmas & winter seasonals
-47591D,0,Bestsellers
-47591d,2,Long tail
-47592A,2,Long tail
-47593A,4,Cheap bulk lines
-47593B,0,Bestsellers
-47594A,1,Steady mid-range
-47594B,1,Steady mid-range
-47597,2,Long tail
-47599A,0,Bestsellers
-47599B,0,Bestsellers
-48111,0,Bestsellers
-48116,0,Bestsellers
-48129,0,Bestsellers
-48138,0,Bestsellers
-48173C,0,Bestsellers
-48173c,2,Long tail
-48184,0,Bestsellers
-48185,0,Bestsellers
-48187,0,Bestsellers
-48188,0,Bestsellers
-48189,4,Cheap bulk lines
-48194,0,Bestsellers
+47591D,0,Year-round bestsellers
+47591d,2,Slow-moving niche items
+47592A,2,Slow-moving niche items
+47593A,4,Budget bulk-order lines
+47593B,0,Year-round bestsellers
+47594A,1,Higher-price steady sellers
+47594B,1,Higher-price steady sellers
+47597,2,Slow-moving niche items
+47599A,0,Year-round bestsellers
+47599B,0,Year-round bestsellers
+48111,0,Year-round bestsellers
+48116,0,Year-round bestsellers
+48129,0,Year-round bestsellers
+48138,0,Year-round bestsellers
+48173C,0,Year-round bestsellers
+48173c,2,Slow-moving niche items
+48184,0,Year-round bestsellers
+48185,0,Year-round bestsellers
+48187,0,Year-round bestsellers
+48188,0,Year-round bestsellers
+48189,4,Budget bulk-order lines
+48194,0,Year-round bestsellers
 51008,3,Christmas & winter seasonals
-51014A,0,Bestsellers
-51014C,0,Bestsellers
-51014L,0,Bestsellers
-51020A,4,Cheap bulk lines
-51020B,4,Cheap bulk lines
-62018,0,Bestsellers
-62043B,2,Long tail
-62074B,2,Long tail
-62086A,2,Long tail
-62094B,4,Cheap bulk lines
+51014A,0,Year-round bestsellers
+51014C,0,Year-round bestsellers
+51014L,0,Year-round bestsellers
+51020A,4,Budget bulk-order lines
+51020B,4,Budget bulk-order lines
+62018,0,Year-round bestsellers
+62043B,2,Slow-moving niche items
+62074B,2,Slow-moving niche items
+62086A,2,Slow-moving niche items
+62094B,4,Budget bulk-order lines
 62096A,3,Christmas & winter seasonals
-62096B,2,Long tail
+62096B,2,Slow-moving niche items
 70006,3,Christmas & winter seasonals
 70007,3,Christmas & winter seasonals
-71038,1,Steady mid-range
-71050,2,Long tail
-71053,0,Bestsellers
-71101E,1,Steady mid-range
-71143,1,Steady mid-range
-71215,4,Cheap bulk lines
-71270,1,Steady mid-range
-71279,1,Steady mid-range
-71403,1,Steady mid-range
-71406C,2,Long tail
-71459,0,Bestsellers
-71477,0,Bestsellers
-71495A,4,Cheap bulk lines
-71495B,4,Cheap bulk lines
-71496A,4,Cheap bulk lines
-71510,4,Cheap bulk lines
+71038,1,Higher-price steady sellers
+71050,2,Slow-moving niche items
+71053,0,Year-round bestsellers
+71101E,1,Higher-price steady sellers
+71143,1,Higher-price steady sellers
+71215,4,Budget bulk-order lines
+71270,1,Higher-price steady sellers
+71279,1,Higher-price steady sellers
+71403,1,Higher-price steady sellers
+71406C,2,Slow-moving niche items
+71459,0,Year-round bestsellers
+71477,0,Year-round bestsellers
+71495A,4,Budget bulk-order lines
+71495B,4,Budget bulk-order lines
+71496A,4,Budget bulk-order lines
+71510,4,Budget bulk-order lines
 72008,3,Christmas & winter seasonals
-72024U,4,Cheap bulk lines
-72038P,4,Cheap bulk lines
-72051S,4,Cheap bulk lines
-72122,1,Steady mid-range
-72127,2,Long tail
-72128,4,Cheap bulk lines
-72129,2,Long tail
-72130,4,Cheap bulk lines
-72131,4,Cheap bulk lines
-72132,4,Cheap bulk lines
-72133,2,Long tail
-72134,4,Cheap bulk lines
-72140E,2,Long tail
+72024U,4,Budget bulk-order lines
+72038P,4,Budget bulk-order lines
+72051S,4,Budget bulk-order lines
+72122,1,Higher-price steady sellers
+72127,2,Slow-moving niche items
+72128,4,Budget bulk-order lines
+72129,2,Slow-moving niche items
+72130,4,Budget bulk-order lines
+72131,4,Budget bulk-order lines
+72132,4,Budget bulk-order lines
+72133,2,Slow-moving niche items
+72134,4,Budget bulk-order lines
+72140E,2,Slow-moving niche items
 72140F,3,Christmas & winter seasonals
-72225C,4,Cheap bulk lines
-72232,4,Cheap bulk lines
+72225C,4,Budget bulk-order lines
+72232,4,Budget bulk-order lines
 72349B,3,Christmas & winter seasonals
-72349b,2,Long tail
-72351A,0,Bestsellers
-72351B,0,Bestsellers
-72351a,2,Long tail
-72369A,2,Long tail
-72529W,4,Cheap bulk lines
+72349b,2,Slow-moving niche items
+72351A,0,Year-round bestsellers
+72351B,0,Year-round bestsellers
+72351a,2,Slow-moving niche items
+72369A,2,Slow-moving niche items
+72529W,4,Budget bulk-order lines
 72586,3,Christmas & winter seasonals
-72598,1,Steady mid-range
-72606A,2,Long tail
-72708,2,Long tail
-72709,2,Long tail
-72715,2,Long tail
-72741,0,Bestsellers
+72598,1,Higher-price steady sellers
+72606A,2,Slow-moving niche items
+72708,2,Slow-moving niche items
+72709,2,Slow-moving niche items
+72715,2,Slow-moving niche items
+72741,0,Year-round bestsellers
 72750B,3,Christmas & winter seasonals
-72760B,1,Steady mid-range
-72780,2,Long tail
-72781,2,Long tail
-72789,2,Long tail
-72793,2,Long tail
-72798C,2,Long tail
+72760B,1,Higher-price steady sellers
+72780,2,Slow-moving niche items
+72781,2,Slow-moving niche items
+72789,2,Slow-moving niche items
+72793,2,Slow-moving niche items
+72798C,2,Slow-moving niche items
 72799C,3,Christmas & winter seasonals
-72799D,2,Long tail
+72799D,2,Slow-moving niche items
 72799E,3,Christmas & winter seasonals
 72799F,3,Christmas & winter seasonals
 72800B,3,Christmas & winter seasonals
 72800C,3,Christmas & winter seasonals
-72800D,1,Steady mid-range
+72800D,1,Higher-price steady sellers
 72800E,3,Christmas & winter seasonals
-72800F,2,Long tail
-72801C,4,Cheap bulk lines
-72801D,4,Cheap bulk lines
-72801E,4,Cheap bulk lines
-72801G,4,Cheap bulk lines
-72801c,2,Long tail
-72801d,2,Long tail
-72802A,1,Steady mid-range
-72802B,1,Steady mid-range
-72802C,1,Steady mid-range
-72803A,1,Steady mid-range
-72803B,2,Long tail
-72807A,1,Steady mid-range
-72807B,1,Steady mid-range
-72807C,0,Bestsellers
-72807b,2,Long tail
-72807c,2,Long tail
-72811,2,Long tail
-72812,2,Long tail
+72800F,2,Slow-moving niche items
+72801C,4,Budget bulk-order lines
+72801D,4,Budget bulk-order lines
+72801E,4,Budget bulk-order lines
+72801G,4,Budget bulk-order lines
+72801c,2,Slow-moving niche items
+72801d,2,Slow-moving niche items
+72802A,1,Higher-price steady sellers
+72802B,1,Higher-price steady sellers
+72802C,1,Higher-price steady sellers
+72803A,1,Higher-price steady sellers
+72803B,2,Slow-moving niche items
+72807A,1,Higher-price steady sellers
+72807B,1,Higher-price steady sellers
+72807C,0,Year-round bestsellers
+72807b,2,Slow-moving niche items
+72807c,2,Slow-moving niche items
+72811,2,Slow-moving niche items
+72812,2,Slow-moving niche items
 72814,3,Christmas & winter seasonals
 72815,3,Christmas & winter seasonals
 72816,3,Christmas & winter seasonals
 72817,3,Christmas & winter seasonals
 72818,3,Christmas & winter seasonals
-72819,4,Cheap bulk lines
-72821,2,Long tail
-75011,4,Cheap bulk lines
+72819,4,Budget bulk-order lines
+72821,2,Slow-moving niche items
+75011,4,Budget bulk-order lines
 75013B,3,Christmas & winter seasonals
-75049L,0,Bestsellers
-75131,4,Cheap bulk lines
-75172,4,Cheap bulk lines
-75178,4,Cheap bulk lines
-77101A,4,Cheap bulk lines
-78026,2,Long tail
-78033,2,Long tail
-78124,4,Cheap bulk lines
-79000,0,Bestsellers
-79026B,4,Cheap bulk lines
-79030D,4,Cheap bulk lines
-79030G,4,Cheap bulk lines
-79051A,4,Cheap bulk lines
-79066K,1,Steady mid-range
-79066k,2,Long tail
+75049L,0,Year-round bestsellers
+75131,4,Budget bulk-order lines
+75172,4,Budget bulk-order lines
+75178,4,Budget bulk-order lines
+77101A,4,Budget bulk-order lines
+78026,2,Slow-moving niche items
+78033,2,Slow-moving niche items
+78124,4,Budget bulk-order lines
+79000,0,Year-round bestsellers
+79026B,4,Budget bulk-order lines
+79030D,4,Budget bulk-order lines
+79030G,4,Budget bulk-order lines
+79051A,4,Budget bulk-order lines
+79066K,1,Higher-price steady sellers
+79066k,2,Slow-moving niche items
 79067,3,Christmas & winter seasonals
-79071B,2,Long tail
-79144B,1,Steady mid-range
-79144C,1,Steady mid-range
-79160,4,Cheap bulk lines
-79163,4,Cheap bulk lines
-79164,4,Cheap bulk lines
-79190A,1,Steady mid-range
-79190B,4,Cheap bulk lines
-79190D,1,Steady mid-range
-79191B,1,Steady mid-range
-79191C,0,Bestsellers
-79191D,2,Long tail
-79192A,2,Long tail
-79302M,1,Steady mid-range
-79303B,4,Cheap bulk lines
-79303D,4,Cheap bulk lines
-79315W,4,Cheap bulk lines
-79320,4,Cheap bulk lines
-79321,0,Bestsellers
-79323LP,4,Cheap bulk lines
-79323P,4,Cheap bulk lines
-79323S,4,Cheap bulk lines
-79323W,4,Cheap bulk lines
-79329,2,Long tail
-79331,2,Long tail
-79336,4,Cheap bulk lines
-79337,4,Cheap bulk lines
-79403,1,Steady mid-range
-79406,4,Cheap bulk lines
-79532,2,Long tail
-79534,2,Long tail
-81950B,4,Cheap bulk lines
-81950V,2,Long tail
-81952B,4,Cheap bulk lines
-81952V,4,Cheap bulk lines
-81953B,4,Cheap bulk lines
-81953P,4,Cheap bulk lines
-82001S,0,Bestsellers
-82001s,2,Long tail
-82011A,2,Long tail
-82011B,2,Long tail
-82011C,2,Long tail
-82095,1,Steady mid-range
-82482,0,Bestsellers
-82483,1,Steady mid-range
-82484,0,Bestsellers
-82486,1,Steady mid-range
-82494L,0,Bestsellers
+79071B,2,Slow-moving niche items
+79144B,1,Higher-price steady sellers
+79144C,1,Higher-price steady sellers
+79160,4,Budget bulk-order lines
+79163,4,Budget bulk-order lines
+79164,4,Budget bulk-order lines
+79190A,1,Higher-price steady sellers
+79190B,4,Budget bulk-order lines
+79190D,1,Higher-price steady sellers
+79191B,1,Higher-price steady sellers
+79191C,0,Year-round bestsellers
+79191D,2,Slow-moving niche items
+79192A,2,Slow-moving niche items
+79302M,1,Higher-price steady sellers
+79303B,4,Budget bulk-order lines
+79303D,4,Budget bulk-order lines
+79315W,4,Budget bulk-order lines
+79320,4,Budget bulk-order lines
+79321,0,Year-round bestsellers
+79323LP,4,Budget bulk-order lines
+79323P,4,Budget bulk-order lines
+79323S,4,Budget bulk-order lines
+79323W,4,Budget bulk-order lines
+79329,2,Slow-moving niche items
+79331,2,Slow-moving niche items
+79336,4,Budget bulk-order lines
+79337,4,Budget bulk-order lines
+79403,1,Higher-price steady sellers
+79406,4,Budget bulk-order lines
+79532,2,Slow-moving niche items
+79534,2,Slow-moving niche items
+81950B,4,Budget bulk-order lines
+81950V,2,Slow-moving niche items
+81952B,4,Budget bulk-order lines
+81952V,4,Budget bulk-order lines
+81953B,4,Budget bulk-order lines
+81953P,4,Budget bulk-order lines
+82001S,0,Year-round bestsellers
+82001s,2,Slow-moving niche items
+82011A,2,Slow-moving niche items
+82011B,2,Slow-moving niche items
+82011C,2,Slow-moving niche items
+82095,1,Higher-price steady sellers
+82482,0,Year-round bestsellers
+82483,1,Higher-price steady sellers
+82484,0,Year-round bestsellers
+82486,1,Higher-price steady sellers
+82494L,0,Year-round bestsellers
 82494l,3,Christmas & winter seasonals
-82545A,2,Long tail
-82551,0,Bestsellers
-82552,0,Bestsellers
-82567,1,Steady mid-range
-82578,0,Bestsellers
-82580,0,Bestsellers
-82581,0,Bestsellers
-82582,0,Bestsellers
-82583,0,Bestsellers
-82597,4,Cheap bulk lines
+82545A,2,Slow-moving niche items
+82551,0,Year-round bestsellers
+82552,0,Year-round bestsellers
+82567,1,Higher-price steady sellers
+82578,0,Year-round bestsellers
+82580,0,Year-round bestsellers
+82581,0,Year-round bestsellers
+82582,0,Year-round bestsellers
+82583,0,Year-round bestsellers
+82597,4,Budget bulk-order lines
 82599,3,Christmas & winter seasonals
-82600,0,Bestsellers
-82605,2,Long tail
+82600,0,Year-round bestsellers
+82605,2,Slow-moving niche items
 82607A,3,Christmas & winter seasonals
-82613A,2,Long tail
-82613B,1,Steady mid-range
-82613C,1,Steady mid-range
-82613D,1,Steady mid-range
-82613b,2,Long tail
+82613A,2,Slow-moving niche items
+82613B,1,Higher-price steady sellers
+82613C,1,Higher-price steady sellers
+82613D,1,Higher-price steady sellers
+82613b,2,Slow-moving niche items
 82615,3,Christmas & winter seasonals
-82616A,4,Cheap bulk lines
-82616B,1,Steady mid-range
-82616C,4,Cheap bulk lines
+82616A,4,Budget bulk-order lines
+82616B,1,Higher-price steady sellers
+82616C,4,Budget bulk-order lines
 84006,3,Christmas & winter seasonals
-84007,2,Long tail
+84007,2,Slow-moving niche items
 84012,3,Christmas & winter seasonals
 84029E,3,Christmas & winter seasonals
 84029G,3,Christmas & winter seasonals
 84030E,3,Christmas & winter seasonals
-84030e,2,Long tail
+84030e,2,Slow-moving niche items
 84031A,3,Christmas & winter seasonals
 84031B,3,Christmas & winter seasonals
 84032A,3,Christmas & winter seasonals
 84032B,3,Christmas & winter seasonals
-84033,2,Long tail
-84050,0,Bestsellers
-84051,1,Steady mid-range
-84077,0,Bestsellers
-84078A,1,Steady mid-range
-84086B,2,Long tail
-84086C,1,Steady mid-range
-84192,2,Long tail
-84199,4,Cheap bulk lines
-84206A,2,Long tail
-84212,0,Bestsellers
-84218,4,Cheap bulk lines
-84226,4,Cheap bulk lines
-84228,4,Cheap bulk lines
-84231,2,Long tail
-84247C,2,Long tail
+84033,2,Slow-moving niche items
+84050,0,Year-round bestsellers
+84051,1,Higher-price steady sellers
+84077,0,Year-round bestsellers
+84078A,1,Higher-price steady sellers
+84086B,2,Slow-moving niche items
+84086C,1,Higher-price steady sellers
+84192,2,Slow-moving niche items
+84199,4,Budget bulk-order lines
+84206A,2,Slow-moving niche items
+84212,0,Year-round bestsellers
+84218,4,Budget bulk-order lines
+84226,4,Budget bulk-order lines
+84228,4,Budget bulk-order lines
+84231,2,Slow-moving niche items
+84247C,2,Slow-moving niche items
 84247E,3,Christmas & winter seasonals
-84247G,1,Steady mid-range
-84247K,2,Long tail
+84247G,1,Higher-price steady sellers
+84247K,2,Slow-moving niche items
 84247L,3,Christmas & winter seasonals
-84247N,2,Long tail
-84249A,4,Cheap bulk lines
-84249D,4,Cheap bulk lines
-84251B,1,Steady mid-range
-84251C,4,Cheap bulk lines
-84251F,2,Long tail
-84251G,1,Steady mid-range
+84247N,2,Slow-moving niche items
+84249A,4,Budget bulk-order lines
+84249D,4,Budget bulk-order lines
+84251B,1,Higher-price steady sellers
+84251C,4,Budget bulk-order lines
+84251F,2,Slow-moving niche items
+84251G,1,Higher-price steady sellers
 84270,3,Christmas & winter seasonals
-84279B,1,Steady mid-range
-84279P,1,Steady mid-range
-84306,2,Long tail
-84313B,1,Steady mid-range
-84313C,4,Cheap bulk lines
+84279B,1,Higher-price steady sellers
+84279P,1,Higher-price steady sellers
+84306,2,Slow-moving niche items
+84313B,1,Higher-price steady sellers
+84313C,4,Budget bulk-order lines
 84341B,3,Christmas & winter seasonals
 84347,3,Christmas & winter seasonals
 84352,3,Christmas & winter seasonals
-84356,1,Steady mid-range
-84358,1,Steady mid-range
-84360,2,Long tail
-84367,2,Long tail
-84375,0,Bestsellers
-84378,0,Bestsellers
-84380,0,Bestsellers
-84388,2,Long tail
-84405A,4,Cheap bulk lines
-84406B,0,Bestsellers
-84415A,2,Long tail
-84415B,2,Long tail
-84422,4,Cheap bulk lines
-84424A,2,Long tail
-84429A,2,Long tail
-84452,2,Long tail
-84457,2,Long tail
-84459A,0,Bestsellers
-84459B,4,Cheap bulk lines
-84461,2,Long tail
-84462,2,Long tail
-84466,2,Long tail
-84493,4,Cheap bulk lines
-84497,2,Long tail
-84499,2,Long tail
-84507B,4,Cheap bulk lines
-84507C,4,Cheap bulk lines
-84508A,0,Bestsellers
-84508B,1,Steady mid-range
-84508C,2,Long tail
-84509A,1,Steady mid-range
-84509B,1,Steady mid-range
-84509C,1,Steady mid-range
-84509E,4,Cheap bulk lines
-84509F,2,Long tail
-84509G,1,Steady mid-range
-84509a,2,Long tail
-84509c,2,Long tail
-84510A,0,Bestsellers
-84510C,1,Steady mid-range
-84510E,4,Cheap bulk lines
-84510a,2,Long tail
-84510c,2,Long tail
-84519A,1,Steady mid-range
-84519B,1,Steady mid-range
+84356,1,Higher-price steady sellers
+84358,1,Higher-price steady sellers
+84360,2,Slow-moving niche items
+84367,2,Slow-moving niche items
+84375,0,Year-round bestsellers
+84378,0,Year-round bestsellers
+84380,0,Year-round bestsellers
+84388,2,Slow-moving niche items
+84405A,4,Budget bulk-order lines
+84406B,0,Year-round bestsellers
+84415A,2,Slow-moving niche items
+84415B,2,Slow-moving niche items
+84422,4,Budget bulk-order lines
+84424A,2,Slow-moving niche items
+84429A,2,Slow-moving niche items
+84452,2,Slow-moving niche items
+84457,2,Slow-moving niche items
+84459A,0,Year-round bestsellers
+84459B,4,Budget bulk-order lines
+84461,2,Slow-moving niche items
+84462,2,Slow-moving niche items
+84466,2,Slow-moving niche items
+84493,4,Budget bulk-order lines
+84497,2,Slow-moving niche items
+84499,2,Slow-moving niche items
+84507B,4,Budget bulk-order lines
+84507C,4,Budget bulk-order lines
+84508A,0,Year-round bestsellers
+84508B,1,Higher-price steady sellers
+84508C,2,Slow-moving niche items
+84509A,1,Higher-price steady sellers
+84509B,1,Higher-price steady sellers
+84509C,1,Higher-price steady sellers
+84509E,4,Budget bulk-order lines
+84509F,2,Slow-moving niche items
+84509G,1,Higher-price steady sellers
+84509a,2,Slow-moving niche items
+84509c,2,Slow-moving niche items
+84510A,0,Year-round bestsellers
+84510C,1,Higher-price steady sellers
+84510E,4,Budget bulk-order lines
+84510a,2,Slow-moving niche items
+84510c,2,Slow-moving niche items
+84519A,1,Higher-price steady sellers
+84519B,1,Higher-price steady sellers
 84520B,3,Christmas & winter seasonals
-84520b,2,Long tail
-84522,4,Cheap bulk lines
-84526,2,Long tail
-84527,4,Cheap bulk lines
-84531A,4,Cheap bulk lines
-84531B,4,Cheap bulk lines
+84520b,2,Slow-moving niche items
+84522,4,Budget bulk-order lines
+84526,2,Slow-moving niche items
+84527,4,Budget bulk-order lines
+84531A,4,Budget bulk-order lines
+84531B,4,Budget bulk-order lines
 84534B,3,Christmas & winter seasonals
-84535A,4,Cheap bulk lines
-84535B,0,Bestsellers
-84536A,0,Bestsellers
-84536B,0,Bestsellers
-84539,2,Long tail
-84548,2,Long tail
-84549,4,Cheap bulk lines
-84550,2,Long tail
-84551,2,Long tail
-84558A,1,Steady mid-range
-84559A,1,Steady mid-range
+84535A,4,Budget bulk-order lines
+84535B,0,Year-round bestsellers
+84536A,0,Year-round bestsellers
+84536B,0,Year-round bestsellers
+84539,2,Slow-moving niche items
+84548,2,Slow-moving niche items
+84549,4,Budget bulk-order lines
+84550,2,Slow-moving niche items
+84551,2,Slow-moving niche items
+84558A,1,Higher-price steady sellers
+84559A,1,Higher-price steady sellers
 84559B,3,Christmas & winter seasonals
-84559D,2,Long tail
-84559a,2,Long tail
-84559b,2,Long tail
+84559D,2,Slow-moving niche items
+84559a,2,Slow-moving niche items
+84559b,2,Slow-moving niche items
 84562A,3,Christmas & winter seasonals
-84563A,1,Steady mid-range
-84563B,1,Steady mid-range
-84568,0,Bestsellers
-84569A,1,Steady mid-range
+84563A,1,Higher-price steady sellers
+84563B,1,Higher-price steady sellers
+84568,0,Year-round bestsellers
+84569A,1,Higher-price steady sellers
 84569B,3,Christmas & winter seasonals
 84569C,3,Christmas & winter seasonals
-84569D,1,Steady mid-range
-84575A,2,Long tail
-84576,1,Steady mid-range
-84580,1,Steady mid-range
-84581,1,Steady mid-range
-84584,1,Steady mid-range
-84592,1,Steady mid-range
-84593,2,Long tail
-84595E,1,Steady mid-range
-84596B,0,Bestsellers
+84569D,1,Higher-price steady sellers
+84575A,2,Slow-moving niche items
+84576,1,Higher-price steady sellers
+84580,1,Higher-price steady sellers
+84581,1,Higher-price steady sellers
+84584,1,Higher-price steady sellers
+84592,1,Higher-price steady sellers
+84593,2,Slow-moving niche items
+84595E,1,Higher-price steady sellers
+84596B,0,Year-round bestsellers
 84596E,3,Christmas & winter seasonals
-84596F,0,Bestsellers
-84596G,0,Bestsellers
-84596J,4,Cheap bulk lines
-84596K,2,Long tail
-84596L,4,Cheap bulk lines
-84596e,2,Long tail
-84596f,2,Long tail
-84597B,2,Long tail
-84597C,2,Long tail
+84596F,0,Year-round bestsellers
+84596G,0,Year-round bestsellers
+84596J,4,Budget bulk-order lines
+84596K,2,Slow-moving niche items
+84596L,4,Budget bulk-order lines
+84596e,2,Slow-moving niche items
+84596f,2,Slow-moving niche items
+84597B,2,Slow-moving niche items
+84597C,2,Slow-moving niche items
 84598,3,Christmas & winter seasonals
-84600,1,Steady mid-range
-84609,2,Long tail
-84613A,2,Long tail
-84613C,2,Long tail
-84620,2,Long tail
-84625A,0,Bestsellers
-84625C,0,Bestsellers
+84600,1,Higher-price steady sellers
+84609,2,Slow-moving niche items
+84613A,2,Slow-moving niche items
+84613C,2,Slow-moving niche items
+84620,2,Slow-moving niche items
+84625A,0,Year-round bestsellers
+84625C,0,Year-round bestsellers
 84625D,3,Christmas & winter seasonals
-84629,4,Cheap bulk lines
-84631,1,Steady mid-range
-84637,1,Steady mid-range
-84638,1,Steady mid-range
-84658,1,Steady mid-range
-84659A,1,Steady mid-range
-84660A,1,Steady mid-range
-84660B,4,Cheap bulk lines
-84660C,4,Cheap bulk lines
-84660c,2,Long tail
-84661A,4,Cheap bulk lines
-84661B,4,Cheap bulk lines
-84661C,4,Cheap bulk lines
-84663A,4,Cheap bulk lines
-84664,2,Long tail
-84665,1,Steady mid-range
-84666,2,Long tail
+84629,4,Budget bulk-order lines
+84631,1,Higher-price steady sellers
+84637,1,Higher-price steady sellers
+84638,1,Higher-price steady sellers
+84658,1,Higher-price steady sellers
+84659A,1,Higher-price steady sellers
+84660A,1,Higher-price steady sellers
+84660B,4,Budget bulk-order lines
+84660C,4,Budget bulk-order lines
+84660c,2,Slow-moving niche items
+84661A,4,Budget bulk-order lines
+84661B,4,Budget bulk-order lines
+84661C,4,Budget bulk-order lines
+84663A,4,Budget bulk-order lines
+84664,2,Slow-moving niche items
+84665,1,Higher-price steady sellers
+84666,2,Slow-moving niche items
 84670,3,Christmas & winter seasonals
-84673A,2,Long tail
-84673B,4,Cheap bulk lines
-84674,1,Steady mid-range
-84675,2,Long tail
+84673A,2,Slow-moving niche items
+84673B,4,Budget bulk-order lines
+84674,1,Higher-price steady sellers
+84675,2,Slow-moving niche items
 84678,3,Christmas & winter seasonals
-84682,4,Cheap bulk lines
-84683,4,Cheap bulk lines
-84685,1,Steady mid-range
-84686,4,Cheap bulk lines
-84687,1,Steady mid-range
-84688,1,Steady mid-range
-84689,2,Long tail
-84691,4,Cheap bulk lines
-84692,0,Bestsellers
-84705C,2,Long tail
-84706D,4,Cheap bulk lines
-84707A,1,Steady mid-range
-84707B,2,Long tail
-84708B,1,Steady mid-range
-84709A,2,Long tail
-84709B,2,Long tail
-84711A,1,Steady mid-range
-84711B,2,Long tail
-84712B,2,Long tail
-84715,2,Long tail
-84723,4,Cheap bulk lines
-84725,4,Cheap bulk lines
-84726,4,Cheap bulk lines
-84741C,2,Long tail
-84744,1,Steady mid-range
-84745A,2,Long tail
-84745B,2,Long tail
-84746,2,Long tail
-84748,4,Cheap bulk lines
-84750A,2,Long tail
+84682,4,Budget bulk-order lines
+84683,4,Budget bulk-order lines
+84685,1,Higher-price steady sellers
+84686,4,Budget bulk-order lines
+84687,1,Higher-price steady sellers
+84688,1,Higher-price steady sellers
+84689,2,Slow-moving niche items
+84691,4,Budget bulk-order lines
+84692,0,Year-round bestsellers
+84705C,2,Slow-moving niche items
+84706D,4,Budget bulk-order lines
+84707A,1,Higher-price steady sellers
+84707B,2,Slow-moving niche items
+84708B,1,Higher-price steady sellers
+84709A,2,Slow-moving niche items
+84709B,2,Slow-moving niche items
+84711A,1,Higher-price steady sellers
+84711B,2,Slow-moving niche items
+84712B,2,Slow-moving niche items
+84715,2,Slow-moving niche items
+84723,4,Budget bulk-order lines
+84725,4,Budget bulk-order lines
+84726,4,Budget bulk-order lines
+84741C,2,Slow-moving niche items
+84744,1,Higher-price steady sellers
+84745A,2,Slow-moving niche items
+84745B,2,Slow-moving niche items
+84746,2,Slow-moving niche items
+84748,4,Budget bulk-order lines
+84750A,2,Slow-moving niche items
 84750B,3,Christmas & winter seasonals
-84751B,2,Long tail
+84751B,2,Slow-moving niche items
 84754,3,Christmas & winter seasonals
-84755,0,Bestsellers
-84760S,1,Steady mid-range
-84761,2,Long tail
-84763,1,Steady mid-range
-84766,1,Steady mid-range
-84773,2,Long tail
-84782A,4,Cheap bulk lines
-84782C,4,Cheap bulk lines
-84789,1,Steady mid-range
-84792,0,Bestsellers
-84795B,1,Steady mid-range
-84795b,2,Long tail
-84796A,1,Steady mid-range
-84796B,1,Steady mid-range
-84796a,2,Long tail
-84798A,2,Long tail
-84798B,2,Long tail
+84755,0,Year-round bestsellers
+84760S,1,Higher-price steady sellers
+84761,2,Slow-moving niche items
+84763,1,Higher-price steady sellers
+84766,1,Higher-price steady sellers
+84773,2,Slow-moving niche items
+84782A,4,Budget bulk-order lines
+84782C,4,Budget bulk-order lines
+84789,1,Higher-price steady sellers
+84792,0,Year-round bestsellers
+84795B,1,Higher-price steady sellers
+84795b,2,Slow-moving niche items
+84796A,1,Higher-price steady sellers
+84796B,1,Higher-price steady sellers
+84796a,2,Slow-moving niche items
+84798A,2,Slow-moving niche items
+84798B,2,Slow-moving niche items
 84799,3,Christmas & winter seasonals
-84800L,1,Steady mid-range
-84800M,2,Long tail
-84800S,2,Long tail
-84801A,2,Long tail
-84801B,2,Long tail
-84802A,2,Long tail
-84802B,2,Long tail
-84803A,2,Long tail
-84803B,2,Long tail
-84804A,2,Long tail
-84804B,2,Long tail
-84805A,2,Long tail
-84805B,2,Long tail
-84806A,2,Long tail
-84806B,4,Cheap bulk lines
-84809A,2,Long tail
-84809B,2,Long tail
-84813,1,Steady mid-range
-84816,2,Long tail
-84817,0,Bestsellers
-84818,0,Bestsellers
-84819,1,Steady mid-range
-84820,1,Steady mid-range
-84821,0,Bestsellers
+84800L,1,Higher-price steady sellers
+84800M,2,Slow-moving niche items
+84800S,2,Slow-moving niche items
+84801A,2,Slow-moving niche items
+84801B,2,Slow-moving niche items
+84802A,2,Slow-moving niche items
+84802B,2,Slow-moving niche items
+84803A,2,Slow-moving niche items
+84803B,2,Slow-moving niche items
+84804A,2,Slow-moving niche items
+84804B,2,Slow-moving niche items
+84805A,2,Slow-moving niche items
+84805B,2,Slow-moving niche items
+84806A,2,Slow-moving niche items
+84806B,4,Budget bulk-order lines
+84809A,2,Slow-moving niche items
+84809B,2,Slow-moving niche items
+84813,1,Higher-price steady sellers
+84816,2,Slow-moving niche items
+84817,0,Year-round bestsellers
+84818,0,Year-round bestsellers
+84819,1,Higher-price steady sellers
+84820,1,Higher-price steady sellers
+84821,0,Year-round bestsellers
 84823,3,Christmas & winter seasonals
-84826,4,Cheap bulk lines
+84826,4,Budget bulk-order lines
 84827,3,Christmas & winter seasonals
-84828,0,Bestsellers
-84832,0,Bestsellers
-84836,0,Bestsellers
+84828,0,Year-round bestsellers
+84832,0,Year-round bestsellers
+84836,0,Year-round bestsellers
 84839,3,Christmas & winter seasonals
 84840,3,Christmas & winter seasonals
-84842,4,Cheap bulk lines
-84843,1,Steady mid-range
-84846A,2,Long tail
-84847,4,Cheap bulk lines
-84849A,1,Steady mid-range
+84842,4,Budget bulk-order lines
+84843,1,Higher-price steady sellers
+84846A,2,Slow-moving niche items
+84847,4,Budget bulk-order lines
+84849A,1,Higher-price steady sellers
 84849B,3,Christmas & winter seasonals
-84849D,1,Steady mid-range
+84849D,1,Higher-price steady sellers
 84854,3,Christmas & winter seasonals
-84856L,4,Cheap bulk lines
-84857C,4,Cheap bulk lines
-84858C,4,Cheap bulk lines
-84859A,4,Cheap bulk lines
-84859B,4,Cheap bulk lines
-84859C,4,Cheap bulk lines
-84865,1,Steady mid-range
-84870B,2,Long tail
-84870C,2,Long tail
-84872A,1,Steady mid-range
-84872a,2,Long tail
-84874B,2,Long tail
-84875B,4,Cheap bulk lines
-84875D,2,Long tail
-84876B,4,Cheap bulk lines
-84876D,4,Cheap bulk lines
-84877A,2,Long tail
-84877B,4,Cheap bulk lines
-84877D,4,Cheap bulk lines
-84879,0,Bestsellers
-84880,1,Steady mid-range
-84881,2,Long tail
-84882,2,Long tail
+84856L,4,Budget bulk-order lines
+84857C,4,Budget bulk-order lines
+84858C,4,Budget bulk-order lines
+84859A,4,Budget bulk-order lines
+84859B,4,Budget bulk-order lines
+84859C,4,Budget bulk-order lines
+84865,1,Higher-price steady sellers
+84870B,2,Slow-moving niche items
+84870C,2,Slow-moving niche items
+84872A,1,Higher-price steady sellers
+84872a,2,Slow-moving niche items
+84874B,2,Slow-moving niche items
+84875B,4,Budget bulk-order lines
+84875D,2,Slow-moving niche items
+84876B,4,Budget bulk-order lines
+84876D,4,Budget bulk-order lines
+84877A,2,Slow-moving niche items
+84877B,4,Budget bulk-order lines
+84877D,4,Budget bulk-order lines
+84879,0,Year-round bestsellers
+84880,1,Higher-price steady sellers
+84881,2,Slow-moving niche items
+84882,2,Slow-moving niche items
 84884A,3,Christmas & winter seasonals
-84884a,2,Long tail
-84898F,2,Long tail
-84899F,2,Long tail
-84901,2,Long tail
-84905,2,Long tail
-84906,1,Steady mid-range
-84907,2,Long tail
-84908A,2,Long tail
-84908B,2,Long tail
-84910A,2,Long tail
-84912A,1,Steady mid-range
-84912B,1,Steady mid-range
-84913A,1,Steady mid-range
-84913B,1,Steady mid-range
+84884a,2,Slow-moving niche items
+84898F,2,Slow-moving niche items
+84899F,2,Slow-moving niche items
+84901,2,Slow-moving niche items
+84905,2,Slow-moving niche items
+84906,1,Higher-price steady sellers
+84907,2,Slow-moving niche items
+84908A,2,Slow-moving niche items
+84908B,2,Slow-moving niche items
+84910A,2,Slow-moving niche items
+84912A,1,Higher-price steady sellers
+84912B,1,Higher-price steady sellers
+84913A,1,Higher-price steady sellers
+84913B,1,Higher-price steady sellers
 84915,3,Christmas & winter seasonals
 84916,3,Christmas & winter seasonals
-84917,1,Steady mid-range
-84918,2,Long tail
-84919,1,Steady mid-range
-84920,1,Steady mid-range
-84921,2,Long tail
-84922,2,Long tail
-84923,2,Long tail
-84924A,1,Steady mid-range
-84924D,4,Cheap bulk lines
-84924F,4,Cheap bulk lines
-84925D,2,Long tail
-84925F,2,Long tail
-84926A,4,Cheap bulk lines
-84926D,4,Cheap bulk lines
-84926E,4,Cheap bulk lines
-84926F,4,Cheap bulk lines
-84927A,4,Cheap bulk lines
-84927D,4,Cheap bulk lines
-84927E,4,Cheap bulk lines
-84927F,1,Steady mid-range
-84929,4,Cheap bulk lines
-84931A,1,Steady mid-range
-84931B,1,Steady mid-range
-84944,1,Steady mid-range
-84945,0,Bestsellers
-84946,0,Bestsellers
-84947,0,Bestsellers
-84949,0,Bestsellers
+84917,1,Higher-price steady sellers
+84918,2,Slow-moving niche items
+84919,1,Higher-price steady sellers
+84920,1,Higher-price steady sellers
+84921,2,Slow-moving niche items
+84922,2,Slow-moving niche items
+84923,2,Slow-moving niche items
+84924A,1,Higher-price steady sellers
+84924D,4,Budget bulk-order lines
+84924F,4,Budget bulk-order lines
+84925D,2,Slow-moving niche items
+84925F,2,Slow-moving niche items
+84926A,4,Budget bulk-order lines
+84926D,4,Budget bulk-order lines
+84926E,4,Budget bulk-order lines
+84926F,4,Budget bulk-order lines
+84927A,4,Budget bulk-order lines
+84927D,4,Budget bulk-order lines
+84927E,4,Budget bulk-order lines
+84927F,1,Higher-price steady sellers
+84929,4,Budget bulk-order lines
+84931A,1,Higher-price steady sellers
+84931B,1,Higher-price steady sellers
+84944,1,Higher-price steady sellers
+84945,0,Year-round bestsellers
+84946,0,Year-round bestsellers
+84947,0,Year-round bestsellers
+84949,0,Year-round bestsellers
 84950,3,Christmas & winter seasonals
-84951A,1,Steady mid-range
-84951B,4,Cheap bulk lines
-84952A,2,Long tail
+84951A,1,Higher-price steady sellers
+84951B,4,Budget bulk-order lines
+84952A,2,Slow-moving niche items
 84952B,3,Christmas & winter seasonals
 84952C,3,Christmas & winter seasonals
-84963A,2,Long tail
-84963B,2,Long tail
-84965B,2,Long tail
-84966B,2,Long tail
-84966C,2,Long tail
-84967B,2,Long tail
-84968A,1,Steady mid-range
-84968B,2,Long tail
-84968C,1,Steady mid-range
-84968D,1,Steady mid-range
-84968E,1,Steady mid-range
-84968F,1,Steady mid-range
-84969,1,Steady mid-range
-84970L,0,Bestsellers
-84970S,0,Bestsellers
-84970l,2,Long tail
-84970s,2,Long tail
-84971S,0,Bestsellers
-84974,2,Long tail
-84975,4,Cheap bulk lines
-84976,4,Cheap bulk lines
-84977,2,Long tail
-84978,0,Bestsellers
+84963A,2,Slow-moving niche items
+84963B,2,Slow-moving niche items
+84965B,2,Slow-moving niche items
+84966B,2,Slow-moving niche items
+84966C,2,Slow-moving niche items
+84967B,2,Slow-moving niche items
+84968A,1,Higher-price steady sellers
+84968B,2,Slow-moving niche items
+84968C,1,Higher-price steady sellers
+84968D,1,Higher-price steady sellers
+84968E,1,Higher-price steady sellers
+84968F,1,Higher-price steady sellers
+84969,1,Higher-price steady sellers
+84970L,0,Year-round bestsellers
+84970S,0,Year-round bestsellers
+84970l,2,Slow-moving niche items
+84970s,2,Slow-moving niche items
+84971S,0,Year-round bestsellers
+84974,2,Slow-moving niche items
+84975,4,Budget bulk-order lines
+84976,4,Budget bulk-order lines
+84977,2,Slow-moving niche items
+84978,0,Year-round bestsellers
 84985A,3,Christmas & winter seasonals
-84986B,2,Long tail
-84987,0,Bestsellers
-84988,0,Bestsellers
-84989A,4,Cheap bulk lines
-84989B,2,Long tail
-84989a,2,Long tail
+84986B,2,Slow-moving niche items
+84987,0,Year-round bestsellers
+84988,0,Year-round bestsellers
+84989A,4,Budget bulk-order lines
+84989B,2,Slow-moving niche items
+84989a,2,Slow-moving niche items
 84990,3,Christmas & winter seasonals
-84991,0,Bestsellers
-84992,0,Bestsellers
+84991,0,Year-round bestsellers
+84992,0,Year-round bestsellers
 84993A,3,Christmas & winter seasonals
-84993B,2,Long tail
-84993a,2,Long tail
-84997A,0,Bestsellers
-84997B,0,Bestsellers
-84997C,0,Bestsellers
-84997D,0,Bestsellers
-84997a,2,Long tail
-84997b,1,Steady mid-range
-84997c,1,Steady mid-range
-84997d,1,Steady mid-range
-85006,4,Cheap bulk lines
-85008,1,Steady mid-range
-85014A,0,Bestsellers
-85014B,0,Bestsellers
-85014a,2,Long tail
-85014b,2,Long tail
-85015,0,Bestsellers
-85016,4,Cheap bulk lines
+84993B,2,Slow-moving niche items
+84993a,2,Slow-moving niche items
+84997A,0,Year-round bestsellers
+84997B,0,Year-round bestsellers
+84997C,0,Year-round bestsellers
+84997D,0,Year-round bestsellers
+84997a,2,Slow-moving niche items
+84997b,1,Higher-price steady sellers
+84997c,1,Higher-price steady sellers
+84997d,1,Higher-price steady sellers
+85006,4,Budget bulk-order lines
+85008,1,Higher-price steady sellers
+85014A,0,Year-round bestsellers
+85014B,0,Year-round bestsellers
+85014a,2,Slow-moving niche items
+85014b,2,Slow-moving niche items
+85015,0,Year-round bestsellers
+85016,4,Budget bulk-order lines
 85017A,3,Christmas & winter seasonals
-85017B,0,Bestsellers
-85017C,4,Cheap bulk lines
-85018B,2,Long tail
+85017B,0,Year-round bestsellers
+85017C,4,Budget bulk-order lines
+85018B,2,Slow-moving niche items
 85018D,3,Christmas & winter seasonals
-85019A,4,Cheap bulk lines
-85019B,4,Cheap bulk lines
-85019C,4,Cheap bulk lines
-85020,1,Steady mid-range
-85023B,2,Long tail
-85024B,2,Long tail
-85024C,2,Long tail
-85025B,1,Steady mid-range
-85025C,1,Steady mid-range
-85026B,2,Long tail
-85027L,1,Steady mid-range
-85028L,4,Cheap bulk lines
-85028S,4,Cheap bulk lines
-85030,4,Cheap bulk lines
-85031A,2,Long tail
-85031B,4,Cheap bulk lines
+85019A,4,Budget bulk-order lines
+85019B,4,Budget bulk-order lines
+85019C,4,Budget bulk-order lines
+85020,1,Higher-price steady sellers
+85023B,2,Slow-moving niche items
+85024B,2,Slow-moving niche items
+85024C,2,Slow-moving niche items
+85025B,1,Higher-price steady sellers
+85025C,1,Higher-price steady sellers
+85026B,2,Slow-moving niche items
+85027L,1,Higher-price steady sellers
+85028L,4,Budget bulk-order lines
+85028S,4,Budget bulk-order lines
+85030,4,Budget bulk-order lines
+85031A,2,Slow-moving niche items
+85031B,4,Budget bulk-order lines
 85031C,3,Christmas & winter seasonals
-85032A,4,Cheap bulk lines
-85032B,4,Cheap bulk lines
-85032C,4,Cheap bulk lines
+85032A,4,Budget bulk-order lines
+85032B,4,Budget bulk-order lines
+85032C,4,Budget bulk-order lines
 85032D,3,Christmas & winter seasonals
-85033G,4,Cheap bulk lines
-85033S,2,Long tail
-85034A,1,Steady mid-range
+85033G,4,Budget bulk-order lines
+85033S,2,Slow-moving niche items
+85034A,1,Higher-price steady sellers
 85034B,3,Christmas & winter seasonals
-85034C,1,Steady mid-range
-85035A,1,Steady mid-range
+85034C,1,Higher-price steady sellers
+85035A,1,Higher-price steady sellers
 85035B,3,Christmas & winter seasonals
 85035C,3,Christmas & winter seasonals
-85036A,1,Steady mid-range
-85036B,1,Steady mid-range
-85036C,1,Steady mid-range
+85036A,1,Higher-price steady sellers
+85036B,1,Higher-price steady sellers
+85036C,1,Higher-price steady sellers
 85038,3,Christmas & winter seasonals
 85039A,3,Christmas & winter seasonals
-85039B,1,Steady mid-range
-85039C,4,Cheap bulk lines
-85039a,2,Long tail
-85040A,1,Steady mid-range
+85039B,1,Higher-price steady sellers
+85039C,4,Budget bulk-order lines
+85039a,2,Slow-moving niche items
+85040A,1,Higher-price steady sellers
 85040B,3,Christmas & winter seasonals
-85040a,2,Long tail
+85040a,2,Slow-moving niche items
 85042,3,Christmas & winter seasonals
-85044,2,Long tail
+85044,2,Slow-moving niche items
 85045,3,Christmas & winter seasonals
 85047,3,Christmas & winter seasonals
 85048,3,Christmas & winter seasonals
 85049A,3,Christmas & winter seasonals
 85049B,3,Christmas & winter seasonals
-85049C,0,Bestsellers
-85049D,1,Steady mid-range
-85049E,0,Bestsellers
-85049F,0,Bestsellers
-85049G,0,Bestsellers
-85049H,0,Bestsellers
+85049C,0,Year-round bestsellers
+85049D,1,Higher-price steady sellers
+85049E,0,Year-round bestsellers
+85049F,0,Year-round bestsellers
+85049G,0,Year-round bestsellers
+85049H,0,Year-round bestsellers
 85049a,3,Christmas & winter seasonals
 85049e,3,Christmas & winter seasonals
-85053,1,Steady mid-range
-85054,1,Steady mid-range
+85053,1,Higher-price steady sellers
+85054,1,Higher-price steady sellers
 85055,3,Christmas & winter seasonals
-85059,1,Steady mid-range
-85061W,0,Bestsellers
-85062,0,Bestsellers
-85063,2,Long tail
+85059,1,Higher-price steady sellers
+85061W,0,Year-round bestsellers
+85062,0,Year-round bestsellers
+85063,2,Slow-moving niche items
 85064,3,Christmas & winter seasonals
 85065,3,Christmas & winter seasonals
-85066,0,Bestsellers
+85066,0,Year-round bestsellers
 85067,3,Christmas & winter seasonals
 85068,3,Christmas & winter seasonals
-85071A,4,Cheap bulk lines
-85071B,4,Cheap bulk lines
-85071C,4,Cheap bulk lines
-85071D,4,Cheap bulk lines
-85078,4,Cheap bulk lines
-85080,2,Long tail
-85081,2,Long tail
+85071A,4,Budget bulk-order lines
+85071B,4,Budget bulk-order lines
+85071C,4,Budget bulk-order lines
+85071D,4,Budget bulk-order lines
+85078,4,Budget bulk-order lines
+85080,2,Slow-moving niche items
+85081,2,Slow-moving niche items
 85084,3,Christmas & winter seasonals
-85086A,1,Steady mid-range
-85087,1,Steady mid-range
-85088,1,Steady mid-range
-85090,2,Long tail
-85091,4,Cheap bulk lines
-85092,4,Cheap bulk lines
-85093,4,Cheap bulk lines
-85094,4,Cheap bulk lines
-85095,1,Steady mid-range
-85096,1,Steady mid-range
-85098B,4,Cheap bulk lines
-85099B,0,Bestsellers
-85099C,0,Bestsellers
-85099F,0,Bestsellers
+85086A,1,Higher-price steady sellers
+85087,1,Higher-price steady sellers
+85088,1,Higher-price steady sellers
+85090,2,Slow-moving niche items
+85091,4,Budget bulk-order lines
+85092,4,Budget bulk-order lines
+85093,4,Budget bulk-order lines
+85094,4,Budget bulk-order lines
+85095,1,Higher-price steady sellers
+85096,1,Higher-price steady sellers
+85098B,4,Budget bulk-order lines
+85099B,0,Year-round bestsellers
+85099C,0,Year-round bestsellers
+85099F,0,Year-round bestsellers
 85099b,3,Christmas & winter seasonals
 85099f,3,Christmas & winter seasonals
-85103,1,Steady mid-range
-85104,2,Long tail
-85106,4,Cheap bulk lines
-85107,4,Cheap bulk lines
-85109,4,Cheap bulk lines
-85110,4,Cheap bulk lines
-85111,4,Cheap bulk lines
+85103,1,Higher-price steady sellers
+85104,2,Slow-moving niche items
+85106,4,Budget bulk-order lines
+85107,4,Budget bulk-order lines
+85109,4,Budget bulk-order lines
+85110,4,Budget bulk-order lines
+85111,4,Budget bulk-order lines
 85114A,3,Christmas & winter seasonals
-85114B,1,Steady mid-range
-85114C,1,Steady mid-range
-85114a,2,Long tail
-85114b,2,Long tail
-85114c,2,Long tail
-85116,0,Bestsellers
+85114B,1,Higher-price steady sellers
+85114C,1,Higher-price steady sellers
+85114a,2,Slow-moving niche items
+85114b,2,Slow-moving niche items
+85114c,2,Slow-moving niche items
+85116,0,Year-round bestsellers
 85118,3,Christmas & winter seasonals
-85119,2,Long tail
-85123A,0,Bestsellers
+85119,2,Slow-moving niche items
+85123A,0,Year-round bestsellers
 85123a,3,Christmas & winter seasonals
-85124A,2,Long tail
-85124B,1,Steady mid-range
-85124C,1,Steady mid-range
-85125,1,Steady mid-range
-85126,2,Long tail
-85127,1,Steady mid-range
-85129A,2,Long tail
-85129B,1,Steady mid-range
+85124A,2,Slow-moving niche items
+85124B,1,Higher-price steady sellers
+85124C,1,Higher-price steady sellers
+85125,1,Higher-price steady sellers
+85126,2,Slow-moving niche items
+85127,1,Higher-price steady sellers
+85129A,2,Slow-moving niche items
+85129B,1,Higher-price steady sellers
 85129C,3,Christmas & winter seasonals
-85129D,1,Steady mid-range
+85129D,1,Higher-price steady sellers
 85130A,3,Christmas & winter seasonals
-85130B,4,Cheap bulk lines
-85130C,4,Cheap bulk lines
-85130D,4,Cheap bulk lines
-85131A,0,Bestsellers
-85131B,1,Steady mid-range
-85131C,4,Cheap bulk lines
-85131D,1,Steady mid-range
-85132A,1,Steady mid-range
-85132B,1,Steady mid-range
-85132C,0,Bestsellers
-85135A,2,Long tail
-85135B,2,Long tail
-85135C,2,Long tail
-85136A,2,Long tail
-85136B,2,Long tail
-85136C,2,Long tail
-85141,1,Steady mid-range
-85144,1,Steady mid-range
-85145,2,Long tail
-85146,2,Long tail
-85150,0,Bestsellers
-85152,0,Bestsellers
-85159A,1,Steady mid-range
-85159B,1,Steady mid-range
-85160A,4,Cheap bulk lines
-85160B,4,Cheap bulk lines
-85161,2,Long tail
-85163A,1,Steady mid-range
-85163B,1,Steady mid-range
-85166B,2,Long tail
+85130B,4,Budget bulk-order lines
+85130C,4,Budget bulk-order lines
+85130D,4,Budget bulk-order lines
+85131A,0,Year-round bestsellers
+85131B,1,Higher-price steady sellers
+85131C,4,Budget bulk-order lines
+85131D,1,Higher-price steady sellers
+85132A,1,Higher-price steady sellers
+85132B,1,Higher-price steady sellers
+85132C,0,Year-round bestsellers
+85135A,2,Slow-moving niche items
+85135B,2,Slow-moving niche items
+85135C,2,Slow-moving niche items
+85136A,2,Slow-moving niche items
+85136B,2,Slow-moving niche items
+85136C,2,Slow-moving niche items
+85141,1,Higher-price steady sellers
+85144,1,Higher-price steady sellers
+85145,2,Slow-moving niche items
+85146,2,Slow-moving niche items
+85150,0,Year-round bestsellers
+85152,0,Year-round bestsellers
+85159A,1,Higher-price steady sellers
+85159B,1,Higher-price steady sellers
+85160A,4,Budget bulk-order lines
+85160B,4,Budget bulk-order lines
+85161,2,Slow-moving niche items
+85163A,1,Higher-price steady sellers
+85163B,1,Higher-price steady sellers
+85166B,2,Slow-moving niche items
 85167B,3,Christmas & winter seasonals
-85168B,2,Long tail
+85168B,2,Slow-moving niche items
 85169A,3,Christmas & winter seasonals
-85169B,1,Steady mid-range
-85169C,4,Cheap bulk lines
-85169D,4,Cheap bulk lines
+85169B,1,Higher-price steady sellers
+85169C,4,Budget bulk-order lines
+85169D,4,Budget bulk-order lines
 85170A,3,Christmas & winter seasonals
-85170B,4,Cheap bulk lines
-85170C,1,Steady mid-range
-85170D,1,Steady mid-range
-85172,4,Cheap bulk lines
-85173,4,Cheap bulk lines
-85174,1,Steady mid-range
-85175,0,Bestsellers
-85176,1,Steady mid-range
-85177,4,Cheap bulk lines
-85178,0,Bestsellers
-85179A,2,Long tail
-85179C,2,Long tail
-85180A,4,Cheap bulk lines
-85180B,4,Cheap bulk lines
-85183A,4,Cheap bulk lines
-85183B,0,Bestsellers
-85184C,0,Bestsellers
-85184D,4,Cheap bulk lines
-85185B,1,Steady mid-range
-85185C,2,Long tail
-85185D,2,Long tail
-85186A,4,Cheap bulk lines
-85186C,4,Cheap bulk lines
-85187,1,Steady mid-range
-85188A,4,Cheap bulk lines
-85188B,4,Cheap bulk lines
-85189,2,Long tail
-85194L,4,Cheap bulk lines
-85194S,4,Cheap bulk lines
-85195,2,Long tail
-85197,2,Long tail
-85198,2,Long tail
+85170B,4,Budget bulk-order lines
+85170C,1,Higher-price steady sellers
+85170D,1,Higher-price steady sellers
+85172,4,Budget bulk-order lines
+85173,4,Budget bulk-order lines
+85174,1,Higher-price steady sellers
+85175,0,Year-round bestsellers
+85176,1,Higher-price steady sellers
+85177,4,Budget bulk-order lines
+85178,0,Year-round bestsellers
+85179A,2,Slow-moving niche items
+85179C,2,Slow-moving niche items
+85180A,4,Budget bulk-order lines
+85180B,4,Budget bulk-order lines
+85183A,4,Budget bulk-order lines
+85183B,0,Year-round bestsellers
+85184C,0,Year-round bestsellers
+85184D,4,Budget bulk-order lines
+85185B,1,Higher-price steady sellers
+85185C,2,Slow-moving niche items
+85185D,2,Slow-moving niche items
+85186A,4,Budget bulk-order lines
+85186C,4,Budget bulk-order lines
+85187,1,Higher-price steady sellers
+85188A,4,Budget bulk-order lines
+85188B,4,Budget bulk-order lines
+85189,2,Slow-moving niche items
+85194L,4,Budget bulk-order lines
+85194S,4,Budget bulk-order lines
+85195,2,Slow-moving niche items
+85197,2,Slow-moving niche items
+85198,2,Slow-moving niche items
 85199L,3,Christmas & winter seasonals
-85199S,0,Bestsellers
-85200,2,Long tail
-85202,4,Cheap bulk lines
-85203,4,Cheap bulk lines
-85204,4,Cheap bulk lines
-85205B,1,Steady mid-range
-85206A,0,Bestsellers
-85206B,2,Long tail
-85208,1,Steady mid-range
-85211,4,Cheap bulk lines
-85212,4,Cheap bulk lines
-85213,4,Cheap bulk lines
-85214,1,Steady mid-range
-85215,4,Cheap bulk lines
+85199S,0,Year-round bestsellers
+85200,2,Slow-moving niche items
+85202,4,Budget bulk-order lines
+85203,4,Budget bulk-order lines
+85204,4,Budget bulk-order lines
+85205B,1,Higher-price steady sellers
+85206A,0,Year-round bestsellers
+85206B,2,Slow-moving niche items
+85208,1,Higher-price steady sellers
+85211,4,Budget bulk-order lines
+85212,4,Budget bulk-order lines
+85213,4,Budget bulk-order lines
+85214,1,Higher-price steady sellers
+85215,4,Budget bulk-order lines
 85216,3,Christmas & winter seasonals
-85217,4,Cheap bulk lines
-85224,4,Cheap bulk lines
+85217,4,Budget bulk-order lines
+85224,4,Budget bulk-order lines
 85226A,3,Christmas & winter seasonals
-85226C,2,Long tail
-85227,0,Bestsellers
-85230A,4,Cheap bulk lines
-85230B,4,Cheap bulk lines
-85230E,0,Bestsellers
+85226C,2,Slow-moving niche items
+85227,0,Year-round bestsellers
+85230A,4,Budget bulk-order lines
+85230B,4,Budget bulk-order lines
+85230E,0,Year-round bestsellers
 85230F,3,Christmas & winter seasonals
-85230G,4,Cheap bulk lines
+85230G,4,Budget bulk-order lines
 85231B,3,Christmas & winter seasonals
-85231G,1,Steady mid-range
-85232A,1,Steady mid-range
+85231G,1,Higher-price steady sellers
+85232A,1,Higher-price steady sellers
 85232B,3,Christmas & winter seasonals
-85232D,1,Steady mid-range
-90000A,2,Long tail
-90000B,2,Long tail
-90000D,2,Long tail
-90002A,2,Long tail
+85232D,1,Higher-price steady sellers
+90000A,2,Slow-moving niche items
+90000B,2,Slow-moving niche items
+90000D,2,Slow-moving niche items
+90002A,2,Slow-moving niche items
 90002D,3,Christmas & winter seasonals
-90003B,2,Long tail
-90003C,2,Long tail
-90003D,2,Long tail
-90005A,2,Long tail
-90010B,2,Long tail
-90010E,2,Long tail
-90013A,2,Long tail
-90013B,2,Long tail
-90013C,2,Long tail
-90013D,2,Long tail
-90014A,2,Long tail
-90014B,2,Long tail
-90016A,2,Long tail
-90016B,2,Long tail
-90018A,2,Long tail
-90018B,2,Long tail
-90019A,2,Long tail
-90019B,2,Long tail
-90019C,2,Long tail
-90022,2,Long tail
-90023,2,Long tail
-90028,2,Long tail
-90029,2,Long tail
-90030B,2,Long tail
-90032,2,Long tail
-90033,2,Long tail
-90035A,2,Long tail
-90036D,2,Long tail
-90036E,2,Long tail
-90036F,2,Long tail
-90038A,2,Long tail
-90038B,2,Long tail
-90038C,2,Long tail
-90039B,2,Long tail
-90039C,2,Long tail
-90039D,2,Long tail
-90040A,2,Long tail
-90040B,2,Long tail
-90040C,2,Long tail
-90042A,2,Long tail
-90042C,2,Long tail
-90051,2,Long tail
-90057,4,Cheap bulk lines
-90058A,4,Cheap bulk lines
-90058B,4,Cheap bulk lines
-90059A,2,Long tail
-90059B,2,Long tail
-90059C,2,Long tail
-90059D,2,Long tail
-90059E,2,Long tail
-90059F,2,Long tail
-90062,2,Long tail
-90063A,2,Long tail
-90063B,2,Long tail
-90064A,2,Long tail
-90064B,2,Long tail
-90065A,2,Long tail
-90067A,2,Long tail
-90070,2,Long tail
-90071,2,Long tail
-90072,2,Long tail
-90073,2,Long tail
-90079,2,Long tail
-90081A,2,Long tail
-90081C,2,Long tail
-90082A,2,Long tail
-90082B,2,Long tail
-90082D,2,Long tail
-90085,2,Long tail
-90086,2,Long tail
-90087,2,Long tail
-90088,2,Long tail
-90089,2,Long tail
-90090,2,Long tail
-90093,2,Long tail
-90094,2,Long tail
-90096,2,Long tail
-90098,2,Long tail
-90099,2,Long tail
-90101,2,Long tail
-90102,2,Long tail
-90103,2,Long tail
-90104,2,Long tail
-90108,2,Long tail
-90112,2,Long tail
-90114,2,Long tail
-90115,2,Long tail
-90116,2,Long tail
-90118,2,Long tail
-90119,2,Long tail
-90120A,2,Long tail
-90120B,2,Long tail
-90120C,2,Long tail
-90120D,2,Long tail
-90122A,2,Long tail
-90122B,2,Long tail
-90122C,2,Long tail
-90123A,2,Long tail
-90123B,2,Long tail
-90123C,2,Long tail
-90123D,2,Long tail
-90124A,2,Long tail
-90124B,2,Long tail
-90125A,4,Cheap bulk lines
-90125B,2,Long tail
-90125C,4,Cheap bulk lines
-90125D,4,Cheap bulk lines
-90125E,2,Long tail
-90128A,2,Long tail
-90128D,2,Long tail
-90129A,2,Long tail
-90129B,2,Long tail
-90129C,2,Long tail
-90129D,2,Long tail
-90129E,2,Long tail
-90129F,2,Long tail
-90130A,2,Long tail
-90130B,2,Long tail
-90130C,2,Long tail
-90133,2,Long tail
-90134,2,Long tail
-90141A,2,Long tail
-90143,2,Long tail
-90144,2,Long tail
-90145,2,Long tail
-90146,2,Long tail
-90147,2,Long tail
-90148,2,Long tail
-90155,2,Long tail
-90156,2,Long tail
-90157,2,Long tail
-90158,2,Long tail
-90159,2,Long tail
-90160A,2,Long tail
-90160B,2,Long tail
-90160C,2,Long tail
-90160D,2,Long tail
-90161A,2,Long tail
-90161B,2,Long tail
-90161C,2,Long tail
-90161D,2,Long tail
-90162B,2,Long tail
-90162C,2,Long tail
-90162D,2,Long tail
-90163A,2,Long tail
-90164A,2,Long tail
-90164B,2,Long tail
-90165A,2,Long tail
-90165B,2,Long tail
-90166,2,Long tail
-90167,4,Cheap bulk lines
-90168,2,Long tail
-90169,2,Long tail
-90170,2,Long tail
-90173,2,Long tail
-90174,2,Long tail
-90175A,2,Long tail
-90175C,2,Long tail
-90175D,2,Long tail
-90177B,2,Long tail
-90177C,2,Long tail
-90177D,2,Long tail
-90177E,2,Long tail
-90178A,2,Long tail
-90179C,2,Long tail
-90180A,2,Long tail
-90181B,2,Long tail
-90183A,2,Long tail
-90183B,2,Long tail
-90184A,2,Long tail
-90184B,2,Long tail
-90184C,2,Long tail
-90185A,2,Long tail
-90185B,2,Long tail
-90185C,2,Long tail
-90185D,2,Long tail
-90186A,2,Long tail
-90186B,2,Long tail
-90187B,2,Long tail
-90190A,2,Long tail
-90190B,2,Long tail
-90190C,2,Long tail
-90191,2,Long tail
-90192,2,Long tail
-90194,2,Long tail
-90195A,2,Long tail
-90195B,2,Long tail
-90197B,2,Long tail
-90198A,2,Long tail
-90198B,2,Long tail
-90199A,2,Long tail
+90003B,2,Slow-moving niche items
+90003C,2,Slow-moving niche items
+90003D,2,Slow-moving niche items
+90005A,2,Slow-moving niche items
+90010B,2,Slow-moving niche items
+90010E,2,Slow-moving niche items
+90013A,2,Slow-moving niche items
+90013B,2,Slow-moving niche items
+90013C,2,Slow-moving niche items
+90013D,2,Slow-moving niche items
+90014A,2,Slow-moving niche items
+90014B,2,Slow-moving niche items
+90016A,2,Slow-moving niche items
+90016B,2,Slow-moving niche items
+90018A,2,Slow-moving niche items
+90018B,2,Slow-moving niche items
+90019A,2,Slow-moving niche items
+90019B,2,Slow-moving niche items
+90019C,2,Slow-moving niche items
+90022,2,Slow-moving niche items
+90023,2,Slow-moving niche items
+90028,2,Slow-moving niche items
+90029,2,Slow-moving niche items
+90030B,2,Slow-moving niche items
+90032,2,Slow-moving niche items
+90033,2,Slow-moving niche items
+90035A,2,Slow-moving niche items
+90036D,2,Slow-moving niche items
+90036E,2,Slow-moving niche items
+90036F,2,Slow-moving niche items
+90038A,2,Slow-moving niche items
+90038B,2,Slow-moving niche items
+90038C,2,Slow-moving niche items
+90039B,2,Slow-moving niche items
+90039C,2,Slow-moving niche items
+90039D,2,Slow-moving niche items
+90040A,2,Slow-moving niche items
+90040B,2,Slow-moving niche items
+90040C,2,Slow-moving niche items
+90042A,2,Slow-moving niche items
+90042C,2,Slow-moving niche items
+90051,2,Slow-moving niche items
+90057,4,Budget bulk-order lines
+90058A,4,Budget bulk-order lines
+90058B,4,Budget bulk-order lines
+90059A,2,Slow-moving niche items
+90059B,2,Slow-moving niche items
+90059C,2,Slow-moving niche items
+90059D,2,Slow-moving niche items
+90059E,2,Slow-moving niche items
+90059F,2,Slow-moving niche items
+90062,2,Slow-moving niche items
+90063A,2,Slow-moving niche items
+90063B,2,Slow-moving niche items
+90064A,2,Slow-moving niche items
+90064B,2,Slow-moving niche items
+90065A,2,Slow-moving niche items
+90067A,2,Slow-moving niche items
+90070,2,Slow-moving niche items
+90071,2,Slow-moving niche items
+90072,2,Slow-moving niche items
+90073,2,Slow-moving niche items
+90079,2,Slow-moving niche items
+90081A,2,Slow-moving niche items
+90081C,2,Slow-moving niche items
+90082A,2,Slow-moving niche items
+90082B,2,Slow-moving niche items
+90082D,2,Slow-moving niche items
+90085,2,Slow-moving niche items
+90086,2,Slow-moving niche items
+90087,2,Slow-moving niche items
+90088,2,Slow-moving niche items
+90089,2,Slow-moving niche items
+90090,2,Slow-moving niche items
+90093,2,Slow-moving niche items
+90094,2,Slow-moving niche items
+90096,2,Slow-moving niche items
+90098,2,Slow-moving niche items
+90099,2,Slow-moving niche items
+90101,2,Slow-moving niche items
+90102,2,Slow-moving niche items
+90103,2,Slow-moving niche items
+90104,2,Slow-moving niche items
+90108,2,Slow-moving niche items
+90112,2,Slow-moving niche items
+90114,2,Slow-moving niche items
+90115,2,Slow-moving niche items
+90116,2,Slow-moving niche items
+90118,2,Slow-moving niche items
+90119,2,Slow-moving niche items
+90120A,2,Slow-moving niche items
+90120B,2,Slow-moving niche items
+90120C,2,Slow-moving niche items
+90120D,2,Slow-moving niche items
+90122A,2,Slow-moving niche items
+90122B,2,Slow-moving niche items
+90122C,2,Slow-moving niche items
+90123A,2,Slow-moving niche items
+90123B,2,Slow-moving niche items
+90123C,2,Slow-moving niche items
+90123D,2,Slow-moving niche items
+90124A,2,Slow-moving niche items
+90124B,2,Slow-moving niche items
+90125A,4,Budget bulk-order lines
+90125B,2,Slow-moving niche items
+90125C,4,Budget bulk-order lines
+90125D,4,Budget bulk-order lines
+90125E,2,Slow-moving niche items
+90128A,2,Slow-moving niche items
+90128D,2,Slow-moving niche items
+90129A,2,Slow-moving niche items
+90129B,2,Slow-moving niche items
+90129C,2,Slow-moving niche items
+90129D,2,Slow-moving niche items
+90129E,2,Slow-moving niche items
+90129F,2,Slow-moving niche items
+90130A,2,Slow-moving niche items
+90130B,2,Slow-moving niche items
+90130C,2,Slow-moving niche items
+90133,2,Slow-moving niche items
+90134,2,Slow-moving niche items
+90141A,2,Slow-moving niche items
+90143,2,Slow-moving niche items
+90144,2,Slow-moving niche items
+90145,2,Slow-moving niche items
+90146,2,Slow-moving niche items
+90147,2,Slow-moving niche items
+90148,2,Slow-moving niche items
+90155,2,Slow-moving niche items
+90156,2,Slow-moving niche items
+90157,2,Slow-moving niche items
+90158,2,Slow-moving niche items
+90159,2,Slow-moving niche items
+90160A,2,Slow-moving niche items
+90160B,2,Slow-moving niche items
+90160C,2,Slow-moving niche items
+90160D,2,Slow-moving niche items
+90161A,2,Slow-moving niche items
+90161B,2,Slow-moving niche items
+90161C,2,Slow-moving niche items
+90161D,2,Slow-moving niche items
+90162B,2,Slow-moving niche items
+90162C,2,Slow-moving niche items
+90162D,2,Slow-moving niche items
+90163A,2,Slow-moving niche items
+90164A,2,Slow-moving niche items
+90164B,2,Slow-moving niche items
+90165A,2,Slow-moving niche items
+90165B,2,Slow-moving niche items
+90166,2,Slow-moving niche items
+90167,4,Budget bulk-order lines
+90168,2,Slow-moving niche items
+90169,2,Slow-moving niche items
+90170,2,Slow-moving niche items
+90173,2,Slow-moving niche items
+90174,2,Slow-moving niche items
+90175A,2,Slow-moving niche items
+90175C,2,Slow-moving niche items
+90175D,2,Slow-moving niche items
+90177B,2,Slow-moving niche items
+90177C,2,Slow-moving niche items
+90177D,2,Slow-moving niche items
+90177E,2,Slow-moving niche items
+90178A,2,Slow-moving niche items
+90179C,2,Slow-moving niche items
+90180A,2,Slow-moving niche items
+90181B,2,Slow-moving niche items
+90183A,2,Slow-moving niche items
+90183B,2,Slow-moving niche items
+90184A,2,Slow-moving niche items
+90184B,2,Slow-moving niche items
+90184C,2,Slow-moving niche items
+90185A,2,Slow-moving niche items
+90185B,2,Slow-moving niche items
+90185C,2,Slow-moving niche items
+90185D,2,Slow-moving niche items
+90186A,2,Slow-moving niche items
+90186B,2,Slow-moving niche items
+90187B,2,Slow-moving niche items
+90190A,2,Slow-moving niche items
+90190B,2,Slow-moving niche items
+90190C,2,Slow-moving niche items
+90191,2,Slow-moving niche items
+90192,2,Slow-moving niche items
+90194,2,Slow-moving niche items
+90195A,2,Slow-moving niche items
+90195B,2,Slow-moving niche items
+90197B,2,Slow-moving niche items
+90198A,2,Slow-moving niche items
+90198B,2,Slow-moving niche items
+90199A,2,Slow-moving niche items
 90199C,3,Christmas & winter seasonals
-90200A,2,Long tail
-90200B,2,Long tail
-90200C,2,Long tail
-90200D,1,Steady mid-range
-90200E,2,Long tail
-90201A,2,Long tail
-90201B,2,Long tail
-90201C,2,Long tail
-90201D,2,Long tail
-90202A,2,Long tail
-90202C,2,Long tail
-90202D,2,Long tail
-90203,2,Long tail
-90204,2,Long tail
-90205A,2,Long tail
-90205C,2,Long tail
-90206C,2,Long tail
-90208,2,Long tail
-90209A,4,Cheap bulk lines
-90209B,1,Steady mid-range
-90209C,2,Long tail
-90210A,2,Long tail
+90200A,2,Slow-moving niche items
+90200B,2,Slow-moving niche items
+90200C,2,Slow-moving niche items
+90200D,1,Higher-price steady sellers
+90200E,2,Slow-moving niche items
+90201A,2,Slow-moving niche items
+90201B,2,Slow-moving niche items
+90201C,2,Slow-moving niche items
+90201D,2,Slow-moving niche items
+90202A,2,Slow-moving niche items
+90202C,2,Slow-moving niche items
+90202D,2,Slow-moving niche items
+90203,2,Slow-moving niche items
+90204,2,Slow-moving niche items
+90205A,2,Slow-moving niche items
+90205C,2,Slow-moving niche items
+90206C,2,Slow-moving niche items
+90208,2,Slow-moving niche items
+90209A,4,Budget bulk-order lines
+90209B,1,Higher-price steady sellers
+90209C,2,Slow-moving niche items
+90210A,2,Slow-moving niche items
 90210B,3,Christmas & winter seasonals
 90210C,3,Christmas & winter seasonals
 90210D,3,Christmas & winter seasonals
-90211B,2,Long tail
-90212B,2,Long tail
-90214A,2,Long tail
-90214B,2,Long tail
-90214C,2,Long tail
-90214D,2,Long tail
-90214E,2,Long tail
-90214F,2,Long tail
-90214G,2,Long tail
-90214H,2,Long tail
-90214I,2,Long tail
-90214J,2,Long tail
-90214K,2,Long tail
-90214L,2,Long tail
-90214M,2,Long tail
-90214N,2,Long tail
-90214P,2,Long tail
-90214R,2,Long tail
-90214S,2,Long tail
-90214T,2,Long tail
-90214V,2,Long tail
-90214Z,2,Long tail
+90211B,2,Slow-moving niche items
+90212B,2,Slow-moving niche items
+90214A,2,Slow-moving niche items
+90214B,2,Slow-moving niche items
+90214C,2,Slow-moving niche items
+90214D,2,Slow-moving niche items
+90214E,2,Slow-moving niche items
+90214F,2,Slow-moving niche items
+90214G,2,Slow-moving niche items
+90214H,2,Slow-moving niche items
+90214I,2,Slow-moving niche items
+90214J,2,Slow-moving niche items
+90214K,2,Slow-moving niche items
+90214L,2,Slow-moving niche items
+90214M,2,Slow-moving niche items
+90214N,2,Slow-moving niche items
+90214P,2,Slow-moving niche items
+90214R,2,Slow-moving niche items
+90214S,2,Slow-moving niche items
+90214T,2,Slow-moving niche items
+90214V,2,Slow-moving niche items
+90214Z,2,Slow-moving niche items

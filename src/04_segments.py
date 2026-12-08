@@ -143,11 +143,11 @@ def main():
 # Names and one pricing action per segment (k = 5, confirmed by the user on 2026-12-08).
 # Roles are found from the profiles (not cluster ids), so they stay right if ids change.
 ACTIONS = {
-    "Bestsellers": "Protect margin: no blanket discounts; discount only when the model flags a likely stall, with short, small promotions.",
-    "Steady mid-range": "Main target for model-driven discounts: act on flagged products early to restore momentum.",
+    "Year-round bestsellers": "Protect margin: no blanket discounts; discount only when the model flags a likely stall, with short, small promotions.",
+    "Higher-price steady sellers": "Main target for model-driven discounts: act on flagged products early to restore momentum.",
     "Christmas & winter seasonals": "Hold full price before Christmas; clear leftover stock with discounts or bundles from January.",
-    "Cheap bulk lines": "Use volume-tier pricing for bulk buyers instead of across-the-board discounts.",
-    "Long tail": "Don't discount: review for bundling with bestsellers or for delisting.",
+    "Budget bulk-order lines": "Use volume-tier pricing for bulk buyers instead of across-the-board discounts.",
+    "Slow-moving niche items": "Don't discount: review for bundling with bestsellers or for delisting.",
 }
 
 
@@ -156,15 +156,26 @@ def name_segments(prof: pd.DataFrame) -> dict:
     left = set(prof.index)
     pick = lambda col, fn: (fn(prof.loc[sorted(left), col]))  # noqa: E731
     names = {}
-    for name, col, fn in [("Long tail", "velocity", lambda s: s.idxmin()),
-                          ("Bestsellers", "revenue_share", lambda s: s.idxmax()),
+    for name, col, fn in [("Slow-moving niche items", "velocity", lambda s: s.idxmin()),
+                          ("Year-round bestsellers", "revenue_share", lambda s: s.idxmax()),
                           ("Christmas & winter seasonals", "q4_share", lambda s: s.idxmax()),
-                          ("Cheap bulk lines", "bulk_share", lambda s: s.idxmax())]:
+                          ("Budget bulk-order lines", "bulk_share", lambda s: s.idxmax())]:
         cid = pick(col, fn)
         names[cid] = name
         left.discard(cid)
     (last,) = left
-    names[last] = "Steady mid-range"
+    names[last] = "Higher-price steady sellers"
+    # Sanity: each name must still fit its profile relative to all products.
+    for cid, name in names.items():
+        r = prof.loc[cid]
+        if name == "Christmas & winter seasonals":
+            assert r["q4_share"] > 1.5 * prof["q4_share"].median(), name
+        if name == "Budget bulk-order lines":
+            assert r["bulk_share"] > 0.6 and r["median_price"] <= prof["median_price"].min() + 1e-9, name
+        if name == "Higher-price steady sellers":
+            assert r["median_price"] >= prof["median_price"].median() and r["demand_cv"] < 1.0, name
+        if name == "Year-round bestsellers":
+            assert abs(r["q4_share"] - prof["q4_share"].median()) < 0.1, name
     return names
 
 
