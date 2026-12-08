@@ -2,7 +2,7 @@
 
 ## Hand-in
 - **Live dashboard:** https://bersupeker.github.io/pricing/
-- This private repository (`bersupeker/bp.pricing.pv`) is the hand-in copy of the public hosting repo [`bersupeker/pricing`](https://github.com/bersupeker/pricing), with the same files and full commit history. The public repo exists because GitHub Pages needs a public repository on a free account.
+- **Hand-in copy:** the private repository `bersupeker/bp.pricing.pv`. It holds the same files and full commit history as the public hosting repo [`bersupeker/pricing`](https://github.com/bersupeker/pricing), which stays public because GitHub Pages needs a public repository on a free account.
 - **Documents:** [SPEC.md](SPEC.md) · [DATA_CARD.md](DATA_CARD.md) · [MODEL_CARD.md](MODEL_CARD.md) · [BUILD_LOG.md](BUILD_LOG.md) (starts with "What Claude got wrong and how it was caught")
 - **Decision memo:** [memo/decision_memo.pdf](memo/decision_memo.pdf)
 

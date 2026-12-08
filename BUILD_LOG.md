@@ -329,3 +329,15 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
 - **Mistake caught by the test:** its first tolerance ignored that displayed 2011 figures are already rounded to £1 (error up to £0.50 × 1.53 + £0.50). One check failed on rounding, not on the site, and the tolerance was fixed with that reasoning written in the test.
 - **Layout fixes from screenshots:** the "(2026 £)" tag wrapped onto its own line in the big KPI numbers (now a small "in 2026 £" line), and the price box label was split by the slider grid (now one line).
 - **Re-run:** the earlier 18 UI checks, slider directions, and the mobile check (390 px) with the toggle both off and on: all pass, no sideways scrolling.
+
+## 2026-12-08 — Private hand-in repo
+- Created the **private** repo `bersupeker/bp.pricing.pv` with `gh repo create --private` (commands shown to and approved by the user first), added it as the second remote `handin` and pushed `main` with full history. `origin` (public `bersupeker/pricing`, GitHub Pages) was not changed or removed and stays public.
+- The first push was rejected: the `gh` token had no `workflow` scope, and the history contains `.github/workflows/pages.yml`. The user ran `gh auth refresh -s workflow`, then the push succeeded.
+- GitHub Actions is **disabled in the private repo only**, so the Pages workflow doesn't run (and fail) there; Pages needs a public repo on a free account.
+- **Pushed-tree checks:**
+  - Present: SPEC, DATA_CARD, MODEL_CARD, BUILD_LOG (summary at the top), README, `src/` (5), `site/` (13), `tests/` (6), `reports/figures/` (9).
+  - Never committed anywhere in history: `data/raw`, `data/processed`, `.venv`, `scripts/deploy.env`.
+  - No AWS key IDs or secret keys.
+  - Customer IDs: none. All 14 pushed data files (artifacts, site/data, tests JSON) were checked; the only customer-related field is the aggregate count feature `customers_3m`. "Customer ID" appears only as text in docs and code describing how the column is dropped.
+- README: a "Hand-in" section at the top (live link, hand-in repo, the four documents, memo). Worded so it is true in both repos, since the same README is pushed to both.
+- **Still missing:** `memo/decision_memo.pdf` does not exist yet. The README already links to it.
