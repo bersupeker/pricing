@@ -2,6 +2,26 @@
 
 What was done at each step, decisions made, and what Claude got wrong and how it was caught.
 
+## Summary: what Claude got wrong and how it was caught
+Each item is described in full in the dated entry named in brackets.
+
+| # | What went wrong | How it was caught | Fix |
+|---|---|---|---|
+| 1 | Negative money shown as "£-15" (twice: on the site, and later in MODEL_CARD.md) | Screenshots; `--dry-run` output (Prompt 2, Prompt 6) | Format as "−£15" |
+| 2 | Pink restyle: white on strong pink at exactly 4.5:1, pink text on pink cards (4.1:1), amber text failing, form borders too faint (1.6:1) | WCAG contrast computed for every text/background pair (Restyle) | Bold text, darker pink #C2006A for text, amber only as a pill background, stronger input outline |
+| 3 | Missing-value rates included burn-in rows | Reviewing the panel summary (Prompt 3) | Rates computed on train/validation/live only |
+| 4 | Lag features named `units_t1`/`units_t2` looked like t+1 leakage | The user's Prompt 4 check | Renamed to `units_lag1`/`units_lag2`; leakage test and training rerun, results identical |
+| 5 | Segment names didn't fit the profiles: "Christmas seasonals" included hot water bottles, and "mid-range" was above-average price | Checking product names and medians per segment; the user's Prompt 5 check | Renamed ("Christmas & winter seasonals", "Higher-price steady sellers", …); assertions now test each name against its profile |
+| 6 | The Customer ID grep flagged MODEL_CARD.md (it only *mentions* Customer ID); products.json was 2.7 MB | `--dry-run` before touching the test set (Prompt 6) | Grep scoped to published/stored files (`site/`, `artifacts/`); features stored as lists |
+| 7 | Rounding published inputs to 6 digits moved one product across a tree split (p off by 0.003) | Extra check in the parity test over all 2,701 published products (Prompt 7) | Full-precision features in products.json; `--refresh-live` rebuild without touching test |
+| 8 | Segments page claimed the elbow "flattens after 4–5" | Reading the actual inertia values (Prompt 8) | Text now says no chart gives a clear k; k = 5 is a business choice |
+| 9 | "Where it fails" compared slices by PR-AUC, which depends on each slice's stall rate. Every price band was flagged, and the Prompt 6 write-up wrongly said year-round bestsellers rank worse | Seeing all price bands flagged on the model card; comparing ROC-AUC per slice (Prompt 8) | Flags use ROC-AUC + calibration gap; MODEL_CARD.md and the site corrected |
+| 10 | Pages deploy failed on first attempts (missing artifact), patched by re-runs three times before the cause was fixed | Watching every deploy until it was green (Hosting, Prompt 7, Prompt 8) | Separate build and deploy jobs (GitHub's template) |
+| 11 | CSV used comma + dot, which Excel in a Turkish-region Mac splits wrongly; a browser "auto" detection didn't work | The user's Excel check; a locale test in Chrome (Prompt 8 checks) | Explicit "Excel, decimal-comma region" format; opened in Excel: 11 columns × 2,701 rows |
+| 12 | My own UI test page had no charset, so "£" and "—" were misread and 3 checks failed | Failing checks investigated before trusting them (Prompt 8) | Test page fixed; all 18 checks pass |
+
+Not mistakes, but worth knowing: CloudFront was blocked by AWS account verification (S3 website + GitHub Pages used instead); the test set was read exactly once (see `artifacts/TEST_USED.txt`).
+
 ## 2026-11-30 — Prompt 1: setup and data
 - git repo, .gitignore, folder layout; `.venv` built from Anaconda Python 3.11.5 (system python3 is 3.9).
 - `src/01_load.py` downloaded UCI Online Retail II and saved `data/processed/transactions_raw.parquet`.
@@ -265,3 +285,29 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - Added to the page: "Across all 2,701 products at these settings: N worth discounting, plan EV £X". Before this, the discount slider only showed its effect on one product.
 - **CSV and Excel:** this Mac's region is en_TR (decimal comma). Excel there separates columns with ";", so the comma CSV would likely open in one column, with "0.407659" read wrongly. A browser can't reliably see the OS region (headless Chrome with --lang=tr-TR still formatted numbers as en-US), so auto-detection was dropped. There is now a "CSV format" choice: Standard (comma, 1.5) or Excel in a decimal-comma region such as Turkey (semicolon, 1,5). Both files have a UTF-8 BOM and CRLF line endings, and were parsed back to 2,701 rows × 11 columns with every value and description identical to products.json, including 52 descriptions with commas.
 - **Excel confirmed (2026-12-08):** the semicolon/decimal-comma CSV opened in Microsoft Excel on the user's Mac (en_TR) as 11 columns × 2,701 product rows plus the header, with p_stall read as a number. The user confirmed it on screen. Purely numeric StockCodes (e.g. 23243) become numbers in Excel; codes with letters stay text.
+
+## 2026-12-08 — Prompt 9: final pass
+**1. Reproducibility (clean venv, from scratch).** I cloned the repo into a scratch folder and moved the committed artifacts aside. Then I built a new venv from `requirements.txt` (Python 3.11.5, pandas 3.1.1, LightGBM 4.7.0, scikit-learn 1.9.1), downloaded the data again from UCI and ran 01 → 02 → leakage test → 03 → 04 → 04 --k 5. It took 3 minutes with no errors, and the leakage test passed.
+- Byte-identical to the originals: the raw xlsx, transactions_raw.parquet, panel.parquet, lgbm_model.txt, calibrator, logreg, model_config, val_metrics, product_segments.csv and all 6 figures 01–04 make.
+- segments.json and k_selection.json differ only in the last float digits (every value equal to 1e-9 relative).
+- 05 was not re-run. Its outputs exist (TEST_USED.txt, the 5 site JSON files, MODEL_CARD.md, the 2 test figures), and running it without `--force` still exits with code 1 before reading data.
+
+**2. Site checks (live link).**
+- All 5 pages, a product deep link and an unknown route (falls back to Overview) were loaded in headless Chrome: 0 console messages. Logging was first checked with a page containing a deliberate error, which was caught.
+- Links: every asset, data file and external link returns 200 (11 URLs); all 2,706 in-site links point at real pages, and the 2,701 product links at real products.
+- Mobile (390 px): no page scrolls sideways (wide tables scroll inside their box); charts fit (316 px); the ☰ menu opens, navigates and closes; on Predict the result sits above the sliders.
+
+**3. AWS.** From this log: created the `zero-spend` budget, the S3 bucket `pricing-dashboard-102364304304` (website hosting + public-read policy) and an Origin Access Control (deleted). **No CloudFront distribution was ever created** (`CreateDistribution` → AccessDenied). The live inventory and `aws ce get-cost-and-usage` were **not run**: the AWS session has expired and needs the user to sign in.
+
+**4. README** rewritten: live link, page guide, key test results, document links, reproduce steps (including 05's guard, `--dry-run`, `--refresh-live`, the parity test), repo map, hosting, data/privacy.
+
+**5. Hand-in list (SPEC "Repo deliverables") vs repo:**
+- SPEC.md, DATA_CARD.md, MODEL_CARD.md: present and current.
+- BUILD_LOG.md: present; added a summary table at the top, "What Claude got wrong and how it was caught" (12 items, each pointing to its dated entry).
+- README.md with the live link: present.
+- **Still open:**
+  - (a) The S3 mirror still serves the placeholder site (needs AWS sign-in + `./scripts/deploy.sh`, or accept GitHub Pages only); the README says so.
+  - (b) The AWS cost check is not done (needs sign-in).
+  - (c) The prompt asked for a *private* repo, but `bersupeker/pricing` is public, and GitHub Pages on a free account needs a public repo; visibility not changed, the user decides.
+  - (d) `node tests/parity.test.js` has never been run with Node (not installed); the same file passes in Chrome.
+  - (e) Any memo/slides for the hand-in are not in SPEC's list and not in the repo (figures for them are in `reports/figures/`).
