@@ -102,3 +102,31 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - **Test split size:** 14,160 rows, 7,718 eligible — OK.
 - **Hand check against raw data:** 85123A (WHITE HANGING HEART T-LIGHT HOLDER) at t = 2010-10 (train), recomputed from `transactions_raw.parquet` with the cleaning rules applied by hand (not via `clean()`): units_t 4,580, baseline 4,557.3, customers 490, countries 14, UK share 0.880, bulk share 0.704, cancel rate 0.047, median price £2.95, next-month units 6,529 → stall 0. All 14 values match the panel exactly. Nothing looked off.
 - **Caveat noticed:** median line price stayed £2.95 every month even though bulk lines get a lower price, because most lines are at list price. Price features based on the line median may barely move for some products; a quantity-weighted average price could be more sensitive. Not changed (SPEC says median).
+
+## 2026-12-08 — Prompt 4: training on train, evaluation on validation
+**Done**
+- `src/03_train.py` reads `panel.parquet` with a parquet filter `split in (train, validation)`, so test rows are never loaded; asserts no `test` rows are present.
+- Baseline 1 (rule `units_t < 0.5 × mean_3m`): fires on 22.8% of validation rows; validation hit rate 60.0% (24.9% when it doesn't fire) used as its probability, per SPEC.
+- Baseline 2: logistic regression on 6 standardised features (log mean_3m, trend, cv_6m, months_with_sales_6m, log_revenue_3m, next_is_q4).
+- LightGBM: 24 numeric features, ≤ 300 trees, early stopping (30 rounds) on validation; 12-combination grid (learning rate 0.03/0.1 × leaves 15/31 × min_data_in_leaf 20/100/300). Best: lr 0.03, 15 leaves, min_data 20, 278 trees. All 12 combos within 0.0067 PR-AUC of each other, so tuning barely matters.
+- Calibration chosen by 5-fold out-of-fold Brier inside validation (grouped by product), because in-sample Brier always favours isotonic: Platt 0.1784 vs isotonic 0.1788 → Platt. The raw model was already well calibrated (0.1785).
+- Validation results (rows 7,361, stall rate 32.9%):
+
+| | PR-AUC | ROC-AUC | Brier |
+|---|---:|---:|---:|
+| Rule | 0.442 | 0.640 | 0.199 |
+| Logistic regression | 0.523 | 0.664 | 0.206 |
+| LightGBM calibrated | **0.627** | **0.751** | **0.178** |
+
+- EV: s = 0.806 from 14,332 stalled train rows (mean of 1 − next revenue / R, clipped to [0, 1]). With m 0.40, d 0.15, r 0.50: per £1 of monthly revenue B = £0.132, C = £0.150 → **act if p > 0.532**, the same for every product because B and C are both proportional to R.
+- Total realised EV on validation (3 months): model £10,099 (1,182 discounts) · rule £7,256 (1,679) · logistic regression £5,679 (1,497) · nothing £0 · everything −£166,897. EV-vs-threshold curve peaks at 0.50 (£12,274), close to the implied 0.532.
+- Saved: `artifacts/lgbm_model.txt`, `calibrator.pkl`, `logreg.pkl`, `model_config.json`, `val_metrics.json`; figures `reports/figures/pr_curves.png`, `calibration.png`, `ev_vs_threshold.png`, `feature_importance.png`.
+
+**Leakage check:** PR-AUC 0.63 vs base rate 0.33 and ROC-AUC 0.75 are moderate, not suspicious. Top features: trend 38%, next_month_of_year 17%, invoices_t 10% — all known at the start of month t (trend is covered by the leakage test).
+
+**Caveats / unsure**
+- Validation is used for early stopping, the grid, calibration AND the rule's probabilities, so all validation numbers are optimistic. Only the test set gives an unbiased estimate.
+- Logistic regression has the worst Brier (0.206) because it is fitted on train (stall 40%) and validation's rate is 33% — it over-predicts. It is not recalibrated (SPEC doesn't ask for it).
+- next_month_of_year is the 2nd most important feature, but train contains each calendar month only once or twice (2010-03…2011-04), so the model may be learning one year's seasonal pattern. Watch this in the test evaluation (Aug–Oct decision months).
+- The EV margin is thin: B (£0.132) < C (£0.150) per £ of revenue, so a discount only pays when the model is fairly sure (p > 0.53). Small changes in d, r or m move the threshold a lot — worth showing in the what-if page.
+- Figures use the SPEC chart palette; the dataviz palette validator could not be run (Node.js not installed). Identity is also carried by line style/markers and legends.

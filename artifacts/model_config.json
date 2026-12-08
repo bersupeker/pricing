@@ -1,0 +1,61 @@
+{
+  "features": [
+    "units_t",
+    "units_t1",
+    "units_t2",
+    "mean_3m",
+    "mean_6m",
+    "trend",
+    "cv_6m",
+    "months_with_sales_6m",
+    "age_months",
+    "seasonal_ratio_ly",
+    "log_revenue_3m",
+    "invoices_t",
+    "customers_3m",
+    "countries_3m",
+    "uk_share_3m",
+    "bulk_share_3m",
+    "cancel_rate_3m",
+    "price_median_t",
+    "price_change_vs_prev3",
+    "price_cv_3m",
+    "price_vs_12m_median",
+    "next_month_of_year",
+    "next_is_q4",
+    "christmas_item"
+  ],
+  "logreg_features": [
+    "log_mean_3m",
+    "trend",
+    "cv_6m",
+    "months_with_sales_6m",
+    "log_revenue_3m",
+    "next_is_q4"
+  ],
+  "best_params": {
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data_in_leaf": 20,
+    "trees": 278
+  },
+  "calibration": {
+    "method": "platt",
+    "oof_brier": {
+      "platt": 0.1783530951827192,
+      "isotonic": 0.17881376193294354
+    }
+  },
+  "rule": {
+    "definition": "units_t < 0.5 * mean_3m",
+    "p_if_fires": 0.5997617629541394,
+    "p_otherwise": 0.249208025343189
+  },
+  "ev": {
+    "s": 0.8057920764899894,
+    "margin": 0.4,
+    "discount": 0.15,
+    "recovery": 0.5,
+    "threshold": 0.5318635428115343
+  }
+}

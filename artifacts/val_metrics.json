@@ -1,0 +1,50 @@
+{
+  "split": "validation",
+  "rows": 7361,
+  "stall_rate": 0.3291672327129466,
+  "metrics": {
+    "rule (baseline 1)": {
+      "pr_auc": 0.44162645349416046,
+      "roc_auc": 0.6397565052210764,
+      "brier": 0.19917964146436976
+    },
+    "logistic regression (baseline 2)": {
+      "pr_auc": 0.522958884695907,
+      "roc_auc": 0.6636712904063211,
+      "brier": 0.20605641190963567
+    },
+    "LightGBM raw": {
+      "pr_auc": 0.627538239358607,
+      "roc_auc": 0.7511172797747788,
+      "brier": 0.17849526986234743
+    },
+    "LightGBM calibrated (platt)": {
+      "pr_auc": 0.6272551411538054,
+      "roc_auc": 0.7510587329104587,
+      "brier": 0.1783530951827192
+    }
+  },
+  "ev_by_policy": {
+    "model (calibrated LightGBM)": {
+      "products_discounted": 1182,
+      "total_ev_gbp": 10099.34615373451
+    },
+    "baseline 1 (rule)": {
+      "products_discounted": 1679,
+      "total_ev_gbp": 7256.4883535877125
+    },
+    "baseline 2 (logistic regression)": {
+      "products_discounted": 1497,
+      "total_ev_gbp": 5679.300973488581
+    },
+    "discount nothing": {
+      "products_discounted": 0,
+      "total_ev_gbp": 0.0
+    },
+    "discount everything": {
+      "products_discounted": 7361,
+      "total_ev_gbp": -166896.76602019207
+    }
+  },
+  "note": "Validation was also used for early stopping, the tuning grid and calibration, so these numbers are optimistic. The test set gives the unbiased estimate."
+}
