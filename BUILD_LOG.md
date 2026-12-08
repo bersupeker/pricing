@@ -130,3 +130,9 @@ What was done at each step, decisions made, and what Claude got wrong and how it
 - next_month_of_year is the 2nd most important feature, but train contains each calendar month only once or twice (2010-03…2011-04), so the model may be learning one year's seasonal pattern. Watch this in the test evaluation (Aug–Oct decision months).
 - The EV margin is thin: B (£0.132) < C (£0.150) per £ of revenue, so a discount only pays when the model is fairly sure (p > 0.53). Small changes in d, r or m move the threshold a lot — worth showing in the what-if page.
 - Figures use the SPEC chart palette; the dataviz palette validator could not be run (Node.js not installed). Identity is also carried by line style/markers and legends.
+
+## 2026-12-08 — Prompt 4 checks
+- **Beats both baselines:** yes. Validation PR-AUC 0.627 vs rule 0.442 and logistic regression 0.523; total EV £10,099 vs £7,256 and £5,679.
+- **Top features make business sense:** yes. trend (38% of gain: momentum of recent units), next_month_of_year (17%: seasonality, incl. the post-Christmas drop), invoices_t (10%: breadth of recent demand), log_revenue_3m, cv_6m. next_is_q4 and christmas_item get ~0 gain because next_month_of_year already contains Q4 and the seasonal pattern.
+- **"units_t1 in the features = leakage?"** Checked: NOT leakage. In this project `units_t1` / `units_t2` mean units in month **t−1** / **t−2** (SPEC: "units in t, t-1 and t-2"), built with shift(+1)/shift(+2). Verified on 85123A: units_t1 at 2010-09 = 4,704 = units_t at 2010-08; next month's units appear only in `label_units_next`, which is not a feature. The leakage test also recomputes units_t1 as month t−1 and passes.
+- **What went wrong (naming):** the `_t1` suffix is easy to read as "t+1", and the checklist author read it that way. The name is ambiguous, but the data is correct. A rename (units_lag1/units_lag2) would make this unmistakable.
