@@ -207,12 +207,84 @@ Append to BUILD_LOG.md and commit.
 
 ## Prompt 11: Private hand-in repo `bp.pricing.pv`
 ```
-Create a PRIVATE GitHub repo named bp.pricing.pv for the hand-in, and share it with my lecturer. The existing public repo bersupeker/pricing must stay public and unchanged, because GitHub Pages (the live dashboard) needs it on a free account.
-1. Check `gh auth status`. Show me the commands before running anything that creates or shares a repo.
+Create a PRIVATE GitHub repo named bp.pricing.pv for the hand-in. The existing public repo bersupeker/pricing must stay public and unchanged, because GitHub Pages (the live dashboard) needs it on a free account.
+1. Check `gh auth status`. Show me the commands before running anything that creates a repo.
 2. Run `gh repo create bersupeker/bp.pricing.pv --private` and add it as a second remote named `handin`. Push main with full history. Do NOT change or remove the `origin` remote.
 3. Confirm the private repo contains: SPEC.md, DATA_CARD.md, MODEL_CARD.md, BUILD_LOG.md (with the "What Claude got wrong" summary at the top), README.md, memo/decision_memo.pdf, src/, site/, tests/, reports/figures/. Confirm it contains NO data/raw, data/processed, .venv, scripts/deploy.env, AWS credentials or Customer IDs (grep the pushed tree).
 4. In README.md, add a short "Hand-in" section at the top: live dashboard link, that this private repo is the hand-in copy of the public hosting repo, and links to the four documents and the memo. Commit and push to BOTH remotes.
-5. Share it: `gh api -X PUT repos/bersupeker/bp.pricing.pv/collaborators/LECTURER_GITHUB_USERNAME -f permission=read`. Then show the pending invitation with `gh api repos/bersupeker/bp.pricing.pv/invitations`.
-6. Print the private repo URL and append a dated entry to BUILD_LOG.md (commit + push to both remotes).
+5. Print the private repo URL and append a dated entry to BUILD_LOG.md (commit + push to both remotes).
 ```
-**Before pasting:** replace `LECTURER_GITHUB_USERNAME` with your lecturer's GitHub username. **You check:** open https://github.com/bersupeker/bp.pricing.pv while logged in. It should say "Private" and list the files. Your lecturer must accept the invitation email.
+**You check:** open https://github.com/bersupeker/bp.pricing.pv while logged in. It should say "Private" and list the files. Share it with your lecturer yourself when you're ready (Settings → Collaborators).
+
+---
+
+## Prompt 12: Add my own catches and changes to the build log
+```
+Update BUILD_LOG.md with the things I (the user) caught or changed myself. Keep the existing 12-row table as it is, and use the same style. Mark the "How it was caught" column clearly as "Caught by me (user)". Where the mistake came from the chat assistant that wrote SPEC.md and PROMPTS.md rather than from you, say "Claude (chat, SPEC/PROMPTS)".
+
+A) Add rows 13-16 to "Summary: what Claude got wrong and how it was caught":
+13. SPEC.md "Repo deliverables" left out the two-page decision memo (PDF) and the presentation slides from the brief's hand-in list. Prompt 9's final check then reported the memo as "not in SPEC's list" instead of as missing. Caught by me (user) by re-reading the hand-in section of the brief. Fix: added the memo prompt (Prompt 10) and memo/ folder; add the memo and slides to SPEC.md "Repo deliverables".
+14. The repo was left public, but the brief requires a private repo shared with the lecturer; the final check left it as "user decides". Caught by me (user). Fix: a separate private hand-in repo bp.pricing.pv (Prompt 11); the public repo stays only for GitHub Pages hosting.
+15. The dashboard only shows 2011 months (test Aug-Oct 2011, live month Nov 2011 -> Dec 2011) and nowhere states the full data period, so it looked as if the data covered only 2011. Caught by me (user) asking whether the data is 2011 only. Checked: Dec 2009 - Dec 2011 (1,067,371 rows), training from Mar 2010. Fix: state the data period and the back-test framing on the Overview page, in the memo and in README.md.
+16. The chat assistant suggested slide wording "I take the role of its pricing manager", which reads as if I pretend to be the manager. Caught by me (user) asking whether we are supposed to assume being a manager. Fix: wording is now "This dashboard is built for the pricing manager of this retailer; using its real 2009-2011 transactions I test what would have happened if they had used it" (memo, README, slides).
+
+B) Add a short section right after the table: "Changes I asked for (not mistakes)", one line each with the reason and the commit/entry where it happened:
+- Hosting: CloudFront blocked by AWS account verification -> S3 static website (lecturer approved) -> GitHub Pages (HTTPS) as the main link.
+- Look and feel: the dashboard must be very pink and very white, with readable deep-plum text (SPEC "Look and feel").
+- Brand name "BP Pricing" in the nav and tab title.
+- "Today's money" toggle: amounts can be shown in Oct 2026 pounds using UK CPI (x1.53); display only, model and plan unchanged.
+- Private hand-in repo named bp.pricing.pv.
+- CSV format choice for Excel in a decimal-comma region (Turkey), checked by me in Excel.
+
+C) Fix 15 on the site: add one line under the decision sentence on the Overview page: "Data: real transactions of a UK online gift retailer, Dec 2009 - Dec 2011 (UCI Online Retail II). Results are a back-test, as if the decision were made in late 2011." Same line in README.md. Deploy to GitHub Pages and check the page.
+
+D) Fix 13 in SPEC.md: add "two-page decision memo (PDF)" and "slides for a 5-minute presentation with live demo" to "Repo deliverables".
+
+Rules: use only facts that are in the repo or in this prompt; do not invent dates or numbers. If something is not done yet (e.g. the memo PDF or the private repo don't exist yet), write its status as "planned (Prompt 10/11)" rather than "done". Add a dated entry for this step at the end of BUILD_LOG.md, then commit (and push to every remote that exists).
+```
+**You check:** read the table. Every row marked "Caught by me (user)" should be something you actually did; delete any row you don't agree with. Make sure the status of the memo and private repo is correct.
+
+---
+
+## Prompt 13: Slides for the 5-minute presentation with live demo
+```
+Create the slides for my 5-minute presentation with a live demo: slides/bp_pricing_slides.pptx, plus slides/bp_pricing_slides.pdf if LibreOffice (soffice) is available. Use python-pptx in .venv (add it to requirements.txt). 16:9, our look: white background, strong pink (#E6007E) titles and accents, deep plum (#4A0E2E) text, large readable fonts (titles >= 32 pt, body >= 18 pt), at most ~25 words of text per slide. Put the detail in the speaker notes, not on the slides.
+
+Main slides (about 5 minutes in total, demo included):
+1. Title: "BP Pricing: which products to discount each month". My name, date, live dashboard link, private repo name bp.pricing.pv.
+2. The decision: who decides (the pricing manager of a real, anonymous UK online gift retailer), how often (monthly), what a wrong call costs (missed stall = lost sales and dead stock; unneeded discount = margin given away). One line: "Real transactions Dec 2009 - Dec 2011 (UCI Online Retail II); results are a back-test as if decided in late 2011."
+3. Data and method: product x month panel, stall target (next month < 50% of the 3-month average), time split with the test set used once, leakage test, baselines vs LightGBM, threshold from expected value (53%), not 0.5. A simple diagram, not a wall of text.
+4. Segments: the 5 segments with revenue share and one action each (small table or cards).
+5. Does it work? A pink bar chart of EV by policy on the test set (model, logistic regression, rule, discount nothing, discount everything) plus ROC-AUC/PR-AUC vs baselines in one line. Make the chart with matplotlib and save it to reports/figures/ev_by_policy.png.
+6. LIVE DEMO (a slide that just says "Live demo" and shows the link and a QR code for it). In the notes, the demo script, about 90 seconds: Overview (KPIs, segment filter) -> Segments -> Predict & what-if (pick one product, move the discount slider, show the plan count change) -> Action list (filter, download CSV) -> Model card (where it fails).
+7. Recommendation and money impact: the Dec 2011 plan (discount / review / hold counts, plan EV, also in today's money via the CPI factor), "don't discount everything", next step = a small controlled pilot to measure the real discount effect.
+8. Limits and what I learned: 3 limits (assumed margin/discount/recovery, wholesale price tiers, 2 years of history and a pre-Christmas test period), plus 2 highlights from BUILD_LOG.md of what Claude got wrong and how I caught it.
+
+Backup slides (after a "Backup" divider): screenshots of the 5 dashboard pages, taken with headless Chrome at laptop width, in case the internet fails during the demo. Also the calibration plot and the "where it fails" table.
+
+Rules:
+- EVERY number must come from the repo (MODEL_CARD.md, site/data/*.json, memo/numbers_check.md if it exists, BUILD_LOG.md). Do not invent numbers.
+- Speaker notes on every main slide, with a time budget per slide adding up to about 5:00.
+- Write slides/SPEAKER_NOTES.md with the full talk track and the demo script, so I can rehearse from it.
+- Render every slide to PNG (via the PDF, or LibreOffice) and look at each one: no text overflow, nothing cut off, fonts readable. Fix anything that fails.
+Append to BUILD_LOG.md and commit (push to every remote).
+```
+**You check:** open the .pptx in PowerPoint or Keynote and rehearse once with a timer. Cut text if you go over 5 minutes. Practise the demo with the real link.
+
+---
+
+## Prompt 14: Final hand-in check and submission email
+```
+Final check before submitting today. Do not change the model or the test set.
+1. Check each hand-in item from the brief and report PASS/FAIL with evidence:
+   a) Live dashboard link (https://bersupeker.github.io/pricing/): returns 200, all 5 pages load with no console errors, no placeholder banners, and the latest commit is deployed.
+   b) Private repo bersupeker/bp.pricing.pv: it is private, it is in sync with the local main, and it contains SPEC.md, DATA_CARD.md, MODEL_CARD.md and BUILD_LOG.md (with the "What Claude got wrong" table, including my rows), README.md, memo/ and slides/. It contains no raw data, .venv, credentials or Customer IDs.
+   c) Memo: memo/decision_memo.pdf exists, has exactly 2 pages, and has a recommendation, money impact and model limits.
+   d) Slides: slides/bp_pricing_slides.pptx (and .pdf) exist, with a live demo slide and backup screenshots.
+   e) Cost: confirm no AWS resources were added since the build log's last AWS entry (from the log; don't sign in to AWS unless I ask). GitHub Pages is free.
+2. Create a git tag v1.0-submission and push it to both remotes.
+3. Write SUBMISSION.md: the four hand-in items with links/paths, the date, and a one-line status each.
+4. Draft (do NOT send) a short submission email to my lecturer in SUBMISSION.md, with: the live dashboard link, the private repo link, and the memo PDF and slides attached. Say one sentence about the hosting change (GitHub Pages instead of S3 + CloudFront because the AWS account was not verified for CloudFront, as approved).
+Commit and push. Then print the PASS/FAIL table and anything I still need to do by hand.
+```
+**You check:** send the email yourself and attach the memo PDF and the slides. Open the live link one last time on your phone.
