@@ -275,6 +275,13 @@
         const p = StallModel.probability(model, row);
         const { ev, B, C, threshold } = StallModel.expectedValue(p, R, A);
         const act = decide(p, ev, P.at_risk_p);
+        // Whole plan at these assumptions (each product's actual p; the price/units sliders only affect the product shown)
+        const planAt = (as) => P.products.reduce((t, q) => {
+          const e = StallModel.expectedValue(q.p_stall, q.revenue_mean_3m_gbp, as).ev;
+          return e > 0 ? { n: t.n + 1, ev: t.ev + e } : t;
+        }, { n: 0, ev: 0 });
+        const plan = planAt(A), plan0 = planAt(A0);
+        const planDefault = A.discount === A0.discount && A.margin === A0.margin && A.recovery === A0.recovery;
         const changed = x !== 0 || u !== prod.features[idx.units_t];
         $("p-out").innerHTML = `
           <h3>Stall probability in ${esc(P.target_month)}</h3>
@@ -283,7 +290,8 @@
           <p>Expected value of a ${fmtPct(A.discount, 0)} discount: <strong class="${ev > 0 ? "pos" : "neg"}">${fmtGBP(ev)}</strong></p>
           <p class="muted small">Discount if p &gt; <strong>${threshold == null || threshold >= 1 ? "– (a discount never pays at these settings)" : fmtPct(threshold)}</strong>.
             If it stalls, discounting gains ${fmtGBP(B)}; if not, it costs ${fmtGBP(C)} (R = ${fmtGBP(R)} revenue/month).</p>
-          <p>${statusPill(act)}</p>`;
+          <p>${statusPill(act)}</p>
+          <p class="small plan-line">Across all ${fmtInt(P.products.length)} products at these settings: <strong>${fmtInt(plan.n)}</strong> worth discounting, plan EV <strong>${fmtGBP(plan.ev)}</strong>${planDefault ? "" : ` (default settings: ${fmtInt(plan0.n)}, ${fmtGBP(plan0.ev)})`}.</p>`;
 
         const med = P.segment_medians[prod.segment];
         const wm = StallModel.whatMoves(model, row, med);
@@ -341,7 +349,13 @@
           <label>Action <select id="a-act"><option value="">All</option>${Object.entries(ACTION_LABEL).map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></label>
           <label class="inline"><input type="checkbox" id="a-xmas"> Christmas items only</label>
           <label class="grow">Search <input type="text" id="a-q" placeholder="Code or description"></label>
-          <button class="primary" id="a-csv">Download CSV</button>
+          <div class="csv-group">
+            <button class="primary" id="a-csv">Download CSV</button>
+            <label class="small-label">CSV format <select id="a-fmt">
+              <option value="comma">Standard (comma, 1.5)</option>
+              <option value="semicolon">Excel, decimal-comma region e.g. Turkey (semicolon, 1,5)</option>
+            </select></label>
+          </div>
         </div>
         <p class="muted small" id="a-count"></p>
         <div class="table-wrap tall"><table id="a-table"></table></div>`;
@@ -370,8 +384,14 @@
       };
       const csv = () => {
         const keys = ["rank", "stock_code", "description", "segment", "christmas", "p_stall", "revenue_mean_3m_gbp", "B_gbp", "C_gbp", "ev_gbp", "action"];
-        const q = (v) => (typeof v === "number" ? String(v) : `"${String(v ?? "").replace(/"/g, '""')}"`);
-        const text = [keys.join(","), ...filtered().map((r) => keys.map((k) => q(r[k])).join(","))].join("\r\n");
+        // Excel splits columns with the computer's region list separator: ";" where the decimal mark is "," (Turkey, most of Europe).
+        // The browser can't see that setting reliably, so the user picks.
+        const semi = $("a-fmt").value === "semicolon";
+        const sep = semi ? ";" : ",", dec = semi ? "," : ".";
+        const q = (v) => (typeof v === "number" ? String(v).replace(".", dec)
+          : typeof v === "boolean" ? (v ? "yes" : "no")
+          : `"${String(v ?? "").replace(/"/g, '""')}"`);
+        const text = [keys.join(sep), ...filtered().map((r) => keys.map((k) => q(r[k])).join(sep))].join("\r\n");
         const a = document.createElement("a");
         a.href = URL.createObjectURL(new Blob(["﻿" + text], { type: "text/csv;charset=utf-8" }));
         a.download = `bp_pricing_action_list_${P.target_month}.csv`;

@@ -221,3 +221,6 @@ tbody tr:nth-child(even) td { background: var(--pink-50); }
 .nowrap { white-space: nowrap; }
 table.wrap-first td:first-child, table.wrap-first th:first-child { white-space: normal; min-width: 9rem; }
 table.wrap-first th { white-space: normal; }
+.plan-line { margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--pink-border); }
+.csv-group { display: flex; gap: .7rem; align-items: end; flex-wrap: wrap; }
+.small-label { font-size: .8rem; }

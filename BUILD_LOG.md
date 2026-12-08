@@ -254,3 +254,13 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
 ## 2026-12-08 — Pages workflow fix
 - The Pages deploy failed on its first attempt 3 times ("No artifacts named github-pages were found"); each time a re-run worked. Cause: upload-pages-artifact and deploy-pages ran in the same job, so deploy sometimes looked for the artifact before GitHub had finalised it. I split it into `build` and `deploy` jobs (`needs: build`), as in GitHub's Pages template.
 - The S3 mirror was not updated for Prompt 8 (the AWS session had expired, and the user said AWS isn't needed). It still serves an older version of the site; GitHub Pages is the main link.
+
+## 2026-12-08 — Prompt 8 checks (live link, CSV in Excel, slider directions)
+- **Live link:** every deployed file is byte-identical to the tested local site (SHA-1 compared for HTML, JS, CSS, all data JSON, Chart.js). All 5 live pages load in headless Chrome with no errors or placeholder text. Clicking through on a real screen and opening Excel are left to the user (not done by me).
+- **Slider directions** (browser sweep on product 22761, plus a new whole-plan line on Predict & what-if):
+  - Discount d 5% → 50%: products worth discounting 2,615 → 56, threshold 24.8% → 88.6%, plan EV £57,800 → £439.
+  - Higher margin or higher recovery → more products worth discounting (r = 0: a discount never pays).
+  - All monotonic in the expected direction.
+  - Cutting units this month to a quarter raises stall p vs doubling them for 84 of 94 sampled products. The other 10 go the other way: the trees aren't monotonic.
+  - Added to the page: "Across all 2,701 products at these settings: N worth discounting, plan EV £X". Before this, the discount slider only showed its effect on one product.
+- **CSV and Excel:** this Mac's region is en_TR (decimal comma). Excel there separates columns with ";", so the comma CSV would likely open in one column, with "0.407659" read wrongly. A browser can't reliably see the OS region (headless Chrome with --lang=tr-TR still formatted numbers as en-US), so auto-detection was dropped. There is now a "CSV format" choice: Standard (comma, 1.5) or Excel in a decimal-comma region such as Turkey (semicolon, 1,5). Both files have a UTF-8 BOM and CRLF line endings, and were parsed back to 2,701 rows × 11 columns with every value and description identical to products.json, including 52 descriptions with commas.
