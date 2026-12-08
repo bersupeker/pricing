@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Decision memo — BP Pricing</title>
+<!-- Source of memo/decision_memo.pdf. Render: Chrome headless print-to-PDF (see BUILD_LOG.md). Numbers come from site/data/*.json and MODEL_CARD.md. -->
+<style>
+  @font-face { font-family: "Nunito"; src: url("../site/vendor/fonts/nunito-latin-wght-normal.woff2") format("woff2"); font-weight: 200 1000; }
+  @page { size: A4; margin: 16mm 17mm 15mm; }
+  :root { --text: #4A0E2E; --heading: #8C0F4F; --muted: #7A4A63; --pink: #E6007E; --pink-dark: #C2006A; --pink-50: #FFF0F6; --pink-100: #FFE3EF; --border: #F8BBD9; }
+  * { box-sizing: border-box; }
+  body { font-family: "Nunito", system-ui, sans-serif; color: var(--text); font-size: 9.6pt; line-height: 1.42; margin: 0; }
+  header { border-bottom: 3px solid var(--pink); padding-bottom: 6pt; margin-bottom: 9pt; }
+  .kicker { color: var(--pink-dark); font-weight: 900; letter-spacing: .06em; font-size: 8pt; text-transform: uppercase; }
+  h1 { color: var(--heading); font-size: 16pt; margin: 2pt 0 5pt; line-height: 1.2; }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 1pt 10pt; font-size: 8.8pt; }
+  .meta b { color: var(--muted); }
+  h2 { color: var(--heading); font-size: 11pt; margin: 10pt 0 3pt; }
+  p { margin: 0 0 5pt; }
+  ul { margin: 0 0 5pt; padding-left: 13pt; }
+  li { margin-bottom: 2pt; }
+  .rec { background: var(--pink-50); border: 1px solid var(--border); border-left: 5px solid var(--pink); border-radius: 6pt; padding: 7pt 10pt; margin: 4pt 0 6pt; }
+  .rec p:last-child, .rec ul:last-child { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin: 3pt 0 5pt; }
+  th, td { padding: 2.6pt 6pt; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: var(--pink-100); color: var(--heading); font-weight: 800; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.hi td { font-weight: 800; }
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0 12pt; }
+  .small { font-size: 8pt; color: var(--muted); }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin: 4pt 0 6pt; }
+  .kpi { background: var(--pink-50); border: 1px solid var(--border); border-top: 3px solid var(--pink); border-radius: 5pt; padding: 4pt 7pt; }
+  .kpi .v { font-size: 13pt; font-weight: 900; color: var(--pink-dark); }
+  .kpi .l { font-size: 7.6pt; color: var(--muted); font-weight: 700; }
+  .page-break { break-before: page; }
+  a { color: var(--pink-dark); }
+  footer { margin-top: 8pt; border-top: 1px solid var(--border); padding-top: 4pt; font-size: 7.6pt; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Decision memo · BP Pricing</div>
+  <h1>Which products to discount in December 2011: use the stall model, but pilot it before rolling it out</h1>
+  <div class="meta">
+    <b>To</b><span>Pricing &amp; merchandising manager, online gift wholesaler (UK)</span>
+    <b>From</b><span>[Your name], BP Pricing project</span>
+    <b>Date</b><span>8 December 2026 (data: Dec 2009 – Dec 2011)</span>
+    <b>Dashboard</b><span><a href="https://bersupeker.github.io/pricing/">bersupeker.github.io/pricing</a> · details in MODEL_CARD.md and BUILD_LOG.md</span>
+  </div>
+</header>
+
+<h2>The decision</h2>
+<p>At the start of each month we choose, product by product, whether to put it on a <b>temporary discount</b>, <b>hold</b> the price, or
+<b>review it for bundling or clearance</b>. Discounting everything is very expensive. Discounting nothing gives up sales that a small discount could have saved.
+The question is which products are worth it.</p>
+
+<div class="rec">
+<p><b>Recommendation.</b> Use the model's plan to choose December's discounts, but as a <b>controlled pilot</b>:</p>
+<ul>
+  <li>Discount a random half of the 1,047 products the model flags, and leave the other half at full price as a comparison group.</li>
+  <li>Keep products under 6 months old out of the automatic list and review them by hand.</li>
+  <li>Use the result to measure the one number the plan depends on most, the <b>recovery rate</b> (how much lost revenue a discount actually wins back), then decide on a full rollout in January.</li>
+</ul>
+</div>
+
+<h2>What the model does</h2>
+<p>For each of the 2,701 active products (≥ 10 units sold in the last 3 months), it estimates the probability that next month's sales <b>stall</b>, meaning
+they fall below half of the product's 3-month average. It uses only information available at the start of the month: recent units, trend,
+volatility, orders, customers, price, and the calendar month being predicted. A discount is worth it when the expected benefit beats the cost:</p>
+<p style="margin-left:10pt">EV = p × B − (1 − p) × C, with B = r·m·s·R − d·R·(1−s) and C = d·R.</p>
+<p>Here R is the product's monthly revenue, s = 81% is the typical revenue lost in a stall, and the assumptions are margin m = 40%, discount d = 15% and recovery r = 50%.
+At these settings, <b>discount when p &gt; 53.2%</b>. Products with p ≥ 40% that don't clear that bar are sent to review.</p>
+
+<h2>Evidence: it beats simple rules on unseen months</h2>
+<p>The model was tuned on data up to July 2011, then tested <b>once</b> on August–October 2011 (7,718 product-months, 24% stalled):</p>
+<div class="two">
+<table>
+  <tr><th>Model (test set)</th><th class="n">PR-AUC</th><th class="n">ROC-AUC</th><th class="n">Brier</th></tr>
+  <tr class="hi"><td>LightGBM, calibrated</td><td class="n">0.565</td><td class="n">0.779</td><td class="n">0.146</td></tr>
+  <tr><td>Logistic regression</td><td class="n">0.480</td><td class="n">0.687</td><td class="n">0.177</td></tr>
+  <tr><td>Rule (units &lt; ½ avg)</td><td class="n">0.364</td><td class="n">0.652</td><td class="n">0.169</td></tr>
+  <tr><td class="small">Random guess</td><td class="n small">0.242</td><td class="n small">0.500</td><td class="n small">–</td></tr>
+</table>
+<table>
+  <tr><th>Policy (realised)</th><th class="n">Discounts</th><th class="n">EV</th></tr>
+  <tr class="hi"><td>Model</td><td class="n">852</td><td class="n">£3,741</td></tr>
+  <tr><td>Logistic regression</td><td class="n">1,116</td><td class="n">£616</td></tr>
+  <tr><td>Rule</td><td class="n">1,502</td><td class="n">−£2,623</td></tr>
+  <tr><td>Discount nothing</td><td class="n">0</td><td class="n">£0</td></tr>
+  <tr><td>Discount everything</td><td class="n">7,718</td><td class="n">−£255,379</td></tr>
+</table>
+</div>
+<p>The probabilities are well calibrated: predicted 24.3% vs 24.2% actual. There's no sign of overfitting, since ROC-AUC rose from 0.751 on validation to 0.779 on test.
+But the <b>money is modest</b>: test EV per product-month was about a third of validation's (£0.48 vs £1.37), because the pre-Christmas test months had few stalls.
+The simple rule loses money, and it is the only policy besides the model that a team would plausibly use today.</p>
+
+<h2 class="page-break">The December 2011 plan</h2>
+<div class="kpis">
+  <div class="kpi"><div class="v">2,701</div><div class="l">products scored</div></div>
+  <div class="kpi"><div class="v">66%</div><div class="l">at risk of stalling (p ≥ 40%)</div></div>
+  <div class="kpi"><div class="v">£468k</div><div class="l">expected revenue at risk in December</div></div>
+  <div class="kpi"><div class="v">£15,188</div><div class="l">EV of the plan (vs £0 for doing nothing)</div></div>
+</div>
+<p><b>1,047 discount · 740 review (bundle or clear) · 914 hold.</b> So many products are at risk because December follows the
+wholesale Christmas peak: in the one December in the data (2010), 55% of products stalled. The full list, with each product's drivers, is on the dashboard's Action list and can be
+downloaded as CSV.</p>
+<table>
+  <tr><th>Segment</th><th class="n">Scored</th><th class="n">Discount</th><th class="n">EV</th><th>Standing advice for the segment</th></tr>
+  <tr><td>Year-round bestsellers (70% of revenue)</td><td class="n">719</td><td class="n">285</td><td class="n">£4,813</td><td>Protect margin; discount only flagged products, briefly</td></tr>
+  <tr><td>Christmas &amp; winter seasonals</td><td class="n">278</td><td class="n">102</td><td class="n">£1,266</td><td>Full price before Christmas; clear leftovers from January</td></tr>
+  <tr><td>Higher-price steady sellers</td><td class="n">561</td><td class="n">131</td><td class="n">£1,082</td><td>Main target for model-driven discounts</td></tr>
+  <tr><td>Budget bulk-order lines</td><td class="n">253</td><td class="n">149</td><td class="n">£259</td><td>Volume-tier pricing rather than discounts</td></tr>
+  <tr><td>Slow-moving niche items</td><td class="n">175</td><td class="n">31</td><td class="n">£31</td><td>Don't discount; bundle or delist</td></tr>
+  <tr><td>New / unsegmented (first sold after Sep 2010)</td><td class="n">715</td><td class="n">349</td><td class="n">£7,737</td><td>No segment yet; review by hand</td></tr>
+</table>
+
+<h2>Why a pilot and not a full rollout</h2>
+<ul>
+  <li><b>The value depends on an assumption we can't measure from history.</b> The data has no deliberate discounts, so the recovery rate r is a guess.
+    At r = 25% only 273 products are worth discounting (plan EV £1,564); at r = 75%, 1,715 are (£44,256). A pilot with a comparison group measures r directly.</li>
+  <li><b>A third of the plan's value sits where the model is weakest.</b> Products under 6 months old account for 217 of the discounts and £5,143 (34%) of the plan EV,
+    yet that is where the model ranks worst (ROC-AUC 0.71 vs 0.78). New launches look like strong growth and then drop after the first wholesale orders:
+    6 of the 10 most confident misses on the test set were new launches.</li>
+  <li><b>Christmas items are over-predicted before Christmas</b> (17% predicted vs 10% actual on test), and the segment's own advice is to hold full price.
+    The 71 flagged Christmas items should be checked against stock levels before discounting.</li>
+  <li><b>Price effects are not causal.</b> This retailer sells to wholesalers with quantity-tier prices, so a "price change" in the data mostly reflects
+    the customer mix. The model can't tell us how demand responds to a discount we choose; only the pilot can.</li>
+  <li><b>Limited history.</b> Two years of data means seasonal patterns are learned from about one example per month. December 2011 can't be checked, because the data ends on 9 December.</li>
+</ul>
+
+<h2>Next steps</h2>
+<ul>
+  <li><b>December:</b> run the pilot above; send the 740 review products to the category team for bundling or clearance; hold the rest.</li>
+  <li><b>January:</b> compare pilot and comparison groups and estimate r and the real gain per discount. Re-score with the new month and
+    adjust the assumptions on the dashboard's what-if page, where the threshold and plan update instantly.</li>
+  <li><b>Then:</b> retrain monthly, give new launches their own model or a hand review, and track the plan's realised EV against the forecast.</li>
+</ul>
+<p class="small">All amounts are in 2011 pounds. The dashboard can also show them in Oct 2026 pounds (UK CPI ×1.53). That rescales the amounts only; the plan doesn't change.</p>
+
+<footer>Data: UCI Online Retail II (Daqing Chen, 2012), CC BY 4.0; no customer-level data is published. Model: LightGBM (278 trees) with Platt calibration; baselines and
+evaluation as in MODEL_CARD.md. Test set evaluated once (artifacts/TEST_USED.txt). Built with Claude Code; mistakes and fixes are logged in BUILD_LOG.md.</footer>
+</body>
+</html>

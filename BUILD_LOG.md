@@ -341,3 +341,13 @@ All five pages now read the real JSON and `model.js`. The placeholder banner, `p
   - Customer IDs: none. All 14 pushed data files (artifacts, site/data, tests JSON) were checked; the only customer-related field is the aggregate count feature `customers_3m`. "Customer ID" appears only as text in docs and code describing how the column is dropped.
 - README: a "Hand-in" section at the top (live link, hand-in repo, the four documents, memo). Worded so it is true in both repos, since the same README is pushed to both.
 - **Still missing:** `memo/decision_memo.pdf` does not exist yet. The README already links to it.
+
+## 2026-12-08 — Decision memo
+- Drafted `memo/decision_memo.pdf` (2 A4 pages), with source `memo/decision_memo.html` rendered by Chrome headless print-to-PDF and styled like the dashboard.
+- **Recommendation:** use the model's December plan as a controlled pilot. Discount a random half of the 1,047 flagged products, hold the other half as a comparison group, review products under 6 months old by hand, and measure the recovery rate r before a full rollout.
+- **Numbers recomputed for the memo, not copied from memory:**
+  - Recovery-rate sensitivity from `site/data/products.json`: r = 25% → 273 discounts, £1,564; r = 50% → 1,047, £15,188; r = 75% → 1,715, £44,256.
+  - Products under 6 months old: 217 of the discounts, £5,143 (34%) of the plan EV.
+  - Everything else matched against MODEL_CARD.md and BUILD_LOG.md.
+- **Mistake caught before commit:** the first draft's "From" line used a name guessed from the GitHub username. That name isn't in any project file, so it was replaced with a `[Your name]` placeholder for the user to fill in.
+- **Layout fixes after reading the rendered PDF:** wrapped headers and number cells in the two test tables.
